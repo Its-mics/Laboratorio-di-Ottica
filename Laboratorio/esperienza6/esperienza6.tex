@@ -73,7 +73,7 @@
   left=1em,
   borderline west={1pt}{0pt}{black},
   fontupper=\itshape,
-  before upper={\noindent\textbf{Nota}:\quad}
+  before upper={\noindent\texHf{Nota}:\quad}
 }
 
 % ---- Suggerimenti su cosa dire nella sezione Grafici ----
@@ -83,7 +83,7 @@
   \ifhints
   \par\vspace{6pt}\noindent
   \fcolorbox{orange!70!black}{yellow!12}{%
-    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\justifying\noindent\textbf{Da dire:} #1}}%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\justifying\noindent\texHf{Da dire:} #1}}%
   \par\vspace{8pt}
   \fi}
 
@@ -143,7 +143,7 @@ Dal fit si ricava $B \pm \sigma_B$ e da esso $d \pm \sigma_d$.
  
 
  \noindent Riportiamo schematicamente l'apparato appena descritto:
-\begin{figure}[tb]
+\begin{figure}[H]
     \centering
      \resizebox{\columnwidth}{!}{
     \begin{tikzpicture}[>=Stealth, scale=0.92]
@@ -243,7 +243,8 @@ per questo motivo sono stati impostati dei valori massimi e minimi ai parametri 
 
 \noindent{\large\bfseries Dati del laser verde}\par\nopagebreak\vspace{0.2em}
  \vspace{2 mm}
-\begin{figure}[tb]
+
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.0\columnwidth]{Analisi dati/Immagini/verde/raw/verde_fit.png}
   \caption{Fit iniziale su tutti i dati presi con il laser verde.}
@@ -251,14 +252,7 @@ per questo motivo sono stati impostati dei valori massimi e minimi ai parametri 
 \end{figure}
 
 
- \begin{figure}[tb]
-  \centering
-  \includegraphics[width=1.0\columnwidth]{Analisi dati/Immagini/verde/raw/verde_fit.png}
-  \caption{Fit iniziale su tutti dati presi con il laser verde.}
-    \label{fig:hist_manu}
- \end{figure}
-
-\begin{table}[tb]
+\begin{table}[H]
   \centering
   \small
   \begin{tabular}{ccc}
@@ -288,14 +282,14 @@ utilizzata in quegl' intervalli, sia perché la derivata prima della funzione as
 \noindent Inserendo nel codice un limite inferiore per il parametro $D$ ($D > 0$), il fit converge proprio a $D = 0\text{ mm}$,
 suggerendo che non abbia raggiunto un vero minimo, ma si sia fermato sul valore consentito più vicino ad esso.
 
- \begin{figure}[tb]
+ \begin{figure}[H]
   \centering
   \includegraphics[width=1.0\columnwidth]{Analisi dati/Immagini/verde/raw/verde_hist.png}
   \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser verde.}
     \label{fig:hist_manu}
  \end{figure}
 
- \begin{table}[tb]
+ \begin{table}[H]
   \centering
   \small
   \begin{tabular}{ccc}
@@ -313,14 +307,14 @@ suggerendo che non abbia raggiunto un vero minimo, ma si sia fermato sul valore 
 
  
 
- \begin{figure}[tb]
+ \begin{figure}[H]
   \centering
   \includegraphics[width=1.0\columnwidth]{Analisi dati/Immagini/verde/raw/verde_residui.png}
   \caption{Andamento dei residui ricavati dalla misura con il laser verde.}
     \label{fig:hist_manu}
  \end{figure}
 
- \begin{table}[tb]
+ \begin{table}[H]
   \centering
   \small
   \begin{tabular}{ccc}
@@ -338,7 +332,7 @@ suggerendo che non abbia raggiunto un vero minimo, ma si sia fermato sul valore 
 \noindent Anche quest'ultimo grafico conferma quanto detto prima, i dati attorno a $x = 0 \text{mm}$ 
  vengono modellati peggio rispetto a quelli sulle code.
 
-\FloatBarrier
+
  \vspace{5 mm}
 \noindent{\large\bfseries Dati del laser rosso}\par\nopagebreak\vspace{0.2em}
 
@@ -457,9 +451,6 @@ Per provare a migliorare il fit, si è provato inanzitutto ad eliminare 10 punti
 in ognuno dei due dataset (5 per ogni coda).
 Come detto prima, queste misure pesano molto nella costruzione della funzione di fit, ed essendo molto vicini 
 a voltaggi nulli, traslano tutta la funzione di fit verso il basso.
- 
-
-\newpage
 
 
 \noindent{\large\bfseries Dati del laser rosso}\par\nopagebreak\vspace{2mm}
@@ -478,12 +469,12 @@ a voltaggi nulli, traslano tutta la funzione di fit verso il basso.
     \toprule
     Parametro & Valore & Compatibilità \\
     \midrule
-    $A$ & $(8{,}96 \pm 0{,}02)\cdot 10^{-1}$ V & [no] \\
+    $A$ & $(9{,}00 \pm 0{,}02)\cdot 10^{-1}$ V & [no] \\
     $B$ & $(5{,}210 \pm 0{,}002)\cdot 10^{-1}$ $\text{mm}^{-1}$ & [-] \\
     $C$ & $-1{,}310 \pm 0{,}006$ mm & [-] \\
-    $D$ & $(-1{,}20 \pm 0{,}04)\cdot 10^{-3}$ V & [no] \\
+    $D$ & $(-9{,}8 \pm 1{,}2)\cdot 10^{-4}$ V & [no] \\
     \midrule
-    $\chi^2_{\mathrm{red}}$ & $79{,}3$ & \\
+    $\chi^2_{\mathrm{red}}$ & $5{,}1$ & \\
     \bottomrule
   \end{tabular}
   \caption{Parametri del fit.}
@@ -491,7 +482,7 @@ a voltaggi nulli, traslano tutta la funzione di fit verso il basso.
 \end{table}
 
 \noindent Per il laser rosso, l'eliminazione dei dati diminuisce il $\chi^2_{red}$ notevolmente
-(da 140 a 79), ma fa il fit converge nuovamente a valori di $D$ negativi.
+(da 140 a 5), ma fa il fit converge nuovamente a valori di $D$ negativi.
 Inoltre, il valore del parametro $A$ risulta più distante dal massimo voltaggio misurato. Si è verificato che il fit non convergesse 
 in un minimo locale (e non assoluto) del $\chi^2$, ma l'andamento non presenta minimi locali, 
 come evidente dalla figura sottostante.
@@ -594,14 +585,14 @@ Ci si attende che i valori di $C$ siano simili fra loro.
 
 \noindent{\large\bfseries Laser verde}\par\nopagebreak\vspace{0.2em}
 
-  \begin{figure}[htbp]
+  \begin{figure}[H]
     \centering
     \includegraphics[width=0.95\columnwidth]{Analisi dati/Immagini/verde/fit_parziale_verde_0.png}
     \caption{Prima parte del fit sui dati del laser verde togleindo 5 punti delle code.}
       \label{fig:hist_manu}
   \end{figure}
 
-  \begin{figure}[htbp]
+  \begin{figure}[H]
     \centering
     \includegraphics[width=0.95\columnwidth]{Analisi dati/Immagini/verde/fit_parziale_verde_1.png}
     \caption{Seconda parte del fit sui dati del laser verde togleindo 5 punti delle code.}
