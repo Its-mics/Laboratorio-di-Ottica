@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795940061.28576 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" "esperienza6.pdf" "esperienza6" 1795940066.97677 0
+["pdflatex"] 1795940803.06807 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" "esperienza6.pdf" "esperienza6" 1795940809.96498 0
   "Analisi dati/Immagini/rosso/chi2_slice_C_0.png" 1795940016 13424 843783b3859f3c2d77b21aeb62247e9d ""
   "Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png" 1795704396 19228 08eda3e96521be3b6314b97c2176da11 ""
   "Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png" 1795704396 19370 91c1791b10756b984f5ed834b37eb9bd ""
@@ -315,11 +315,11 @@
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/x11nam.def" 1729261622 9125 edad0294b4f7dd6df8c57b02b40a0855 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729261622 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" 1795939491 35836 a50b8c0810b1a5e0f1fe7b28435aa106 ""
-  "esperienza6.aux" 1795940066 12162 492e4ff52211c0b172fd55388f49b501 "pdflatex"
-  "esperienza6.out" 1795940066 1560 b4857928fc475a692519b47e08612d14 "pdflatex"
-  "esperienza6.tex" 1795939491 35836 a50b8c0810b1a5e0f1fe7b28435aa106 ""
-  "esperienza6.toc" 1795940066 910 757af4ec5022f9ef421f65f45f2769bb "pdflatex"
+  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" 1795940801 35909 ae3700987af875185d36a8320b611f7e ""
+  "esperienza6.aux" 1795940809 12162 492e4ff52211c0b172fd55388f49b501 "pdflatex"
+  "esperienza6.out" 1795940809 1560 b4857928fc475a692519b47e08612d14 "pdflatex"
+  "esperienza6.tex" 1795940801 35909 ae3700987af875185d36a8320b611f7e ""
+  "esperienza6.toc" 1795940809 910 757af4ec5022f9ef421f65f45f2769bb "pdflatex"
   (generated)
   "esperienza6.aux"
   "esperienza6.log"
