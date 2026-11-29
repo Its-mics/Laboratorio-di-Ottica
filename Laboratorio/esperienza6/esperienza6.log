@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  29 NOV 2026 10:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  29 NOV 2026 11:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -921,12 +921,6 @@ LaTeX Warning: Label `tab:confronto_d' multiply defined.
 
 LaTeX Warning: Label `fig:hist_manu' multiply defined.
 
-
-LaTeX Warning: Label `tab:confronto_d' multiply defined.
-
-
-LaTeX Warning: Label `fig:hist_manu' multiply defined.
-
 )
 \openout1 = `esperienza6.aux'.
 
@@ -1078,7 +1072,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 
 ]
-Underfull \hbox (badness 3547) in paragraph at lines 145--225
+Underfull \hbox (badness 3547) in paragraph at lines 146--226
 \T1/cmr/m/n/10 Riportiamo sche-ma-ti-ca-men-te l'ap-pa-ra-to ap-pe-na
  []
 
@@ -1087,7 +1081,7 @@ Underfull \hbox (badness 3547) in paragraph at lines 145--225
 <Analisi dati/Immagini/verde/raw/verde_fit.png, id=107, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/raw/verde_fit.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/raw/verde_fit.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_fit.png  used on input line 249.
+Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_fit.png  used on input line 248.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
 
@@ -1095,110 +1089,109 @@ Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_fit.png  used on 
 
 
 ]
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 258--270
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 257--269
  [][] 
- []
-
-
-Underfull \hbox (badness 1173) in paragraph at lines 275--277
-\T1/cmr/m/n/10 Il $\OML/cmm/m/it/10 ^^_[]$ \T1/cmr/m/n/10 del fit ri-sul-ta ele-va-to, il che evi-den-zia
  []
 
 <Analisi dati/Immagini/verde/raw/verde_hist.png, id=126, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/raw/verde_hist.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/raw/verde_hist.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_hist.png  used on input line 287.
+Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_hist.png  used on input line 280.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
-
-
 <Analisi dati/Immagini/verde/raw/verde_residui.png, id=127, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/raw/verde_residui.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/raw/verde_residui.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_residui.png  used on input line 312.
+Package pdftex.def Info: Analisi dati/Immagini/verde/raw/verde_residui.png  used on input line 305.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
+
+
 <Analisi dati/Immagini/rosso/raw/rosso_fit.png, id=128, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/raw/rosso_fit.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/raw/rosso_fit.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_fit.png  used on input line 341.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_fit.png  used on input line 338.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 
-
-[4 <./Analisi dati/Immagini/verde/raw/verde_fit.png> <./Analisi dati/Immagini/verde/raw/verde_hist.png> <./Analisi dati/Immagini/verde/raw/verde_residui.png>]
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 349--361
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 346--358
  [][] 
  []
 
-<Analisi dati/Immagini/rosso/raw/rosso_hist.png, id=144, 798.985pt x 574.145pt>
+
+
+[4 <./Analisi dati/Immagini/verde/raw/verde_fit.png> <./Analisi dati/Immagini/verde/raw/verde_hist.png> <./Analisi dati/Immagini/verde/raw/verde_residui.png> <./Analisi dati/Immagini/rosso/raw/rosso_fit.png>]
+Underfull \hbox (badness 1173) in paragraph at lines 362--364
+\T1/cmr/m/n/10 Il $\OML/cmm/m/it/10 ^^_[]$ \T1/cmr/m/n/10 del fit ri-sul-ta ele-va-to, il che evi-den-zia
+ []
+
+<Analisi dati/Immagini/rosso/raw/rosso_hist.png, id=145, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/raw/rosso_hist.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/raw/rosso_hist.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_hist.png  used on input line 368.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_hist.png  used on input line 373.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
-<Analisi dati/Immagini/rosso/raw/rosso_residui.png, id=145, 798.985pt x 574.145pt>
+<Analisi dati/Immagini/rosso/raw/rosso_residui.png, id=146, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/raw/rosso_residui.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/raw/rosso_residui.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_residui.png  used on input line 391.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/raw/rosso_residui.png  used on input line 396.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
 
-<Analisi dati/Immagini/rosso/shift_rosso.png, id=146, 322.806pt x 84.91725pt>
+<Analisi dati/Immagini/rosso/shift_rosso.png, id=147, 322.806pt x 84.91725pt>
 File: Analisi dati/Immagini/rosso/shift_rosso.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/shift_rosso.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/shift_rosso.png  used on input line 419.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/shift_rosso.png  used on input line 424.
 (pdftex.def)             Requested size: 226.07481pt x 59.47147pt.
 
-Overfull \hbox (0.71239pt too wide) in paragraph at lines 428--438
+Overfull \hbox (0.71239pt too wide) in paragraph at lines 433--443
  [][] 
  []
 
 
-Underfull \hbox (badness 1460) in paragraph at lines 444--447
+
+[5 <./Analisi dati/Immagini/rosso/raw/rosso_hist.png> <./Analisi dati/Immagini/rosso/raw/rosso_residui.png> <./Analisi dati/Immagini/rosso/shift_rosso.png>]
+Underfull \hbox (badness 1460) in paragraph at lines 449--452
 \T1/cmr/m/n/10 Nonostante le pro-ble-ma-ti-che ci-ta-te, i va-lo-ri di
  []
 
-
-
-[5 <./Analisi dati/Immagini/rosso/raw/rosso_fit.png> <./Analisi dati/Immagini/rosso/raw/rosso_hist.png> <./Analisi dati/Immagini/rosso/raw/rosso_residui.png> <./Analisi dati/Immagini/rosso/shift_rosso.png>]
 <Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png, id=161, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png  used on input line 460.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png  used on input line 465.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 468--480
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 473--485
  [][] 
  []
 
 <Analisi dati/Immagini/rosso/chi2_slice_C_0.png, id=162, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/chi2_slice_C_0.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/chi2_slice_C_0.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/chi2_slice_C_0.png  used on input line 492.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/chi2_slice_C_0.png  used on input line 497.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
 
 <Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png, id=163, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png  used on input line 499.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png  used on input line 504.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 <Analisi dati/Immagini/verde/menocode/verde_fit_menopunti.png, id=164, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/menocode/verde_fit_menopunti.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/menocode/verde_fit_menopunti.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/menocode/verde_fit_menopunti.png  used on input line 514.
+Package pdftex.def Info: Analisi dati/Immagini/verde/menocode/verde_fit_menopunti.png  used on input line 519.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
 
 [6 <./Analisi dati/Immagini/rosso/menocode/rosso_fit._menopunti.png> <./Analisi dati/Immagini/rosso/chi2_slice_C_0.png> <./Analisi dati/Immagini/rosso/menocode/rosso_residui_menopunti.png>]
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 522--534
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 527--539
  [][] 
  []
 
 <Analisi dati/Immagini/verde/menocode/verde_residui_menopunti.png, id=173, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/menocode/verde_residui_menopunti.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/menocode/verde_residui_menopunti.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/menocode/verde_residui_menopunti.png  used on input line 540.
+Package pdftex.def Info: Analisi dati/Immagini/verde/menocode/verde_residui_menopunti.png  used on input line 545.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
-Overfull \hbox (0.71239pt too wide) in paragraph at lines 555--565
+Overfull \hbox (0.71239pt too wide) in paragraph at lines 562--572
  [][] 
  []
 
@@ -1207,12 +1200,12 @@ Overfull \hbox (0.71239pt too wide) in paragraph at lines 555--565
 <Analisi dati/Immagini/verde/fit_parziale_verde_0.png, id=174, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/fit_parziale_verde_0.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/fit_parziale_verde_0.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/fit_parziale_verde_0.png  used on input line 591.
+Package pdftex.def Info: Analisi dati/Immagini/verde/fit_parziale_verde_0.png  used on input line 598.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 <Analisi dati/Immagini/verde/fit_parziale_verde_1.png, id=175, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/verde/fit_parziale_verde_1.png Graphic file (type png)
 <use Analisi dati/Immagini/verde/fit_parziale_verde_1.png>
-Package pdftex.def Info: Analisi dati/Immagini/verde/fit_parziale_verde_1.png  used on input line 598.
+Package pdftex.def Info: Analisi dati/Immagini/verde/fit_parziale_verde_1.png  used on input line 605.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 
 
@@ -1220,66 +1213,54 @@ Package pdftex.def Info: Analisi dati/Immagini/verde/fit_parziale_verde_1.png  u
 <Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png, id=186, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png  used on input line 609.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png  used on input line 616.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 <Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png, id=187, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png  used on input line 616.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png  used on input line 623.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 
 
-<Analisi dati/Immagini/rosso/shift/shit_da_32/rosso_fit_best_offset.png, id=189, 798.985pt x 574.145pt>
-File: Analisi dati/Immagini/rosso/shift/shit_da_32/rosso_fit_best_offset.png Graphic file (type png)
-<use Analisi dati/Immagini/rosso/shift/shit_da_32/rosso_fit_best_offset.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/shift/shit_da_32/rosso_fit_best_offset.png  used on input line 643.
-(pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
-
-Overfull \hbox (0.71239pt too wide) in paragraph at lines 652--662
- [][] 
- []
-
-<Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png, id=190, 798.985pt x 574.145pt>
+<Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png, id=188, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png  used on input line 678.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png  used on input line 649.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 
-
-[8 <./Analisi dati/Immagini/verde/fit_parziale_verde_1.png> <./Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png> <./Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png> <./Analisi dati/Immagini/rosso/shift/shit_da_32/rosso_fit_best_offset.png>]
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 689--701
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 659--671
  [][] 
  []
 
 
-Overfull \hbox (0.71239pt too wide) in paragraph at lines 709--719
+Overfull \hbox (0.71239pt too wide) in paragraph at lines 679--689
  [][] 
  []
 
-<Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png, id=200, 798.985pt x 574.145pt>
+
+
+[8 <./Analisi dati/Immagini/verde/fit_parziale_verde_1.png> <./Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png> <./Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png> <./Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png>]
+<Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png, id=198, 798.985pt x 574.145pt>
 File: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png Graphic file (type png)
 <use Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png>
-Package pdftex.def Info: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png  used on input line 726.
+Package pdftex.def Info: Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png  used on input line 696.
 (pdftex.def)             Requested size: 214.77037pt x 154.32912pt.
 
 
 
-Underfull \hbox (badness 2894) in paragraph at lines 777--779
+Underfull \hbox (badness 2894) in paragraph at lines 747--749
 \T1/cmr/m/n/10 Dividendo en-tram-bi i mem-bri per $\OML/cmm/m/it/10 x[] \OT1/cmr/m/n/10 =
  []
 
 
-Overfull \hbox (0.53535pt too wide) in paragraph at lines 794--802
- [][] 
- []
+
+[9 <./Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png>]
 
 
 
-[9 <./Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_fit_best_offset.png> <./Analisi dati/Immagini/rosso/shift/shif_32_41/rosso_residui.png>]
+[10
 
-
-
-[10] (esperienza6.aux)
+] (esperienza6.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-03-26>
@@ -1292,17 +1273,17 @@ Package rerunfilecheck Info: File `esperienza6.out' has not changed.
 (rerunfilecheck)             Checksum: B4857928FC475A692519B47E08612D14;1560.
  ) 
 Here is how much of TeX's memory you used:
- 55931 strings out of 469959
- 1351159 string characters out of 5469834
- 2006221 words of memory out of 5000000
- 81984 multiletter control sequences out of 15000+600000
+ 55922 strings out of 469959
+ 1350588 string characters out of 5469834
+ 2005219 words of memory out of 5000000
+ 81977 multiletter control sequences out of 15000+600000
  651504 words of font info for 107 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,12n,96p,717b,1343s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 88i,12n,96p,642b,1343s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on esperienza6.pdf (10 pages, 540913 bytes).
+Output written on esperienza6.pdf (10 pages, 528591 bytes).
 PDF statistics:
- 580 PDF objects out of 1000 (max. 8388607)
- 61 named destinations out of 1000 (max. 500000)
- 332 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 584 PDF objects out of 1000 (max. 8388607)
+ 59 named destinations out of 1000 (max. 500000)
+ 327 words of extra memory for PDF output out of 10000 (max. 10000000)
 
