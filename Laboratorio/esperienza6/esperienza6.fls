@@ -388,6 +388,12 @@ INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-s
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\tex\latex\caption\ltcaption.sty
+INPUT .\esperienza6.out
+INPUT .\esperienza6.out
+INPUT esperienza6.out
+INPUT esperienza6.out
+INPUT .\esperienza6.out
+INPUT .\esperienza6.out
 OUTPUT esperienza6.out
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm1728.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1728.tfm
@@ -428,9 +434,10 @@ INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cme
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm1440.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1440.tfm
-OUTPUT esperienza6.toc
-INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0900.tfm
-INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx0900.tfm
+INPUT .\esperienza6.toc
+INPUT .\esperienza6.toc
+INPUT esperienza6.toc
+INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1000.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
@@ -448,6 +455,9 @@ INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cme
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbsy10.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy7.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy5.tfm
+OUTPUT esperienza6.toc
+INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0900.tfm
+INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx0900.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\tcrm1000.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0700.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecrm0500.tfm
@@ -461,7 +471,6 @@ INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx9.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib9.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy9.tfm
 INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1200.tfm
-INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecbx1000.tfm
 INPUT .\Analisi dati\Immagini\verde\raw\verde_fit.png
 INPUT .\Analisi dati\Immagini\verde\raw\verde_fit.png
 INPUT .\Analisi dati\Immagini\verde\raw\verde_fit.png
@@ -484,14 +493,27 @@ INPUT .\Analisi dati\Immagini\verde\raw\verde_residui.png
 INPUT .\Analisi dati\Immagini\verde\raw\verde_residui.png
 INPUT .\Analisi dati\Immagini\verde\raw\verde_residui.png
 INPUT .\Analisi dati\Immagini\verde\raw\verde_residui.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit_nonmod.png
-INPUT C:\Users\manue\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ectt1000.tfm
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_fit.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_hist.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
+INPUT .\Analisi dati\Immagini\rosso\raw\rosso_residui.png
 INPUT .\Analisi dati\Immagini\rosso\shift_rosso.png
 INPUT .\Analisi dati\Immagini\rosso\shift_rosso.png
 INPUT .\Analisi dati\Immagini\rosso\shift_rosso.png
@@ -586,12 +608,8 @@ INPUT .\Analisi dati\Immagini\rosso\shift\shif_32_41\rosso_residui.png
 INPUT esperienza6.aux
 INPUT .\esperienza6.out
 INPUT .\esperienza6.out
-INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
-INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm0900.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm0900.pk
-INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1000.pk
-INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1000.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1200.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1200.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm0700.pk
@@ -600,6 +618,8 @@ INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcr
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcrm1000.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx0900.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx0900.pk
+INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1000.pk
+INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1000.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1440.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecbx1440.pk
 INPUT C:\Users\manue\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ecrm1000.pk
