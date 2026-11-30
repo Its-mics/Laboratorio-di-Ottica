@@ -823,6 +823,7 @@ si osserva che sono compatibili tra loro. È dunque ragionevole assumere come la
 2d = \frac{2d_{verde} + 2d_{rosso}}{2}  = (4.32 \pm 0,01) \cdot 10^{-1} \text{mm}
 \]
 
+\onecolumn
 \section{tabelle con i dati}
  \subsection{tabella dati laser verde}
 
@@ -929,27 +930,36 @@ si osserva che sono compatibili tra loro. È dunque ragionevole assumere come la
 \end{center}
 
 
-
+\noindent \textbf{Nota} Fino alla misura 26 è stata utilizzata la scala dei 200 mV, dalla misura 27 alla misura 39 la scala dei 2 V, dalla misura 30 alla misura 34 la scala dei 20 V, dalla 35 alla 37 di nuovo utilizzando quella da 2 V e infine le restanti misure con la cala da 200 mV.
 \subsection{tabella dati laser rosso}
 
+
+\small
 \begin{longtable}{
-  S[table-format=2.0]
-  S[table-format=-2.2]
-  S[table-format=3.2e1]
-  S[table-format=1.2e-1]
-  S[table-format=3.4]
+    r
+    S[table-format=-2.2]
+    S[table-format=1.2e+1]
+    S[table-format=1.2e1, exponent-mode=scientific, print-zero-exponent=false]
+    S[table-format=4.4]
 }
-\caption{Misure di voltaggio in funzione della posizione del fotodiodo.} \label{tab:misure_2} \\
+\caption{Misure di voltaggio in funzione della posizione del fotodiodo.}
+\label{tab:misure_fotodiodo} \\
 \toprule
-{\# Misura} & {$X$ Posizione} & {Voltaggio laser} & {Voltaggio fondo} & {Voltaggio misurato} \\
-            & {(mm)}          & {(V)}             & {(V)}             & {(V)} \\
+{\textbf{\# MISURA}} &
+{\textbf{X = Posizione Fotodiodo (mm)}} &
+{\textbf{Voltaggio laser (V)}} &
+{\textbf{Voltaggio fondo (V)}} &
+{\textbf{Voltaggio misurato}} \\
 \midrule
 \endfirsthead
 
 \multicolumn{5}{c}{\tablename\ \thetable\ -- \textit{Continua dalla pagina precedente}} \\
 \toprule
-{\# Misura} & {$X$ Posizione} & {Voltaggio laser} & {Voltaggio fondo} & {Voltaggio misurato} \\
-            & {(mm)}          & {(V)}             & {(V)}             & {(V)} \\
+{\textbf{\# MISURA}} &
+{\textbf{X = Posizione Fotodiodo (mm)}} &
+{\textbf{Voltaggio laser (V)}} &
+{\textbf{Voltaggio fondo (V)}} &
+{\textbf{Voltaggio misurato}} \\
 \midrule
 \endhead
 
@@ -1023,5 +1033,7 @@ si osserva che sono compatibili tra loro. È dunque ragionevole assumere come la
 60 & 30,00  & 1,20E+00 & 1,00E+00 & 0,2000   \\
 
 \end{longtable}
+
+\noindent \textbf{Nota}: Fino alla misura 26 è stata utilizzata la scala da 200 mV, dalla misura 26 fino alla misura 34 si è utilizzata la scala da 2 V, dalla misura 34 alla misura 60 si è tornati con la scala dei 200 mV.
 
 \end{document}
