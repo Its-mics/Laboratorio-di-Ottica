@@ -6516,6 +6516,248 @@ Imponiamo ora la condizione di \textbf{interferenza distruttiva} tra $E_1$ ed $E
 \]
 Scegliendo opportunamente l'indice di rifrazione $n$ (o lo spessore $h$) è quindi possibile ottenere interferenza distruttiva in riflessione. Tuttavia, questa condizione vale esattamente per una sola lunghezza d'onda $\lambda$: le altre lunghezze d'onda vengono in parte riflesse, ed è per questo motivo che su alcuni rivestimenti antiriflesso si osservano riflessi con sfumature di vari colori.
 
+\chapter{Attività ottica}
+\noindent L'attività ottica è il fenomeno per il quale alcuni materiali cambiano lo stato di polarizzazione della luce che li attraversa.
+L'esempio più classico è quello del polarizzatore.
+
+\noindent Ci sono materiali che ruotano la direzione di polarizzazione di un fascio polarizzato linearmente. Per questi materiali si parla di
+\textit{potere rotatorio specifico}.
+
+\noindent A seconda del tipo di materiale, la rotazione può essere levogira o destrogira. Ne sono un esempio le sostanze organiche e il
+quarzo cristallino. Sono otticamente attivi anche alcuni zuccheri.
+
+\noindent Questo fenomeno può dipendere anche da $\lambda$.
+
+\noindent Quando la luce incontra una sostanza \textit{chirale}, cioè non simmetrica per riflessione, l'indice di rifrazione può essere
+diverso per la polarizzazione circolare destra e sinistra. Se l'onda ha una frequenza troppo elevata e non
+riesce ad ``avvitarsi'', oppure una lunghezza d'onda talmente grande da non risentire della struttura del materiale analizzato,
+l'effetto è trascurabile.
+
+\noindent Formalizziamo tutto ciò. Avremo due indici di rifrazione, $n_R \rightarrow k_R$ e $n_S \rightarrow k_S$.
+Utilizziamo la notazione dei vettori di Jones:
+\begin{align*}
+\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i(k_R z - \omega t)}, \qquad
+\begin{pmatrix} 1 \\ i \end{pmatrix} e^{i(k_S z - \omega t)}.
+\end{align*}
+Supponiamo che prima di entrare nel mezzo l'onda sia polarizzata linearmente lungo $x$:
+\[
+\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} + \begin{pmatrix} 1 \\ i \end{pmatrix}\right].
+\]
+Dopo essere passata nel mezzo, a $z=l$ (omettendo il fattore temporale $e^{-i\omega t}$) abbiamo:
+\[
+\frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{ik_R l} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{ik_S l}\right]
+= \frac{1}{2}\, e^{i\psi}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i\phi} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{-i\phi}\right],
+\]
+definendo
+\[
+\phi = \frac{k_R - k_S}{2}\, l, \qquad \psi = \frac{k_R + k_S}{2}\, l .
+\]
+Utilizzando la formula di Eulero otteniamo
+\[
+e^{i\psi}\begin{pmatrix} \cos\phi \\ \sin\phi \end{pmatrix}.
+\]
+
+\noindent Abbiamo quindi una nuova onda, polarizzata linearmente lungo una direzione ruotata di un angolo $\phi$ rispetto a quella iniziale, con una fase aggiuntiva $\psi$.
+Quest'ultima è il ritardo dovuto al fatto che l'onda ha attraversato un mezzo con un certo indice di rifrazione.
+
+\noindent Usando $k = n\,\omega/c = 2\pi n/\lambda$ possiamo riscrivere
+\[
+\phi = \left[n_R(\lambda) - n_S(\lambda)\right]\frac{\pi l}{\lambda}, \qquad
+\psi = \left[n_R(\lambda) + n_S(\lambda)\right]\frac{\pi l}{\lambda}.
+\]
+Definiamo il \textit{potere rotatorio}:
+\[
+\delta = \frac{\phi}{l} = \frac{\pi}{\lambda}\,(n_R - n_S).
+\]
+
+\section{Esperienza 8: Potere rotatorio dello zucchero}
+\noindent Utilizzeremo due laser, verde e rosso. Da $\delta = \phi/l = \frac{\pi}{\lambda} (n_R - n_S)$ ci aspettiamo che il potere rotatorio non cambi
+fra i due laser, in quanto le $\lambda$ sono molto vicine.
+
+\noindent Allarghiamo il fascio laser perché vogliamo evitare che il fotodiodo vada in saturazione (anche se probabilmente ci andrà lo stesso,
+perché in questo caso il fascio non viene allargato di nuovo dalla fenditura) e per via della difficoltà nell'allineare il fascio con il fotodiodo,
+anche in virtù della legge di Snell e del fatto che, aumentando la concentrazione, l'indice di rifrazione cambia.
+Avremo poi due polarizzatori intervallati da una vasca con la soluzione di zucchero.
+
+\noindent La concentrazione sarà data da
+\[
+c_z = \frac{m_z}{m_z + m_a}.
+\]
+
+\noindent Il problema della saturazione del fotodiodo può essere risolto sfruttando la legge di Malus: a noi non interessa la vera direzione di polarizzazione,
+ci basta analizzare la posizione del minimo e vedere come cambia al variare della concentrazione.
+
+\noindent Ma abbiamo visto, con l'esperienza dell'angolo di Brewster, che misurare la posizione del minimo non è facile.
+Per capire qual è il vero minimo, misuro anche le intensità della luce vicino al supposto minimo, dopodiché faccio un fit su queste misure:
+\[
+V = A (\theta - B)^2 + C.
+\]
+Bastano quindi circa 5 misure ($\pm 10^\circ$ dal minimo individuato) per determinare la vera posizione del minimo.
+
+\noindent L'errore su $B$ è dell'ordine di $\sqrt{5}$, perché ...
+
+\noindent Il potere rotatorio della nostra soluzione può essere scritto come
+\[
+\delta_{tot} = \delta_a c_a + \delta_z c_z.
+\]
+Ma l'acqua non ha potere rotatorio, quindi
+\[
+\delta_{tot} = \delta_z c_z.
+\]
+
+\noindent Posso riportare in un grafico l'andamento trovato; da quanto detto sopra mi aspetto una retta
+$\delta_{tot} = \delta_{z} c_z + \delta_0$.
+Posso dunque ottenere la pendenza della retta, $\delta_z$, ossia il potere rotatorio dello zucchero puro:
+\[
+\delta_z \pm \sigma_{\delta_z} \rightarrow n_R - n_S \pm \sigma_{n_R - n_S}.
+\]
+
+\noindent Abbiamo anche un errore non trascurabile sulla lunghezza della vaschetta e sulla concentrazione dello zucchero.
+
+\noindent Conviene fare tante misure per stimare meglio l'andamento della retta ed evitare di arrivare alla saturazione della soluzione.
+In generale aggiungiamo poco zucchero alla volta; quando facciamo fatica a sciogliere lo zucchero ci fermiamo (l'obiettivo è di 10 misure).
+Questo ci permette anche di verificare che l'andamento sia lineare.
+Ogni nuova concentrazione introduce una correlazione con la misura precedente (perché gli errori sulle concentrazioni precedenti si vanno a ``sommare'').
+
+\noindent Per evitare questo problema, pesiamo la quantità totale di zucchero e, ogni volta che ne togliamo una parte, pesiamo la quantità rimanente.
+La massa di zucchero aggiunta sarà data dalla differenza fra le due quantità. Se supponiamo che la prima misura abbia errore nullo, non abbiamo più correlazione
+fra le varie misure (rimarrebbe sempre una correlazione con la prima misura, da cui l'ipotesi di errore nullo).
+
+\noindent Finita la prima sequenza di misure, dobbiamo ripeterle, ricordando che il livello dell'acqua deve essere appena sufficiente a coprire il fascio laser:
+se il fascio comincia a riflettersi sul pelo dell'acqua o sul fondo, dati gli angoli di incidenza abbiamo riflessione totale, e questo cambia la fase dell'onda.
+Meno acqua ho, maggiore sarà l'effetto dell'aggiunta dello zucchero.
+
+\noindent Per la seconda sequenza, invece di buttare la soluzione, partiamo dalla concentrazione finale della misura precedente e aggiungiamo
+acqua per diminuire la concentrazione, anche perché aggiungere acqua è più facile che sciogliere lo zucchero. Ma aggiungere acqua da sola non basta,
+per via delle diverse densità dello sciroppo e dell'acqua pura.
+
+\noindent L'errore sull'aggiunta di una massa di zucchero è molto più significativo rispetto a quello sulla massa d'acqua, quindi la seconda
+parte dell'esperienza non avrà più correlazione con la misura iniziale di concentrazione (assumendo trascurabile l'errore al denominatore).
+
+\section{Mezzi birinfrangenti}
+Per \textit{mezzo birifrangente} intendiamo un mezzo il cui indice di rifrazione dipende dalla direzione di polarizzazione della luce rispetto agli assi di simmetria del mezzo.
+I più semplici sono i \textit{mezzi birifrangenti uniassiali}: esistono due indici di rifrazione, associati a due direzioni tra loro ortogonali.
+Un esempio è il plexiglass.
+Esso viene prodotto a partire da un materiale fluido che viene schiacciato e ridotto a lastra. I polimeri che lo costituiscono tendono a disporsi
+orizzontalmente, quindi una direzione privilegiata è quella dello schiacciamento e l'altra è quella ortogonale. Se dalla lastra si ricavano dei cilindri,
+avremo due indici di rifrazione, associati a due direzioni ortogonali del cilindro.
+
+\noindent Prendiamo un raggio laser che incide su un polarizzatore e posizioniamo il cilindro dopo di esso.
+Potremo osservare la propagazione del raggio, perché il plexiglass permette alla luce di diffondersi.
+Se riesco a vedere il raggio, so che il campo elettrico oscillava in direzione ortogonale rispetto alla direzione di osservazione,
+perché un elettrone che oscilla emette radiazione soprattutto lungo le direzioni ortogonali a quella di oscillazione.
+
+\noindent Se guardo il plexiglass dalla base del cilindro, osservo due assi, uno parallelo e uno ortogonale.
+Se vi faccio incidere luce polarizzata linearmente, le due componenti in cui posso decomporre il fascio
+vengono propagate in modo diverso ($n_\perp$, $n_\parallel$). Inizialmente la polarizzazione rimane lineare; poi,
+a causa della differenza di fase, il fascio passa da lineare a ellittico, a circolare, per poi tornare lineare, in direzione
+ortogonale rispetto alla prima.
+
+\noindent Per quantificare ciò, la differenza di fase accumulata dopo una lunghezza $l$ è
+\[
+\Delta \phi = (k_\perp - k_\parallel)\, l = (n_\perp - n_\parallel)\,\frac{2\pi l}{\lambda}.
+\]
+Utilizzando i vettori di Jones, con la polarizzazione iniziale a $45^\circ$ rispetto agli assi del cilindro, a $z=l$ (omettendo $e^{-i\omega t}$) abbiamo:
+\begin{align*}
+\frac{1}{2}\begin{pmatrix} 1 \\ 0 \end{pmatrix} e^{i k_\parallel l} + \frac{1}{2}\begin{pmatrix} 0 \\ 1 \end{pmatrix} e^{i k_\perp l}
+&= \frac{1}{2}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ e^{i\Delta\phi} \end{pmatrix} \\
+&= \frac{1}{2}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ \cos\Delta\phi + i\sin\Delta\phi \end{pmatrix}.
+\end{align*}
+Per $\Delta\phi = 0$ la luce è polarizzata linearmente a $+45^\circ$; per $\Delta\phi = \pi/2$ è polarizzata circolarmente,
+$(1,\, i)^T$; per $\Delta\phi = \pi$ è di nuovo lineare, $(1,\, -1)^T$, cioè ruotata di $90^\circ$ rispetto alla polarizzazione iniziale.
+
+\noindent In laboratorio possiamo osservare questo effetto guardando il fascio lateralmente. Le cariche del materiale, messe in oscillazione dal campo elettrico,
+irradiano come dipoli con intensità $\propto \sin^2\alpha$, dove $\alpha$ è l'angolo fra la direzione di oscillazione e quella di osservazione:
+lungo l'asse del dipolo non viene emessa luce. L'intensità vista dall'osservatore è quindi proporzionale al quadrato della componente di $\vec{E}$
+perpendicolare alla sua linea di vista. Un osservatore che guarda lungo la direzione della polarizzazione iniziale vede dunque un minimo all'ingresso;
+procedendo lungo il cilindro, la polarizzazione ruota verso la direzione ortogonale e l'intensità diffusa aumenta, fino a un massimo per $\Delta\phi = \pi$.
+Si trova
+\[
+I(z) \propto \sin^2\!\left(\frac{\Delta\phi(z)}{2}\right) = \sin^2\!\left(\frac{\pi\,(n_\perp - n_\parallel)\,z}{\lambda}\right),
+\]
+con periodo spaziale $\lambda/|n_\perp - n_\parallel|$.
+
+\noindent Il numero di periodi dell'oscillazione contenuti nella lunghezza $l$ del cilindro è
+\[
+N = \frac{|n_\perp - n_\parallel|\, l}{\lambda},
+\]
+perché il periodo spaziale è $\lambda/|n_\perp - n_\parallel|$. Una variazione di indice $|\Delta n| = \lambda/l$ produce un periodo completo.
+Con $\lambda \simeq 600\,\mathrm{nm}$ e $l \simeq 3\,\mathrm{mm}$ si ha
+\[
+\frac{\lambda}{l} \simeq 2 \times 10^{-4},
+\]
+mentre per il plexiglass $|\Delta n|$ è dell'ordine di $10^{-5}$--$10^{-4}$ (birifrangenza da sforzi). In questa situazione il cilindro contiene al più
+pochi periodi, e una frazione di periodo è difficile da leggere guardando il fascio.
+
+\noindent Per questo conviene misurare direttamente lo sfasamento $\Delta\phi$ tramite lo stato di polarizzazione in uscita, ruotando l'analizzatore
+(oppure variando $\lambda$ e contando le oscillazioni di intensità fra due polarizzatori), invece di misurare separatamente $n_\parallel$ e $n_\perp$.
+Misurare $n_\parallel$ e $n_\perp$ in modo assoluto richiede una precisione $\sigma_n \ll |\Delta n| \sim 10^{-5}$, molto difficile da ottenere.
+Misurando invece $\Delta\phi$ con incertezza $\sigma_{\Delta\phi}$ si ottiene direttamente la differenza:
+\[
+\sigma_{\Delta n} = \frac{\lambda}{2\pi l}\,\sigma_{\Delta\phi}.
+\]
+Con $\sigma_{\Delta\phi}\sim 0.05\,\mathrm{rad}$ si ha $\sigma_{\Delta n}\sim 2\times10^{-6}$. La differenza è misurata in modo diretto e la maggior parte degli errori
+sistematici comuni a $n_\parallel$ e $n_\perp$ si cancella.
+
+\section{Esperienza di Michelson}
+Per come è composto l'esperimento, esso può essere modellato come se avessimo due sorgenti virtuali $S_1$ ed $S_2$, a distanza $d = 2(d_1 - d_2)$.
+L'intensità sullo schermo sarà data da
+\[
+I = I_0 + I_0 + 2I_0\cos(kd) = 2I_0\left[1 + \cos(kd)\right],
+\]
+con interferenza dovuta alla differenza di cammino ottico. Questa cambia al muoversi di uno dei due specchi.
+Se gli specchi non sono perfettamente perpendicolari fra loro (cioè le immagini virtuali delle sorgenti non sono allineate lungo l'asse),
+si osservano ancora fenomeni di interferenza, con una figura di frange diversa.
+
+\noindent Se mettiamo nel percorso di uno dei due raggi un contenitore di lunghezza $z$ con del gas, lo sfasamento (andata e ritorno) è
+\[
+\Delta \phi = 2k(d_2 - z) + 2k'z - 2kd_1 = 2k(d_2 - d_1) + 2k(n-1)z,
+\]
+dove $k' = nk$.
+
+\noindent Riempiendo lentamente il contenitore, cambia il cammino ottico e l'intensità sullo schermo oscilla in funzione della pressione (cioè della densità) del gas.
+Contando il numero $N$ di periodi (frange) che passano, ricaviamo l'indice di rifrazione, poiché la variazione di fase dovuta al gas è
+\[
+\Delta\phi_{gas} = 2k(n-1)z = 2\pi N
+\quad\Rightarrow\quad
+n - 1 = \frac{N\lambda}{2z}.
+\]
+Ipotizziamo $z = 10\,\mathrm{cm}$, $n = 1.0003$ e $\lambda = 590\,\mathrm{nm}$. Otteniamo
+\[
+N = \frac{2(n-1)z}{\lambda} \simeq 1\times10^{2}.
+\]
+
+\noindent Nel caso in cui nel contenitore mettessimo un liquido, lo spostamento di una frangia (da un massimo al massimo successivo) corrisponde a una variazione
+\[
+\Delta n = \frac{\lambda}{2z}.
+\]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

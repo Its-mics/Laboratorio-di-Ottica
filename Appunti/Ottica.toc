@@ -30,3 +30,7 @@
 \contentsline {section}{\numberline {5.6}Caso a $N$ fenditure: Reticolo di diffrazione}{82}{section.5.6}%
 \contentsline {section}{\numberline {5.7}Biprisma di Fresnel}{83}{section.5.7}%
 \contentsline {subsection}{\numberline {5.7.1}Specchio antiriflesso}{85}{subsection.5.7.1}%
+\contentsline {chapter}{\numberline {6}Attività ottica}{87}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Esperienza 8: Potere rotatorio dello zucchero}{88}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Mezzi birinfrangenti}{89}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Esperienza di Michelson}{91}{section.6.3}%

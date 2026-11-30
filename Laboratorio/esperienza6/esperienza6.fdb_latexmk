@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795949167.60584 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" "esperienza6.pdf" "esperienza6" 1795949171.13443 0
+["pdflatex"] 1796033792.67949 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" "esperienza6.pdf" "esperienza6" 1796033797.15326 0
   "Analisi dati/Immagini/rosso/chi2_slice_C_0.png" 1795940016 13424 843783b3859f3c2d77b21aeb62247e9d ""
   "Analisi dati/Immagini/rosso/fit_parziale_rosso_0.png" 1795943006 19803 32fa7aed288f101098626dd3a5709ea7 ""
   "Analisi dati/Immagini/rosso/fit_parziale_rosso_1.png" 1795943006 19129 dd2020d175fda27a6f1faceb589e7508 ""
@@ -28,6 +28,7 @@
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecrm0900.pk" 1748538833 21356 170c7746aaa17516dca07970cc65f803 ""
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecrm1000.pk" 1745730623 23808 adec132791b9fc4ddddfa7181ed788bf ""
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecrm1200.pk" 1745730630 28440 1ec4744ae2ea389ecfe4bafc0d5ad269 ""
+  "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecti0900.pk" 1751289285 28820 fdd25f1e4b931a54d54f3aeccfc5977f ""
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1000.pk" 1746380982 11548 3d3804846c5eaeeff4fa0fa034a6289a ""
   "C:/Users/manue/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1745473716 13148213 8c8187dafc6b6c91837edfc68c8dcba1 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecbx0900.tfm" 993058354 3200 f959f56c26f697d341ba38dba18fe1f8 ""
@@ -43,6 +44,7 @@
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1200.tfm" 993058526 3152 4850ff0163852b7fab34bd55e1197f28 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1440.tfm" 993058528 3168 3bd7b08ba4330af81521911744311212 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1728.tfm" 993058528 3168 11457c8185ce67fb79662ba8b03d6db1 ""
+  "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecti0900.tfm" 993058718 2840 ee8ddc1ae849c174661b3a0424c5b864 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/tcrm1000.tfm" 993058908 1436 c7f957a372ef2fbe93c0982f96625e12 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmbsy5.tfm" 1233951848 1120 1e8878807317373affa7f7bba4cf2f6a ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmbsy6.tfm" 1233951848 1124 14ccf5552bc7f77ca02a8a402bea8bfb ""
@@ -314,11 +316,11 @@
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/x11nam.def" 1729261622 9125 edad0294b4f7dd6df8c57b02b40a0855 ""
   "C:/Users/manue/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729261622 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" 1795949164 34727 eae35fa21060b4991c7eb19fbd3bdfaa ""
-  "esperienza6.aux" 1795949170 11469 6622ad0933a7614d2ba064212e564f14 "pdflatex"
-  "esperienza6.out" 1795949170 1560 b4857928fc475a692519b47e08612d14 "pdflatex"
-  "esperienza6.tex" 1795949164 34727 eae35fa21060b4991c7eb19fbd3bdfaa ""
-  "esperienza6.toc" 1795949170 910 757af4ec5022f9ef421f65f45f2769bb "pdflatex"
+  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza6/esperienza6.tex" 1796033781 43222 aee243ff7b43cb1c5762c798b17a9a0a ""
+  "esperienza6.aux" 1796033796 12766 2967da4affd994db331c464a2b06ac36 "pdflatex"
+  "esperienza6.out" 1796033796 2077 bd9279237203d6f371dbbbb92c185375 "pdflatex"
+  "esperienza6.tex" 1796033781 43222 aee243ff7b43cb1c5762c798b17a9a0a ""
+  "esperienza6.toc" 1796033796 1167 e43b6164b6790e7f1f4341a6cc583261 "pdflatex"
   (generated)
   "esperienza6.aux"
   "esperienza6.log"
