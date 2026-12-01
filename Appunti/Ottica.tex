@@ -3022,7 +3022,7 @@ Quando la luce colpisce la goccia, subisce diverse interazioni, suddivisibili in
 \begin{enumerate}
     \item \textbf{Raggio di prima classe:} la parte di luce che viene immediatamente riflessa all'esterno (non contribuisce all'arcobaleno).
     \item \textbf{Raggio di seconda classe:} il raggio che subisce una rifrazione, attraversa la goccia ed esce senza subire riflessioni interne.
-    \item \textbf{Raggio di terza classe:} il raggio che subisce una rifrazione, \textit{una riflessione interna} ed esce dalla goccia verso l'osservatore. \textbf{Questo genera l'arcobaleno primario.}
+    \item \textbf{Raggio di terza classe:} il raggio che subisce una rifrazione, \textit{una riflessione interna} ed esce dalla goccia verso l'(osservator)e. \textbf{Questo genera l'arcobaleno primario.}
     \item \textbf{Raggio di quarta classe:} il raggio che subisce una rifrazione, \textit{due riflessioni interne} ed esce. \textbf{Questo genera l'arcobaleno secondario.}
 \end{enumerate}
 
@@ -6516,246 +6516,556 @@ Imponiamo ora la condizione di \textbf{interferenza distruttiva} tra $E_1$ ed $E
 \]
 Scegliendo opportunamente l'indice di rifrazione $n$ (o lo spessore $h$) è quindi possibile ottenere interferenza distruttiva in riflessione. Tuttavia, questa condizione vale esattamente per una sola lunghezza d'onda $\lambda$: le altre lunghezze d'onda vengono in parte riflesse, ed è per questo motivo che su alcuni rivestimenti antiriflesso si osservano riflessi con sfumature di vari colori.
 
-\chapter{Attività ottica}
-\noindent L'attività ottica è il fenomeno per il quale alcuni materiali cambiano lo stato di polarizzazione della luce che li attraversa.
-L'esempio più classico è quello del polarizzatore.
 
-\noindent Ci sono materiali che ruotano la direzione di polarizzazione di un fascio polarizzato linearmente. Per questi materiali si parla di
-\textit{potere rotatorio specifico}.
 
-\noindent A seconda del tipo di materiale, la rotazione può essere levogira o destrogira. Ne sono un esempio le sostanze organiche e il
-quarzo cristallino. Sono otticamente attivi anche alcuni zuccheri.
+\section{Attività ottica}
 
-\noindent Questo fenomeno può dipendere anche da $\lambda$.
+L'attività ottica è il fenomeno per il quale alcuni materiali modificano lo stato di polarizzazione della luce che li attraversa (un esempio classico di dispositivo che altera la polarizzazione è il polarizzatore).
+Esistono in particolare materiali in grado di ruotare la direzione di polarizzazione di un fascio polarizzato linearmente: per descrivere questa proprietà si parla di \textit{potere rotatorio specifico}. A seconda della sostanza, la rotazione può essere \textbf{levogira} o \textbf{destrogira}; ne sono esempi molte sostanze organiche, il quarzo cristallino e diversi zuccheri. Questo fenomeno, coinvolgendo la propagazione di onde elettromagnetiche nella materia, può dipendere anche dalla lunghezza d'onda $\lambda$.
 
-\noindent Quando la luce incontra una sostanza \textit{chirale}, cioè non simmetrica per riflessione, l'indice di rifrazione può essere
-diverso per la polarizzazione circolare destra e sinistra. Se l'onda ha una frequenza troppo elevata e non
-riesce ad ``avvitarsi'', oppure una lunghezza d'onda talmente grande da non risentire della struttura del materiale analizzato,
-l'effetto è trascurabile.
+\subsection*{Origine fisica: chiralità}
 
-\noindent Formalizziamo tutto ciò. Avremo due indici di rifrazione, $n_R \rightarrow k_R$ e $n_S \rightarrow k_S$.
-Utilizziamo la notazione dei vettori di Jones:
+Quando la luce attraversa una sostanza \textit{chirale}, cioè priva di simmetria per riflessione (analogamente a oggetti come i fusilli o le viti), l'indice di rifrazione può assumere valori diversi per la polarizzazione circolare destra ($n_R$) e per quella sinistra ($n_S$).
+Se il verso di avvolgimento della polarizzazione circolare concorda con l'elicità (il verso della ``vite'') delle molecole del materiale, il campo elettrico riesce a spostare gli elettroni lungo l'avvolgimento compiendo lavoro, e parte dell'energia dell'onda viene assorbita o interagisce più fortemente; per la polarizzazione opposta, invece, ciò non avviene.
+
+Questo meccanismo spiega anche la dipendenza dalla lunghezza d'onda $\lambda$:
+\begin{itemize}
+    \item se l'onda (polarizzata nel verso ``giusto'') ha una frequenza troppo elevata ($\lambda$ troppo piccola), non riesce ad ``avvitarsi'' efficacemente lungo la struttura;
+    \item se invece ha una frequenza troppo bassa ($\lambda$ molto grande rispetto alle dimensioni molecolari), l'onda ``salta oltre'' la struttura senza risentirne;
+    \item per la polarizzazione ``sbagliata'', l'effetto è invece pressoché indipendente da $\lambda$.
+\end{itemize}
+Di conseguenza, la differenza tra i due indici di rifrazione risulta massima quando la lunghezza d'onda $\lambda$ è confrontabile con le dimensioni caratteristiche della struttura chirale.
+
+\subsection*{Formalizzazione con i vettori di Jones}
+
+Formalizziamo il fenomeno introducendo due distinti indici di rifrazione e numeri d'onda per le due elicità: $n_R \to k_R$ (circolare destra) e $n_S \to k_S$ (circolare sinistra).
+Nel formalismo dei vettori di Jones, le due onde circolari che si propagano lungo $z$ sono:
+\[
+    \begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i(k_R z - \omega t)}, \qquad
+    \begin{pmatrix} 1 \\ i \end{pmatrix} e^{i(k_S z - \omega t)}
+\]
+
+Supponiamo che, prima di entrare nel mezzo ($z = 0$), l'onda sia polarizzata linearmente lungo l'asse $x$; possiamo scomporla nella somma delle due componenti circolari:
+\[
+    \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} + \begin{pmatrix} 1 \\ i \end{pmatrix}\right]
+\]
+Dopo aver attraversato uno spessore $l$ di materiale ($z = l$), omettendo il fattore temporale comune $e^{-i\omega t}$, il vettore risultante è:
+\[
+    \frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{ik_R l} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{ik_S l}\right]
+    = \frac{1}{2}\, e^{i\psi}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i\phi} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{-i\phi}\right]
+\]
+dove abbiamo definito:
+\[
+    \phi = \frac{k_R - k_S}{2}\, l, \qquad \psi = \frac{k_R + k_S}{2}\, l
+\]
+(infatti $\psi + \phi = k_R l$ e $\psi - \phi = k_S l$). Applicando le formule di Eulero $e^{\pm i\phi} = \cos\phi \pm i\sin\phi$, calcoliamo esplicitamente le due componenti:
 \begin{align*}
-\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i(k_R z - \omega t)}, \qquad
-\begin{pmatrix} 1 \\ i \end{pmatrix} e^{i(k_S z - \omega t)}.
+    \frac{1}{2}\, e^{i\psi} \begin{pmatrix} e^{i\phi} + e^{-i\phi} \\ -i e^{i\phi} + i e^{-i\phi} \end{pmatrix}
+    &= \frac{1}{2}\, e^{i\psi} \begin{pmatrix} (\cos\phi + i\sin\phi) + (\cos\phi - i\sin\phi) \\ -i(\cos\phi + i\sin\phi) + i(\cos\phi - i\sin\phi) \end{pmatrix} \\
+    &= \frac{1}{2}\, e^{i\psi} \begin{pmatrix} 2\cos\phi \\ -i\cos\phi + \sin\phi + i\cos\phi + \sin\phi \end{pmatrix}
+    = e^{i\psi}\begin{pmatrix} \cos\phi \\ \sin\phi \end{pmatrix}
 \end{align*}
-Supponiamo che prima di entrare nel mezzo l'onda sia polarizzata linearmente lungo $x$:
-\[
-\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} + \begin{pmatrix} 1 \\ i \end{pmatrix}\right].
-\]
-Dopo essere passata nel mezzo, a $z=l$ (omettendo il fattore temporale $e^{-i\omega t}$) abbiamo:
-\[
-\frac{1}{2}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{ik_R l} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{ik_S l}\right]
-= \frac{1}{2}\, e^{i\psi}\left[\begin{pmatrix} 1 \\ -i \end{pmatrix} e^{i\phi} + \begin{pmatrix} 1 \\ i \end{pmatrix} e^{-i\phi}\right],
-\]
-definendo
-\[
-\phi = \frac{k_R - k_S}{2}\, l, \qquad \psi = \frac{k_R + k_S}{2}\, l .
-\]
-Utilizzando la formula di Eulero otteniamo
-\[
-e^{i\psi}\begin{pmatrix} \cos\phi \\ \sin\phi \end{pmatrix}.
-\]
 
-\noindent Abbiamo quindi una nuova onda, polarizzata linearmente lungo una direzione ruotata di un angolo $\phi$ rispetto a quella iniziale, con una fase aggiuntiva $\psi$.
-Quest'ultima è il ritardo dovuto al fatto che l'onda ha attraversato un mezzo con un certo indice di rifrazione.
+Otteniamo dunque ancora un'onda polarizzata linearmente, ma lungo una direzione ruotata di un angolo $\phi$ rispetto a quella iniziale e con una fase complessiva aggiuntiva $\psi$.
+La fase $\psi$ rappresenta il ritardo dovuto all'attraversamento di un mezzo con indice di rifrazione medio: se $k_R = k_S = k$ (ovvero $n_R = n_S$), ci si riduce semplicemente al ritardo di fase $\psi = k l$ dovuto al cammino ottico percorso, mentre la differenza di fase relativa $\phi$ si annulla e non vi è alcuna rotazione della polarizzazione.
 
-\noindent Usando $k = n\,\omega/c = 2\pi n/\lambda$ possiamo riscrivere
+Ricordando che $k = \frac{n\omega}{c} = \frac{2\pi n}{\lambda}$, possiamo riscrivere $\phi$ e $\psi$ in funzione della lunghezza d'onda:
 \[
-\phi = \left[n_R(\lambda) - n_S(\lambda)\right]\frac{\pi l}{\lambda}, \qquad
-\psi = \left[n_R(\lambda) + n_S(\lambda)\right]\frac{\pi l}{\lambda}.
+    \phi = \bigl[n_R(\lambda) - n_S(\lambda)\bigr]\frac{\pi l}{\lambda}, \qquad
+    \psi = \bigl[n_R(\lambda) + n_S(\lambda)\bigr]\frac{\pi l}{\lambda}
 \]
-Definiamo il \textit{potere rotatorio}:
+Poiché gli indici dipendono da $\lambda$ in modo differente per le due polarizzazioni, definiamo il \textbf{potere rotatorio} $\delta$ (una grandezza specifica del materiale, indipendente dallo spessore $l$ attraversato; poiché $\phi$ è proporzionale a $l$):
 \[
-\delta = \frac{\phi}{l} = \frac{\pi}{\lambda}\,(n_R - n_S).
+    \delta = \frac{\phi}{l} = \frac{\pi}{\lambda}\,\bigl(n_R - n_S\bigr)
 \]
+che rappresenta la grandezza fisica che andremo a misurare.
 
 \section{Esperienza 8: Potere rotatorio dello zucchero}
-\noindent Utilizzeremo due laser, verde e rosso. Da $\delta = \phi/l = \frac{\pi}{\lambda} (n_R - n_S)$ ci aspettiamo che il potere rotatorio non cambi
-fra i due laser, in quanto le $\lambda$ sono molto vicine.
 
-\noindent Allarghiamo il fascio laser perché vogliamo evitare che il fotodiodo vada in saturazione (anche se probabilmente ci andrà lo stesso,
-perché in questo caso il fascio non viene allargato di nuovo dalla fenditura) e per via della difficoltà nell'allineare il fascio con il fotodiodo,
-anche in virtù della legge di Snell e del fatto che, aumentando la concentrazione, l'indice di rifrazione cambia.
-Avremo poi due polarizzatori intervallati da una vasca con la soluzione di zucchero.
+In questa esperienza utilizzeremo due laser: uno verde ($\lambda = \SI{532}{\nano\meter}$) e uno rosso ($\lambda = \SI{670}{\nano\meter}$). Dalla relazione $\delta = \phi/l = \frac{\pi}{\lambda}(n_R - n_S)$, poiché le due lunghezze d'onda sono relativamente vicine, ci aspettiamo in prima analisi che il potere rotatorio non cambi sensibilmente tra i due laser.
 
-\noindent La concentrazione sarà data da
+\subsection*{Apparato sperimentale}
+
+Come nelle esperienze precedenti, allarghiamo il fascio laser mediante un sistema a due lenti per tre motivi principali:
+\begin{enumerate}
+    \item evitare che il fotodiodo vada in saturazione (anche se probabilmente tenderà comunque a saturare sul massimo, poiché in questa configurazione non c'è una fenditura a disperdere il fascio);
+    \item facilitare l'allineamento tra il fascio e la finestra del fotodiodo;
+    \item ridurre la sensibilità alle deviazioni del fascio: aggiungendo zucchero all'acqua varia l'indice di rifrazione della soluzione e, per la legge di Snell su eventuali interfacce non perfettamente ortogonali, i raggi potrebbero spostarsi in punti diversi del rivelatore; un fascio largo attenua questo problema.
+\end{enumerate}
+
+
+
+L'apparato sperimentale è composto dai seguenti elementi, disposti lungo il cammino ottico:
+
+\begin{itemize}
+  \item Fascio laser allargato (tramite 2 lenti);
+  \item Primo polarizzatore (tenuto fisso);
+  \item Vaschetta contenente acqua e zucchero;
+  \item Secondo polarizzatore (analizzatore rotante);
+  \item Fotodiodo.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth, scale=0.88]
+        % ---------- Banco ottico ----------
+        \draw[very thick, black!70] (-7.0, -1.45) -- (5.5, -1.45);
+        \draw[thick, black!50] (-7.0, -1.55) -- (5.5, -1.55);
+        \node[below, font=\scriptsize] at (-0.8, -1.62) {banco ottico};
+
+        % ---------- Laser (verde 532 nm / rosso 670 nm) ----------
+        \draw[thick, fill=gray!20, rounded corners=2pt] (-6.8, -0.25) rectangle (-5.4, 0.25);
+        \draw[thick] (-6.1, -0.25) -- (-6.1, -1.45);
+        \node[above, align=center, font=\scriptsize] at (-6.1, 0.35) {laser\\(\SI{532}{\nano\meter} / \SI{670}{\nano\meter})};
+
+        % ---------- Sistema di due lenti (espansore di fascio) ----------
+        \draw[thick, fill=cyan!20] (-4.3, 0) ellipse (0.10 and 0.58);
+        \draw[thick] (-4.3, -0.58) -- (-4.3, -1.45);
+        \node[above, font=\scriptsize] at (-4.3, 0.64) {$f_1$};
+
+        \draw[thick, fill=cyan!20] (-2.7, 0) ellipse (0.12 and 0.75);
+        \draw[thick] (-2.7, -0.75) -- (-2.7, -1.45);
+        \node[above, font=\scriptsize] at (-2.7, 0.80) {$f_2$};
+
+        \draw[<->, thin, black!75] (-4.3, -1.15) -- (-2.7, -1.15)
+            node[midway, above=1pt, font=\scriptsize] {$f_1 + f_2$};
+
+        % ---------- Fascio laser allargato ----------
+        \fill[OpticRed!10] (-2.7, -0.35) rectangle (4.75, 0.35);
+        \draw[OpticRed, thick] (-5.4, 0.05) -- (-4.3, 0.05) -- (-3.75, 0) -- (-2.7, -0.35) -- (4.75, -0.35);
+        \draw[OpticRed, thick] (-5.4, -0.05) -- (-4.3, -0.05) -- (-3.75, 0) -- (-2.7, 0.35) -- (4.75, 0.35);
+        \draw[OpticRed, thin, ->] (-2.7, 0) -- (-1.9, 0);
+        \draw[OpticRed, thin, ->] (2.6, 0) -- (3.2, 0);
+        \draw[OpticRed, thin, ->] (3.9, 0) -- (4.5, 0);
+
+        % ---------- Primo polarizzatore (fisso) ----------
+        \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (-1.4, 0) ellipse (0.15 and 0.68);
+        \draw[thick] (-1.4, -0.68) -- (-1.4, -1.45);
+        \draw[->, thick, black!80] (-1.4, -0.45) -- (-1.4, 0.45);
+        \node[above, align=center, font=\scriptsize] at (-1.4, 0.76) {polarizzatore\\(fisso)};
+
+        % ---------- Vaschetta con acqua e zucchero (lunghezza l) ----------
+        \fill[cyan!14] (-0.1, -0.48) rectangle (2.5, 0.44);
+        \draw[cyan!70!blue, thick] (-0.1, 0.44) -- (2.5, 0.44); % pelo dell'acqua appena sopra il fascio
+        \draw[thick, PoliBlue] (-0.1, -0.48) rectangle (2.5, 0.65);
+        \draw[thick] (0.3, -0.48) -- (0.3, -1.45);
+        \draw[thick] (2.1, -0.48) -- (2.1, -1.45);
+        \node[above, align=center, font=\scriptsize] at (1.2, 0.72) {vaschetta\\(acqua + zucchero)};
+
+        % Quota lunghezza l della vaschetta
+        \draw[<->, thick, black!80] (-0.1, -0.82) -- (2.5, -0.82)
+            node[midway, fill=white, inner sep=1.5pt, font=\scriptsize] {$l$};
+
+        % ---------- Secondo polarizzatore (analizzatore rotante) ----------
+        \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (3.6, 0) ellipse (0.15 and 0.68);
+        \draw[thick] (3.6, -0.68) -- (3.6, -1.45);
+        \draw[->, thick, black!80] (3.44, -0.38) -- (3.76, 0.38);
+        % Freccia curva indicante la rotazione dell'analizzatore
+        \draw[->, thin, black!75] (3.85, 0.48) arc[start angle=30, end angle=110, radius=0.45];
+        \node[above, align=center, font=\scriptsize] at (3.6, 0.76) {analizzatore\\(rotante)};
+
+        % ---------- Fotodiodo e voltmetro ----------
+        \draw[thick] (5.0, -0.32) -- (5.0, -1.45);
+        \draw[thick, fill=gray!20] (4.75, -0.32) rectangle (5.25, 0.32);
+        \fill[PoliBlue!80] (4.75, -0.22) rectangle (4.82, 0.22);
+        \node[above, font=\scriptsize] at (5.0, 0.40) {fotodiodo};
+
+        \draw[thick] (5.25, 0) .. controls (5.8, 0) and (5.95, -0.25) .. (5.95, -0.55);
+        \draw[thick, fill=white] (5.95, -0.85) circle (0.30) node {\small $V$};
+        \node[below, font=\scriptsize] at (6.25, -1.20) {voltmetro};
+    \end{tikzpicture}
+    \caption{Schema dell'apparato sperimentale per la misura del potere rotatorio dello zucchero (Esperienza 8).}
+\end{figure}
+
+\subsection*{Concentrazione e misura del minimo di polarizzazione}
+
+Definiamo la concentrazione in massa della soluzione zuccherina come:
 \[
-c_z = \frac{m_z}{m_z + m_a}.
+    c_z = \frac{m_z}{m_z + m_a}
+\]
+dove $m_z$ e $m_a$ sono rispettivamente le masse di zucchero e di acqua. All'aumentare di $c_z$, l'angolo di polarizzazione della luce uscente dalla vaschetta ruota progressivamente.
+
+Il problema della possibile saturazione del fotodiodo vicino al massimo di trasmissione può essere aggirato sfruttando la legge di Malus: non ci interessa misurare la direzione assoluta del massimo, bensì di quanto l'angolo ruota in funzione della concentrazione; possiamo quindi misurare la direzione ortogonale (a $90^\circ$ rispetto alla polarizzazione), ossia la \textbf{posizione del minimo} della curva $\cos^2$, dove l'intensità si annulla e il fotodiodo non satura.
+
+Come già osservato nell'esperienza sull'angolo di Brewster, stimare la posizione del minimo da una singola lettura è impreciso, poiché nell'intorno del minimo la curva è piatta e il segnale varia pochissimo. Per determinare con precisione il minimo vero, ci si posiziona prima nella zona del minimo stimato ad occhio e si eseguono circa $5$ misure intorno ad esso (spostandosi sulle tacche più vicine in un intervallo di circa $\pm 10^\circ$), effettuando poi un fit parabolico:
+\[
+    V = A(\theta - B)^2 + C
+\]
+Il parametro $B$ fornisce la posizione angolare del minimo, con un'incertezza ridotta di un fattore dell'ordine di $\sqrt{5}$ rispetto alla lettura di un singolo angolo (visto che $\sqrt{N}$).ß
+
+\subsection*{Potere rotatorio della soluzione e fit lineare}
+
+Il potere rotatorio complessivo della soluzione acqua + zucchero si esprime come media pesata sulle concentrazioni:
+\[
+    \delta_{\text{tot}} = \delta_a c_a + \delta_z c_z = \delta_a \frac{m_a}{m_a + m_z} + \delta_z \frac{m_z}{m_a + m_z}
+\]
+Poiché l'acqua pura non possiede attività ottica ($\delta_a = 0$), rimane semplicemente:
+\[
+    \delta_{\text{tot}} = \delta_z c_z
 \]
 
-\noindent Il problema della saturazione del fotodiodo può essere risolto sfruttando la legge di Malus: a noi non interessa la vera direzione di polarizzazione,
-ci basta analizzare la posizione del minimo e vedere come cambia al variare della concentrazione.
-
-\noindent Ma abbiamo visto, con l'esperienza dell'angolo di Brewster, che misurare la posizione del minimo non è facile.
-Per capire qual è il vero minimo, misuro anche le intensità della luce vicino al supposto minimo, dopodiché faccio un fit su queste misure:
+Riportando in grafico il potere rotatorio misurato $\delta = B/l$ in funzione della concentrazione $c_z$, a concentrazione nulla ($c_z = 0$) troveremo comunque un'intercetta non nulla $\delta_0$ dovuta al disallineamento iniziale tra gli assi dei due polarizzatori. Ci aspettiamo quindi un andamento lineare del tipo:
 \[
-V = A (\theta - B)^2 + C.
-\]
-Bastano quindi circa 5 misure ($\pm 10^\circ$ dal minimo individuato) per determinare la vera posizione del minimo.
-
-\noindent L'errore su $B$ è dell'ordine di $\sqrt{5}$, perché ...
-
-\noindent Il potere rotatorio della nostra soluzione può essere scritto come
-\[
-\delta_{tot} = \delta_a c_a + \delta_z c_z.
-\]
-Ma l'acqua non ha potere rotatorio, quindi
-\[
-\delta_{tot} = \delta_z c_z.
+    \delta_{\text{tot}} = \delta_z c_z + \delta_0
 \]
 
-\noindent Posso riportare in un grafico l'andamento trovato; da quanto detto sopra mi aspetto una retta
-$\delta_{tot} = \delta_{z} c_z + \delta_0$.
-Posso dunque ottenere la pendenza della retta, $\delta_z$, ossia il potere rotatorio dello zucchero puro:
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Assi cartesiani
+        \draw[->, thick, black!80] (-0.5, 0) -- (5.5, 0) node[right=2pt] {$c_z$};
+        \draw[->, thick, black!80] (0, -0.4) -- (0, 3.6) node[above=2pt] {$\delta_{\text{tot}}$};
+
+        % Retta delta_tot = delta_z * c_z + delta_0 (pendenza 0.55, intercetta 0.65)
+        \draw[OpticRed, very thick] (-0.4, 0.43) -- (4.8, 3.29);
+
+        % Intercetta delta_0 (misura di zero a concentrazione nulla)
+        \fill[PoliBlue] (0, 0.65) circle (2pt);
+        \node[left=3pt, font=\small] at (0, 0.65) {$\delta_0$};
+
+        % Linea orizzontale di riferimento e arco per indicare la pendenza delta_z
+        \draw[dashed, gray!80] (0, 0.65) -- (2.5, 0.65);
+        \draw[->, thick, PoliBlue] (1.9, 0.65) arc[start angle=0, end angle=28.8, radius=1.9];
+        \node[right=3pt, PoliBlue, font=\small] at (1.95, 1.12) {pendenza: $\delta_z$};
+    \end{tikzpicture}
+    \caption{Andamento lineare atteso del potere rotatorio della soluzione $\delta_{\text{tot}}$ in funzione della concentrazione di zucchero $c_z$.}
+\end{figure}
+
+Dalla pendenza della retta si ricava direttamente il potere rotatorio specifico dello zucchero puro $\delta_z \pm \sigma_{\delta_z}$, e da esso la differenza tra gli indici di rifrazione:
 \[
-\delta_z \pm \sigma_{\delta_z} \rightarrow n_R - n_S \pm \sigma_{n_R - n_S}.
+    \delta_z \pm \sigma_{\delta_z} \implies (n_R - n_S) \pm \sigma_{n_R - n_S}
 \]
 
-\noindent Abbiamo anche un errore non trascurabile sulla lunghezza della vaschetta e sulla concentrazione dello zucchero.
+\subsection*{Accortezze sperimentali e gestione delle incertezze}
 
-\noindent Conviene fare tante misure per stimare meglio l'andamento della retta ed evitare di arrivare alla saturazione della soluzione.
-In generale aggiungiamo poco zucchero alla volta; quando facciamo fatica a sciogliere lo zucchero ci fermiamo (l'obiettivo è di 10 misure).
-Questo ci permette anche di verificare che l'andamento sia lineare.
-Ogni nuova concentrazione introduce una correlazione con la misura precedente (perché gli errori sulle concentrazioni precedenti si vanno a ``sommare'').
+\begin{itemize}
+    \item \textbf{Lunghezza della vaschetta $l$:} l'incertezza su $l$ non è trascurabile, ma non va inclusa negli errori dei singoli punti prima del fit lineare (altrimenti introdurrebbe una correlazione sistematica comune su tutte le misure sovrastimando l'errore sui parametri). Conviene eseguire il fit direttamente su $B$ vs $c_z$ e dividere poi la pendenza per $l$ (oppure dividere per $l$ prima e propagare $\sigma_l$ soltanto a fit concluso).
 
-\noindent Per evitare questo problema, pesiamo la quantità totale di zucchero e, ogni volta che ne togliamo una parte, pesiamo la quantità rimanente.
-La massa di zucchero aggiunta sarà data dalla differenza fra le due quantità. Se supponiamo che la prima misura abbia errore nullo, non abbiamo più correlazione
-fra le varie misure (rimarrebbe sempre una correlazione con la prima misura, da cui l'ipotesi di errore nullo).
+    \item \textbf{Misura di zero ($c_z = 0$):} viene eseguita con sola acqua pura; questo punto presenta solo l'incertezza sulle ordinate $y$ e nessuna incertezza sulle ascisse $x$ ($m_z = 0$).
 
-\noindent Finita la prima sequenza di misure, dobbiamo ripeterle, ricordando che il livello dell'acqua deve essere appena sufficiente a coprire il fascio laser:
-se il fascio comincia a riflettersi sul pelo dell'acqua o sul fondo, dati gli angoli di incidenza abbiamo riflessione totale, e questo cambia la fase dell'onda.
-Meno acqua ho, maggiore sarà l'effetto dell'aggiunta dello zucchero.
+    \item \textbf{Aggiunta graduale dello zucchero e prevenzione delle correlazioni:} si aggiunge poco zucchero alla volta (verificando ogni volta che sia completamente sciolto senza residui), puntando a circa $10$ misure e fermandosi prima della saturazione della soluzione, così da verificare bene la linearità dell'andamento.
+    Se si pesasse separatamente ciascuna dose aggiunta, gli errori di pesata si sommerebbero introducendo una forte correlazione progressiva tra le concentrazioni successive. Per evitarlo, si pesa all'inizio la massa totale di zucchero nel contenitore ($M_0$) e, dopo ogni prelievo, si ripesa la massa residua ($M_i$): la massa sciolta è $m_{z,i} = M_0 - M_i$. In questo modo le misure hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta alla misura iniziale $M_0$, che risulta trascurabile).
 
-\noindent Per la seconda sequenza, invece di buttare la soluzione, partiamo dalla concentrazione finale della misura precedente e aggiungiamo
-acqua per diminuire la concentrazione, anche perché aggiungere acqua è più facile che sciogliere lo zucchero. Ma aggiungere acqua da sola non basta,
-per via delle diverse densità dello sciroppo e dell'acqua pura.
+    \item \textbf{Livello dell'acqua nella vaschetta:} conviene posizionare il fascio laser il più in basso possibile e riempire la vaschetta appena quanto basta per coprire completamente il fascio. Così facendo si evita che il fascio si rifletta sul pelo dell'acqua o sul fondo subendo riflessione totale (che altererebbe la fase dell'onda), e al contempo una minor quantità d'acqua amplifica la variazione di concentrazione a parità di zucchero aggiunto.
 
-\noindent L'errore sull'aggiunta di una massa di zucchero è molto più significativo rispetto a quello sulla massa d'acqua, quindi la seconda
-parte dell'esperienza non avrà più correlazione con la misura iniziale di concentrazione (assumendo trascurabile l'errore al denominatore).
+    \item \textbf{Seconda serie di misure con il secondo laser:} per passare al secondo laser non conviene gettare la soluzione, ma partire dalla concentrazione massima raggiunta al termine della prima sequenza e \textbf{diluire aggiungendo acqua} (poiché aggiungere acqua è molto più rapido che sciogliere altro zucchero; ad esempio, partendo con la vaschetta riempita a metà e portandola al doppio del volume si dimezza la concentrazione).
+    Occorre tuttavia mescolare accuratamente dopo ogni aggiunta e non far passare troppo tempo tra una misura e l'altra: lo sciroppo zuccherino e l'acqua pura hanno densità diverse e tendono a stratificarsi (o lo zucchero a sedimentare sul fondo), facendo dipendere la concentrazione dall'altezza attraversata dal laser (ulteriore motivo per utilizzare un fascio allargato).
 
-\section{Mezzi birinfrangenti}
-Per \textit{mezzo birifrangente} intendiamo un mezzo il cui indice di rifrazione dipende dalla direzione di polarizzazione della luce rispetto agli assi di simmetria del mezzo.
-I più semplici sono i \textit{mezzi birifrangenti uniassiali}: esistono due indici di rifrazione, associati a due direzioni tra loro ortogonali.
-Un esempio è il plexiglass.
-Esso viene prodotto a partire da un materiale fluido che viene schiacciato e ridotto a lastra. I polimeri che lo costituiscono tendono a disporsi
-orizzontalmente, quindi una direzione privilegiata è quella dello schiacciamento e l'altra è quella ortogonale. Se dalla lastra si ricavano dei cilindri,
-avremo due indici di rifrazione, associati a due direzioni ortogonali del cilindro.
+    \item \textbf{Peso dell'acqua e propagazione su $c_z$:} anche per l'acqua si usa un bottiglione pesato per differenza di massa ($m_a = M_{a,0} - M_{a,i}$). Propagando le incertezze sulla definizione $c_z = \frac{m_z}{m_z + m_a}$, si ottiene:
+    \[
+        \sigma_{c_z} = \frac{1}{(m_z + m_a)^2} \sqrt{(m_a\,\sigma_{m_z})^2 + (m_z\,\sigma_{m_a})^2}
+    \]
+    Poiché tipicamente $m_a \gg m_z$, l'errore sulla massa dello zucchero $\sigma_{m_z}$ pesa molto di più rispetto a $\sigma_{m_a}$ (sia perché è moltiplicato per $m_a$ al numeratore della propagazione, sia perché $m_z$ è più piccolo al numeratore di $c_z$).
+\end{itemize}
 
-\noindent Prendiamo un raggio laser che incide su un polarizzatore e posizioniamo il cilindro dopo di esso.
-Potremo osservare la propagazione del raggio, perché il plexiglass permette alla luce di diffondersi.
-Se riesco a vedere il raggio, so che il campo elettrico oscillava in direzione ortogonale rispetto alla direzione di osservazione,
-perché un elettrone che oscilla emette radiazione soprattutto lungo le direzioni ortogonali a quella di oscillazione.
 
-\noindent Se guardo il plexiglass dalla base del cilindro, osservo due assi, uno parallelo e uno ortogonale.
-Se vi faccio incidere luce polarizzata linearmente, le due componenti in cui posso decomporre il fascio
-vengono propagate in modo diverso ($n_\perp$, $n_\parallel$). Inizialmente la polarizzazione rimane lineare; poi,
-a causa della differenza di fase, il fascio passa da lineare a ellittico, a circolare, per poi tornare lineare, in direzione
-ortogonale rispetto alla prima.
 
-\noindent Per quantificare ciò, la differenza di fase accumulata dopo una lunghezza $l$ è
+
+\section{Mezzi birifrangenti}
+
+Per \textit{mezzo birifrangente} si intende un materiale il cui indice di rifrazione dipende dalla direzione di polarizzazione della luce rispetto agli assi di simmetria del mezzo stesso.
+I più semplici sono i \textit{mezzi birifrangenti uniassiali}, caratterizzati da due indici di rifrazione distinti associati a due direzioni tra loro ortogonali.
+
+Un esempio pratico (quello utilizzato in laboratorio) è costituito da cilindri di \textbf{plexiglass}. Il plexiglass viene prodotto a partire da un materiale fluido che viene schiacciato e laminato in lastre: i polimeri che lo compongono tendono a disporsi orizzontalmente, creando una direzione privilegiata lungo l'asse di schiacciamento e una seconda direzione ad essa ortogonale. Ricavando dei cilindri dalla lastra, questi presenteranno due diversi indici di rifrazione lungo due diametri tra loro ortogonali.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % ---------- Laser ----------
+        \fill[gray!18] (-5.6, -0.24) rectangle (-3.9, 0.24);
+        \draw[thick, black!80] (-5.6, 0.24) -- (-3.9, 0.24);
+        \draw[thick, black!80] (-5.6, -0.24) -- (-3.9, -0.24);
+        \draw[thick, black!80] (-5.6, 0.24) arc[start angle=90, end angle=270, x radius=0.10, y radius=0.24];
+        \draw[thick, fill=gray!25] (-3.9, 0) ellipse (0.10 and 0.24);
+        \node[above, font=\scriptsize] at (-4.75, 0.34) {laser};
+
+        % Raggio laser prima del cilindro
+        \draw[OpticRed, very thick, ->] (-3.9, 0) -- (-2.85, 0);
+        \draw[OpticRed, very thick] (-2.85, 0) -- (-1.6, 0);
+
+        % ---------- Polarizzatore ----------
+        \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (-2.7, 0) ellipse (0.14 and 0.68);
+        \draw[->, thick, black!85] (-2.86, -0.45) -- (-2.50, 0.78);
+        \node[above, font=\scriptsize] at (-2.7, 0.85) {polarizzatore};
+
+        % ---------- Cilindro di plexiglass (lunghezza l) ----------
+        \fill[PoliBlue!10] (-1.6, -0.45) rectangle (2.6, 0.45);
+        \fill[PoliBlue!10] (-1.6, 0.45) arc[start angle=90, end angle=270, x radius=0.16, y radius=0.45] -- cycle;
+        \draw[thick, PoliBlue] (-1.6, 0.45) -- (2.6, 0.45);
+        \draw[thick, PoliBlue] (-1.6, -0.45) -- (2.6, -0.45);
+        \draw[thick, PoliBlue] (-1.6, 0.45) arc[start angle=90, end angle=270, x radius=0.16, y radius=0.45];
+        \draw[thick, fill=PoliBlue!18, draw=PoliBlue] (2.6, 0) ellipse (0.16 and 0.45);
+
+        % Propagazione del fascio lungo il cilindro
+        \draw[OpticRed, very thick, dashed] (-1.6, 0) -- (2.6, 0);
+        \node[above, font=\scriptsize] at (0.5, 0.55) {cilindro di plexiglass};
+
+        % Quota lunghezza l
+        \draw[<->, thick, black!75] (-1.6, -0.75) -- (2.6, -0.75)
+            node[midway, below=1pt, font=\scriptsize] {$l$};
+
+    \end{tikzpicture}
+\end{figure}
+\subsection*{Evoluzione della polarizzazione e vettori di Jones}
+
+Guardando il cilindro dalla base, individuiamo dunque due assi principali ortogonali ($\parallel$ e $\perp$). Se facciamo incidere lungo l'asse del cilindro luce polarizzata linearmente, le due componenti in cui si scompone il campo elettrico si propagano con velocità diverse (governate rispettivamente da $n_\parallel$ e $n_\perp$).
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Base circolare del cilindro di plexiglass
+        \filldraw[fill=PoliBlue!10, draw=PoliBlue, thick] (0, 0) circle (1.05);
+
+        % Assi principali ortogonali n_perp (orizzontale) e n_par (verticale)
+        \draw[->, thick, black!80] (-1.4, 0) -- (2.35, 0) node[right=2pt] {$n_\perp$};
+        \draw[->, thick, black!80] (0, -1.4) -- (0, 2.35) node[above=2pt] {$n_\parallel$};
+
+        % Direzione della polarizzazione lineare iniziale (a 45°)
+        \draw[dashed, gray!65] (-1.25, -1.25) -- (2.05, 2.05);
+        \draw[OpticRed, very thick, ->] (0, 0) -- (1.75, 1.75) node[above right=-1pt, text=black] {$\vec{E}_0$};
+
+        % Proiezioni sugli assi n_par e n_perp
+        \draw[PoliBlue, thick, dashed, ->] (1.75, 1.75) -- (0, 1.75) node[left=2pt] {$E_\parallel$};
+        \draw[PoliBlue, thick, dashed, ->] (1.75, 1.75) -- (1.75, 0) node[below=2pt] {$E_\perp$};
+
+        % Angolo di 45°
+        \draw[->, thin, black!75] (0.55, 0) arc[start angle=0, end angle=45, radius=0.55];
+        \node[font=\scriptsize] at (22.5:0.78) {$45^\circ$};
+    \end{tikzpicture}
+    \caption{Vista frontale della base del cilindro di plexiglass: il campo incidente $\vec{E}_0$ (a $45^\circ$) si scompone lungo i due assi ottici principali $n_\parallel$ e $n_\perp$.}
+\end{figure}
+
+Durante la propagazione lungo il cilindro, a causa dello sfasamento progressivo tra le due componenti, lo stato di polarizzazione evolve ciclicamente: parte lineare, diventa ellittico, poi circolare, poi nuovamente ellittico, fino a tornare lineare ma in direzione ortogonale rispetto a quella iniziale (e così via).
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth, scale=0.95]
+        % Contorno del cilindro visto lateralmente
+        \fill[PoliBlue!6] (-1.0, -1.05) rectangle (13.0, 1.05);
+        \draw[thick, PoliBlue] (-1.0, -1.05) rectangle (13.0, 1.05);
+
+        % Stato 0: lineare a +45° (Delta phi = 0)
+        \draw[OpticRed, very thick, <->] (-0.55, -0.55) -- (0.55, 0.55);
+        \node[below=2pt, font=\scriptsize] at (0, -1.10) {$\Delta\phi = 0$};
+
+        % Stati intermedi: ellittica -> circolare -> ellittica
+        \foreach \xc/\dphi/\lbl in {
+            2.0/30/$\frac{\pi}{6}$,
+            4.0/60/$\frac{\pi}{3}$,
+            6.0/90/$\frac{\pi}{2}$,
+            8.0/120/$\frac{2\pi}{3}$,
+            10.0/150/$\frac{5\pi}{6}$
+        } {
+            \draw[OpticRed, very thick, rotate around={45:(\xc, 0)}]
+                (\xc, 0) ellipse ({0.78*cos(\dphi/2)} and {0.78*sin(\dphi/2)});
+            \node[below=2pt, font=\scriptsize] at (\xc, -1.10) {$\Delta\phi =$ \lbl};
+        }
+
+        % Stato finale: lineare a -45° (ortogonale, Delta phi = pi)
+        \draw[OpticRed, very thick, <->] (11.45, 0.55) -- (12.55, -0.55);
+        \node[below=2pt, font=\scriptsize] at (12.0, -1.10) {$\Delta\phi = \pi$};
+
+        % Freccia della direzione di propagazione z
+        \draw[->, thick, gray!80] (-1.0, -1.85) -- (13.0, -1.85)
+            node[midway, below=2pt, text=black, font=\small] {Propagazione lungo il cilindro ($z$)};
+    \end{tikzpicture}
+    \caption{Evoluzione ciclica dello stato di polarizzazione all'interno del mezzo birifrangente al crescere dello sfasamento $\Delta\phi$ da $0$ a $\pi$.}
+\end{figure}
+
+Quantifichiamo questo effetto. Dopo una lunghezza $l$ percorsa nel mezzo, la differenza di fase accumulata tra le due componenti vale:
 \[
-\Delta \phi = (k_\perp - k_\parallel)\, l = (n_\perp - n_\parallel)\,\frac{2\pi l}{\lambda}.
+    \Delta\phi = (k_\perp - k_\parallel)\, l = (n_\perp - n_\parallel)\,\frac{2\pi l}{\lambda}
 \]
-Utilizzando i vettori di Jones, con la polarizzazione iniziale a $45^\circ$ rispetto agli assi del cilindro, a $z=l$ (omettendo $e^{-i\omega t}$) abbiamo:
+Consideriamo un'onda inizialmente polarizzata linearmente a $45^\circ$ rispetto agli assi del cilindro, ossia $\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 0 \end{pmatrix} + \frac{1}{\sqrt{2}}\begin{pmatrix} 0 \\ 1 \end{pmatrix}$. Alla quota $z = l$ (omettendo il fattore temporale $e^{-i\omega t}$), applicando i rispettivi fattori di propagazione $e^{ik_\parallel l}$ ed $e^{ik_\perp l}$ si ottiene:
 \begin{align*}
-\frac{1}{2}\begin{pmatrix} 1 \\ 0 \end{pmatrix} e^{i k_\parallel l} + \frac{1}{2}\begin{pmatrix} 0 \\ 1 \end{pmatrix} e^{i k_\perp l}
-&= \frac{1}{2}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ e^{i\Delta\phi} \end{pmatrix} \\
-&= \frac{1}{2}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ \cos\Delta\phi + i\sin\Delta\phi \end{pmatrix}.
+    \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 0 \end{pmatrix} e^{i k_\parallel l} + \frac{1}{\sqrt{2}}\begin{pmatrix} 0 \\ 1 \end{pmatrix} e^{i k_\perp l}
+    &= \frac{1}{\sqrt{2}}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ e^{i(k_\perp - k_\parallel)l} \end{pmatrix} \\
+    &= \frac{1}{\sqrt{2}}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ e^{i\Delta\phi} \end{pmatrix}
 \end{align*}
-Per $\Delta\phi = 0$ la luce è polarizzata linearmente a $+45^\circ$; per $\Delta\phi = \pi/2$ è polarizzata circolarmente,
-$(1,\, i)^T$; per $\Delta\phi = \pi$ è di nuovo lineare, $(1,\, -1)^T$, cioè ruotata di $90^\circ$ rispetto alla polarizzazione iniziale.
-
-\noindent In laboratorio possiamo osservare questo effetto guardando il fascio lateralmente. Le cariche del materiale, messe in oscillazione dal campo elettrico,
-irradiano come dipoli con intensità $\propto \sin^2\alpha$, dove $\alpha$ è l'angolo fra la direzione di oscillazione e quella di osservazione:
-lungo l'asse del dipolo non viene emessa luce. L'intensità vista dall'osservatore è quindi proporzionale al quadrato della componente di $\vec{E}$
-perpendicolare alla sua linea di vista. Un osservatore che guarda lungo la direzione della polarizzazione iniziale vede dunque un minimo all'ingresso;
-procedendo lungo il cilindro, la polarizzazione ruota verso la direzione ortogonale e l'intensità diffusa aumenta, fino a un massimo per $\Delta\phi = \pi$.
-Si trova
+Applicando la formula di Eulero $e^{i\Delta\phi} = \cos\Delta\phi + i\sin\Delta\phi$, possiamo separare la parte reale da quella immaginaria:
 \[
-I(z) \propto \sin^2\!\left(\frac{\Delta\phi(z)}{2}\right) = \sin^2\!\left(\frac{\pi\,(n_\perp - n_\parallel)\,z}{\lambda}\right),
+    \frac{1}{\sqrt{2}}\, e^{i k_\parallel l}\begin{pmatrix} 1 \\ \cos\Delta\phi + i\sin\Delta\phi \end{pmatrix}
+    = \frac{1}{\sqrt{2}}\, e^{i k_\parallel l}\left[\begin{pmatrix} 1 \\ \cos\Delta\phi \end{pmatrix} + i\begin{pmatrix} 0 \\ \sin\Delta\phi \end{pmatrix}\right]
 \]
-con periodo spaziale $\lambda/|n_\perp - n_\parallel|$.
+Analizziamo i casi notevoli al variare di $\Delta\phi$:
+\begin{itemize}
+    \item per $\Delta\phi = 0$: si ottiene $\begin{pmatrix} 1 \\ 1 \end{pmatrix}$, ossia polarizzazione lineare a $+45^\circ$ (stato iniziale);
+    \item per $\Delta\phi = \pi/2$: si ottiene $\begin{pmatrix} 1 \\ i \end{pmatrix}$, ossia polarizzazione circolare;
+    \item per $\Delta\phi = \pi$: si ottiene $\begin{pmatrix} 1 \\ -1 \end{pmatrix}$, ossia di nuovo polarizzazione lineare ma ruotata di $90^\circ$ rispetto a quella iniziale.
+\end{itemize}
 
-\noindent Il numero di periodi dell'oscillazione contenuti nella lunghezza $l$ del cilindro è
+\subsection*{Osservazione laterale per diffusione e stima di $\Delta n$}
+
+In laboratorio possiamo osservare questo fenomeno posizionando un polarizzatore davanti a un fascio laser, facendo attraversare il cilindro di plexiglass (che possiamo ruotare) e guardando il fascio lateralmente. La propagazione è visibile grazie alle impurità interne del plexiglass che diffondono la luce.
+
+
+Le cariche del materiale, messe in oscillazione dal campo elettrico $\vec{E}$, si comportano come minuscoli dipoli oscillanti che diffondono luce in tutte le direzioni, ma con un'intensità che dipende dall'angolo $\alpha$ tra la direzione di oscillazione di $\vec{E}$ e la linea di vista dell'osservatore:
 \[
-N = \frac{|n_\perp - n_\parallel|\, l}{\lambda},
+    I_{\text{diffusa}} \propto \sin^2\alpha
 \]
-perché il periodo spaziale è $\lambda/|n_\perp - n_\parallel|$. Una variazione di indice $|\Delta n| = \lambda/l$ produce un periodo completo.
-Con $\lambda \simeq 600\,\mathrm{nm}$ e $l \simeq 3\,\mathrm{mm}$ si ha
+ il dipolo \textbf{non emette lungo il proprio asse di oscillazione} ($\alpha = 0$), mentre irradia con intensità massima in direzione perpendicolare ($\alpha = 90^\circ$): l'osservatore vede quindi soltanto la componente del campo $\vec{E}$ perpendicolare al proprio sguardo. Inoltre, poiché $\vec{E}$ è sempre trasversale al fascio laser, la luce diffusa risulta polarizzata ortogonalmente alla direzione di propagazione del fascio.
+
+Guardando il cilindro lateralmente si osservano quindi una serie di trattini luminosi alternati a zone scure (massimi e minimi). In particolare, un osservatore che guarda lungo la direzione della polarizzazione lineare iniziale vede un minimo all'ingresso (poiché $\vec{E}$ oscilla lungo la sua linea di vista e non irradia verso di lui); man mano che l'onda avanza lungo $z$, la polarizzazione passa per uno stato ellittico e circolare aumentando la componente trasversale alla vista, fino a raggiungere un massimo quando torna lineare ma ortogonale alla direzione iniziale ($\Delta\phi = \pi$), per poi ripetersi periodicamente. 
+
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+      
+
+        % ---------- Cilindro di plexiglass visto lateralmente ----------
+        \fill[PoliBlue!8] (-0.3, 1.55) rectangle (9.3, 2.35);
+        \draw[thick, PoliBlue] (-0.3, 1.55) rectangle (9.3, 2.35);
+
+        % Fascio diffuso modulato: minimi (buchi) in 0, 2pi e massimi (trattini) in pi, 3pi
+        \foreach \k in {0, 1, ..., 89} {
+            \pgfmathsetmacro{\xc}{\k * 0.1}
+            \pgfmathsetmacro{\op}{sin(30 * (\xc + 0.05))^2}
+            \fill[OpticRed, opacity=\op] (\xc, 1.86) rectangle (\xc + 0.105, 2.04);
+        }
+
+        % Annotazioni su trattino luminoso e zona scura
+        \draw[->, thin, black!75] (2.4, 2.65) -- (2.95, 2.08);
+        \node[above, font=\scriptsize] at (2.25, 2.65) {trattino luminoso};
+
+        \draw[->, thin, black!75] (6.6, 2.65) -- (6.05, 2.02);
+        \node[above, font=\scriptsize] at (6.75, 2.65) {zona scura (minimo)};
+
+        % ---------- Linee di allineamento tra cilindro e grafico ----------
+        \draw[dotted, gray] (0, 0) -- (0, 1.85);
+        \draw[dotted, gray] (3, 1.0) -- (3, 1.85);
+        \draw[dotted, gray] (6, 0) -- (6, 1.85);
+        \draw[dotted, gray] (9, 1.0) -- (9, 1.85);
+
+        % ---------- Grafico I(z) proporzionale a sin^2(Delta phi / 2) ----------
+        \draw[->, thick, black!80] (-0.3, 0) -- (9.6, 0) node[right=2pt] {$z$};
+        \draw[->, thick, black!80] (0, -0.15) -- (0, 1.30) node[left=2pt] {$I(z)$};
+
+        \draw[OpticRed, very thick] plot[domain=0:9.0, samples=140] (\x, {sin(30*\x)^2});
+
+        % Tacche della fase accumulata Delta phi sull'asse z
+        \node[below left=1pt, font=\scriptsize] at (0, 0) {$0$};
+        \foreach \xp/\lbl in {3/$\Delta\phi=\pi$, 6/$\Delta\phi=2\pi$, 9/$\Delta\phi=3\pi$} {
+            \draw[thick] (\xp, -0.06) -- (\xp, 0.06);
+            \node[below=2pt, font=\scriptsize] at (\xp, -0.05) {\lbl};
+        }
+
+        % Quota del periodo spaziale Lambda
+        \draw[thin, gray!65] (0, -0.25) -- (0, -0.78);
+        \draw[thin, gray!65] (6, -0.45) -- (6, -0.78);
+        \draw[<->, thick, PoliBlue] (0, -0.65) -- (6, -0.65)
+            node[midway, below=2pt, font=\footnotesize] {$\Lambda = \dfrac{\lambda}{|n_\perp - n_\parallel|}$};
+    \end{tikzpicture}
+    \caption{Osservazione laterale della propagazione nel cilindro di plexiglass.}
+\end{figure}
+
+L'intensità diffusa osservata lungo $z$ segue quindi la legge:
 \[
-\frac{\lambda}{l} \simeq 2 \times 10^{-4},
+    I(z) \propto \sin^2\!\left(\frac{\Delta\phi(z)}{2}\right) = \sin^2\!\left(\frac{\pi\,(n_\perp - n_\parallel)\,z}{\lambda}\right)
 \]
-mentre per il plexiglass $|\Delta n|$ è dell'ordine di $10^{-5}$--$10^{-4}$ (birifrangenza da sforzi). In questa situazione il cilindro contiene al più
-pochi periodi, e una frazione di periodo è difficile da leggere guardando il fascio.
 
-\noindent Per questo conviene misurare direttamente lo sfasamento $\Delta\phi$ tramite lo stato di polarizzazione in uscita, ruotando l'analizzatore
-(oppure variando $\lambda$ e contando le oscillazioni di intensità fra due polarizzatori), invece di misurare separatamente $n_\parallel$ e $n_\perp$.
-Misurare $n_\parallel$ e $n_\perp$ in modo assoluto richiede una precisione $\sigma_n \ll |\Delta n| \sim 10^{-5}$, molto difficile da ottenere.
-Misurando invece $\Delta\phi$ con incertezza $\sigma_{\Delta\phi}$ si ottiene direttamente la differenza:
+il cui periodo spaziale è $\Lambda = \frac{\lambda}{|n_\perp - n_\parallel|}$.
+
+Misurando la distanza spaziale tra due minimi successivi e confrontandola con la lunghezza d'onda $\lambda$ (nm), è possibile stimare differenze di indice di rifrazione $|\Delta n|$ molto piccole (fino all'ordine di $10^{-7}$ su percorsi sufficientemente estesi), che senza l'uso della polarizzazione non si riuscirebbero a distinguere.
+
+Ad esempio: 
+Con $\lambda \simeq \SI{600}{\nano\meter}$ e $l \simeq \SI{3}{\milli\meter}$ si avrebbe $\lambda/l \simeq 2 \times 10^{-4}$
+
+\section{Interferometro di Michelson-Morley}
+
+Nel caso dei gas, misurare l'indice di rifrazione tramite l'angolo di deviazione (come con un prisma) è molto difficile, poiché è piccolissimo e l'errore relativo sulla deviazione risulterebbe elevatissimo. Si ricorre quindi a una misura interferometrica mediante l'\textbf{interferometro di Michelson}.
+
+Una sorgente invia un fascio di luce su uno specchio semiriflettente (divisore di fascio):
+\begin{itemize}
+    \item una parte del fascio prosegue verso un primo specchio riflettente posto a distanza $d_1$ (raggio $1$ in andata e $1'$ al ritorno);
+    \item l'altra parte viene riflessa verso un secondo specchio riflettente posto a distanza $d_2$ (raggio $2$ in andata e $2'$ al ritorno);
+    \item entrambi i raggi tornano sullo specchio semiriflettente ed escono verso il basso in direzione dello schermo (raggi $1''$ e $2''$).
+\end{itemize}
+Questo sistema è equivalente a due sorgenti virtuali coerenti che emettono in fase con una differenza di cammino ottico pari a $d = 2|d_1 - d_2|$.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % ---------- Specchio semiriflettente (divisore di fascio a 45°) ----------
+        \draw[very thick, PoliBlue] (-0.75, -0.75) -- (0.75, 0.75);
+        \draw[->, thin, black!75] (-1.85, -1.65) to[bend left=15] (-0.65, -0.58);
+        \node[below left=1pt, align=center, font=\scriptsize] at (-1.75, -1.60)
+            {specchio\\semi-riflettente};
+
+        % ---------- Specchio 1 (in alto, a distanza d1) ----------
+        \draw[very thick, PoliBlue] (-1.1, 2.8) -- (1.1, 2.8);
+        \fill[pattern=north east lines, pattern color=gray!50] (-1.1, 2.8) rectangle (1.1, 2.96);
+        \node[right=3pt, font=\scriptsize] at (1.1, 2.88) {specchio $1$};
+
+        % ---------- Specchio 2 (a destra, a distanza d2) ----------
+        \draw[very thick, PoliBlue] (3.2, -1.1) -- (3.2, 1.1);
+        \fill[pattern=north east lines, pattern color=gray!50] (3.2, -1.1) rectangle (3.36, 1.1);
+        \node[right=3pt, font=\scriptsize] at (3.36, 0) {specchio $2$};
+
+        % ---------- Rivelatore / Schermo (in basso) ----------
+        \draw[very thick, dashed, black!80] (-1.2, -2.6) -- (1.2, -2.6);
+        \node[below=2pt, font=\scriptsize] at (0, -2.62) {rivelatore / schermo};
+
+        % ---------- Raggio incidente dalla sorgente coerente ----------
+        \draw[OpticRed, very thick, ->] (-2.9, 0) -- (-0.18, 0);
+        \node[left=3pt, align=center, font=\scriptsize] at (-2.9, 0) {sorgente};
+
+        % ---------- Braccio 1: raggi 1 (andata), 1' (ritorno) ----------
+        \draw[OpticRed, thick, ->] (0.10, 0.10) -- (0.10, 2.75)
+            node[midway, right=2pt, text=black, font=\scriptsize] {$1$};
+        \draw[OpticRed, thick, ->] (-0.10, 2.75) -- (-0.10, 0.02)
+            node[midway, left=2pt, text=black, font=\scriptsize] {$1'$};
+
+        % ---------- Braccio 2: raggi 2 (andata), 2' (ritorno) ----------
+        \draw[OpticRed, thick, ->] (0.10, 0.10) -- (3.15, 0.10)
+            node[midway, above=2pt, text=black, font=\scriptsize] {$2$};
+        \draw[OpticRed, thick, ->] (3.15, -0.10) -- (0.10, -0.10)
+            node[midway, below=2pt, text=black, font=\scriptsize] {$2'$};
+
+        % ---------- Raggi uscenti verso il rivelatore: 1'' e 2'' ----------
+        \draw[OpticRed, thick, ->] (-0.10, -0.02) -- (-0.10, -2.52)
+            node[midway, left=2pt, text=black, font=\scriptsize] {$1''$};
+        \draw[OpticRed, thick, ->] (0.10, -0.10) -- (0.10, -2.52)
+            node[midway, right=2pt, text=black, font=\scriptsize] {$2''$};
+
+        % ---------- Quote delle distanze d1 e d2 ----------
+        \draw[thin, gray!65] (-0.85, 2.8) -- (-1.35, 2.8);
+        \draw[<->, thick, black!80] (-1.20, 0.06) -- (-1.20, 2.8)
+            node[midway, left=2pt, font=\small] {$d_1$};
+
+        \draw[thin, gray!65] (3.2, -1.45) -- (3.2, -1.62);
+        \draw[<->, thick, black!80] (0.16, -1.58) -- (3.2, -1.58)
+            node[midway, below=2pt, font=\small] {$d_2$};
+    \end{tikzpicture}
+    \caption{Schema dell'interferometro di Michelson.}
+\end{figure}
+
+Poiché i due raggi uscenti sono paralleli e monocromatici, hanno lo stesso numero d'onda:
 \[
-\sigma_{\Delta n} = \frac{\lambda}{2\pi l}\,\sigma_{\Delta\phi}.
+    |k_1| = |k_2| = k = \frac{2\pi}{\lambda}
 \]
-Con $\sigma_{\Delta\phi}\sim 0.05\,\mathrm{rad}$ si ha $\sigma_{\Delta n}\sim 2\times10^{-6}$. La differenza è misurata in modo diretto e la maggior parte degli errori
-sistematici comuni a $n_\parallel$ e $n_\perp$ si cancella.
-
-\section{Esperienza di Michelson}
-Per come è composto l'esperimento, esso può essere modellato come se avessimo due sorgenti virtuali $S_1$ ed $S_2$, a distanza $d = 2(d_1 - d_2)$.
-L'intensità sullo schermo sarà data da
+L'irradianza sullo schermo è quindi data da:
 \[
-I = I_0 + I_0 + 2I_0\cos(kd) = 2I_0\left[1 + \cos(kd)\right],
+    I = I_0 + I_0 + 2I_0\cos(kd) = 2I_0\bigl[1 + \cos(kd)\bigr]
 \]
-con interferenza dovuta alla differenza di cammino ottico. Questa cambia al muoversi di uno dei due specchi.
-Se gli specchi non sono perfettamente perpendicolari fra loro (cioè le immagini virtuali delle sorgenti non sono allineate lungo l'asse),
-si osservano ancora fenomeni di interferenza, con una figura di frange diversa.
+dove i primi due termini rappresentano le intensità delle singole sorgenti e il terzo è il termine di interferenza. Se gli specchi sono perfettamente allineati, sullo schermo si osserva un'intensità uniforme che oscilla al variare di $d_1$ o $d_2$ (spostando uno dei due specchi). Se invece gli specchi non sono esattamente perpendicolari tra loro (cioè le immagini virtuali delle sorgenti non sono allineate lungo l'asse), si osserva comunque interferenza, ma con una figura di frange differente.
 
-\noindent Se mettiamo nel percorso di uno dei due raggi un contenitore di lunghezza $z$ con del gas, lo sfasamento (andata e ritorno) è
+\subsection*{Misura dell'indice di rifrazione di un gas o di un liquido}
+
+Inserendo lungo uno dei due bracci un contenitore di lunghezza $z$ contenente un gas di indice $n$ (numero d'onda $k' = nk$), lo sfasamento complessivo in andata e ritorno diventa:
 \[
-\Delta \phi = 2k(d_2 - z) + 2k'z - 2kd_1 = 2k(d_2 - d_1) + 2k(n-1)z,
+    \Delta\phi = 2k(d_2 - z) + 2k'z - 2kd_1 = 2k(d_2 - d_1) + 2k(n - 1)z
 \]
-dove $k' = nk$.
-
-\noindent Riempiendo lentamente il contenitore, cambia il cammino ottico e l'intensità sullo schermo oscilla in funzione della pressione (cioè della densità) del gas.
-Contando il numero $N$ di periodi (frange) che passano, ricaviamo l'indice di rifrazione, poiché la variazione di fase dovuta al gas è
+Riempiendo lentamente il contenitore con il gas, varia il cammino ottico e l'intensità sullo schermo oscilla in funzione della pressione (ossia della densità del gas) fino al riempimento completo. Contando il numero $N$ di frange (periodi completi) che transitano durante il riempimento, la variazione di fase dovuta al gas soddisfa:
 \[
-\Delta\phi_{gas} = 2k(n-1)z = 2\pi N
-\quad\Rightarrow\quad
-n - 1 = \frac{N\lambda}{2z}.
+    \Delta\phi_{\text{gas}} = 2k(n - 1)z = 2\pi N \implies n - 1 = \frac{N\lambda}{2z}
 \]
-Ipotizziamo $z = 10\,\mathrm{cm}$, $n = 1.0003$ e $\lambda = 590\,\mathrm{nm}$. Otteniamo
+Ad esempio, ipotizzando $z = \SI{10}{\centi\meter}$, $n = \num{1.0003}$ e $\lambda = \SI{590}{\nano\meter}$, si ottiene:
 \[
-N = \frac{2(n-1)z}{\lambda} \simeq 1\times10^{2}.
+    N = \frac{2(n - 1)z}{\lambda} \simeq \num{1e2}
 \]
 
-\noindent Nel caso in cui nel contenitore mettessimo un liquido, lo spostamento di una frangia (da un massimo al massimo successivo) corrisponde a una variazione
-\[
-\Delta n = \frac{\lambda}{2z}.
-\]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Se invece nel contenitore si introduce un liquido come l'acqua, essendo $(n - 1)$ molto più grande rispetto a un gas, lo spostamento di una singola frangia (da un massimo al successivo) corrisponde a una variazione di spessore dell'ordine di appena un micrometro ($\sim \SI{1}{\micro\meter}$): restando fermi ad osservare lo schermo mentre l'acqua evapora lentamente, si vedono quindi variare continuamente i massimi e i minimi di intensità.
 
 
 
