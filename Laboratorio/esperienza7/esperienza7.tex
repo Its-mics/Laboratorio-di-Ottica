@@ -1,0 +1,717 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper, left=1.5cm, right=1.5cm, top=2cm, bottom=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+
+% --- Colori: va caricato PRIMA di tikz, circuitikz e tcolorbox --
+\usepackage[x11names, dvipsnames]{xcolor}
+\definecolor{PoliBlue}{RGB}{0, 45, 114}
+\definecolor{OpticRed}{RGB}{200, 10, 30}
+\definecolor{ForestGreen}{RGB}{34, 139, 34}
+\definecolor{CodeBack}{RGB}{245, 245, 245}
+\definecolor{BoxGray}{RGB}{248, 249, 250}
+
+% --- Matematica, Fisica e Unità di misura ---
+\usepackage{amsmath, amssymb, amsfonts, amsthm}
+\usepackage{mathtools, cancel, bm}
+\usepackage{siunitx}
+\sisetup{
+    output-decimal-marker={,},
+    separate-uncertainty=true,
+    per-mode=symbol,
+    inter-unit-product = \ensuremath{{}\cdot{}}
+}
+
+% --- Layout, Tabelle e Grafica ---
+\usepackage{titling}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{relsize}
+\usepackage{titlesec}
+\usepackage{ragged2e}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{makecell}
+\usepackage{pdflscape}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{circuitikz}
+\usepackage{tikz-3dplot}
+\usepackage[most]{tcolorbox}
+
+%-----------------------------------
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\raggedbottom
+\usepackage{placeins}
+%-----------------------------------
+
+\usetikzlibrary{decorations.pathmorphing, arrows.meta, calc}
+
+\setlist[itemize]{itemsep=4pt, parsep=1pt}
+\newtcolorbox{nota}{
+  blanker,
+  before skip=1em,
+  after skip=1em,
+  left=1em,
+  borderline west={1pt}{0pt}{black},
+  fontupper=\itshape,
+  before upper={\noindent\texHf{Nota}:\quad}
+}
+
+% ---- Segnaposto in rosso: da sostituire con i valori reali ----
+\newcommand{\xx}{\textcolor{OpticRed}{\textbf{XX}}}
+\newcommand{\todo}[1]{\textcolor{OpticRed}{\textbf{[#1]}}}
+
+% ---- Inserisce l'immagine se il file esiste, altrimenti un riquadro segnaposto ----
+\newcommand{\fig}[2]{%
+  \IfFileExists{#2}{\includegraphics[width=#1\columnwidth]{#2}}{%
+    \fbox{\parbox[c][3.5cm][c]{#1\columnwidth}{\centering\textcolor{OpticRed}{\footnotesize Immagine mancante:\\\texttt{\detokenize{#2}}}}}}}
+
+\setlength{\intextsep}{8pt}
+\setlength{\columnsep}{60pt}
+\setlength{\tabcolsep}{4pt}
+
+% --- Hyperref sempre per ultimo ---
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+
+
+\begin{document}
+
+    \justifying
+
+      \title{\textbf{Diffrazione da doppia fenditura}}
+      \author{Tedeschini Michele \hspace{0.7cm} Stroili Emanuele \hspace{0.7cm} Mirolo Manuele \hspace{0.7cm} Brusini Alessio}
+      \date{27 Novembre 2026}
+      \maketitle
+      \newgeometry{left=3cm, right=3cm, top=4cm, bottom=4cm}
+      \onecolumn
+      \tableofcontents
+    \vspace{3cm}
+      \begin{abstract}
+        \centering
+        \large
+        La prova consisteva nel ricavare la larghezza di una singola fenditura e la distanza tra le due fenditure di una doppia fenditura
+        tramite il fit della figura di diffrazione e interferenza creatasi da un raggio laser incidente sulle fenditure stesse.
+      \end{abstract}
+
+      \newpage
+    \restoregeometry
+    \twocolumn
+\section{Introduzione}
+L'obbiettivo dell'esperimento è ricavare la figura di diffrazione e interferenza prodotta da una doppia fenditura, utilizzando come sorgenti luminose due laser con lunghezze d'onda differenti. Il grafico che si ottiene avrà in ascissa il valore dello spostamento del fotodiodo utilizzato e in ordinata il voltaggio registrato con un voltmetro collegato a quest'ultimo. Dal fit del campione otterremo dei
+parametri. In particolare due di essi ($B$ e $D$) ci permetteranno di ricavare rispettivamente la semi-larghezza $a$ di ciascuna fenditura e la semi-distanza $d$ tra i centri delle due fenditure. Lo scopo è quello di verificare se i valori di $2a$ e di $2d$ ottenuti con due laser differenti risultino compatibili.
+La curva da fittare sui dati raccolti è:
+\begin{equation*}
+    y = A \frac{\sin^2\bigl(B(x - C)\bigr)}{\bigl[B(x - C)\bigr]^2}\cos^2\bigl(D(x - C)\bigr) + E
+\end{equation*}
+dove i parametri rappresentano:
+\begin{itemize}
+    \item $A$: il valore massimo di tensione $V_{\max}$ sul picco centrale;
+    \item $B = \dfrac{2\pi}{\lambda} \dfrac{a}{s}$, dove $2a$ è la larghezza di ciascuna fenditura e $s$ è la distanza tra le fenditure e il fotodiodo;
+    \item $C$: è un parametro di allineamento, atteso intorno a $0$;
+    \item $D = \dfrac{2\pi}{\lambda} \dfrac{d}{s}$, dove $2d$ è la distanza tra i centri delle due fenditure;
+    \item $E$: il voltaggio residuo di fondo (atteso intorno a $0$ una volta sottratto il fondo).
+\end{itemize}
+
+Dal fit si ricavano $B \pm \sigma_B$ e $D \pm \sigma_D$ e da essi $a \pm \sigma_a$ e $d \pm \sigma_d$.
+
+\section{Apparato di misura}
+ L'apparato sperimentale utilizzato è stato sistemato su tavoli contrapposti e gli strumenti utilizzati posti sopra binari graduati reciprocamente allineati e situati sui due tavoli. Sono stati posizionati nel binario graduato del primo tavolo:
+ \begin{itemize}
+  \item I laser, le cui lunghezza d'onda sono di 532 nm e 650 nm rispettivamente.
+  \item Due lenti, per amplificare e collimare il fascio luminoso, poste a una distanza pari alla somma delle distanze focali delle due lenti
+  \item la doppia fenditura
+ \end{itemize}
+ sul binario graduato del secondo tavolo è stato posizionato un fotodiodo libero di muoversi a sua volta su un'ulteriore asta graduata posta ortogonalmente al binario. 
+ \noindent Riportiamo schematicamente l'apparato appena descritto:
+\begin{figure}[H]
+    \centering
+     \resizebox{\columnwidth}{!}{
+    \begin{tikzpicture}[>=Stealth, scale=0.92]
+        % ---------- Banco ottico sinistro (binario) ----------
+        \draw[very thick, black!70] (-6.8, -1.45) -- (0.0, -1.45);
+        \draw[thick, black!50] (-6.8, -1.55) -- (0.0, -1.55);
+        \node[below, font=\scriptsize] at (-3.4, -1.62) {binario ottico};
+
+        % Laser (rosso / verde, fascio ~ 1 mm)
+        \draw[thick, fill=gray!20, rounded corners=2pt] (-6.6, -0.25) rectangle (-5.1, 0.25);
+        \draw[thick] (-5.85, -0.25) -- (-5.85, -1.45);
+        \node[above, align=center, font=\scriptsize] at (-5.85, 0.35) {laser (rosso / verde)\\$\varnothing \simeq \SI{1}{\milli\meter}$};
+
+        % Lente 1 (f1)
+        \draw[thick, fill=cyan!20] (-3.8, 0) ellipse (0.10 and 0.60);
+        \draw[thick] (-3.8, -0.60) -- (-3.8, -1.45);
+        \node[above, font=\scriptsize] at (-3.8, 0.65) {$f_1$};
+
+        % Lente 2 (f2)
+        \draw[thick, fill=cyan!20] (-2.0, 0) ellipse (0.12 and 0.80);
+        \draw[thick] (-2.0, -0.80) -- (-2.0, -1.45);
+        \node[above, font=\scriptsize] at (-2.0, 0.85) {$f_2$};
+
+        % Quota distanza f1 + f2 tra le lenti
+        \draw[<->, thin, black!75] (-3.8, -1.15) -- (-2.0, -1.15)
+            node[midway, above=1pt, font=\scriptsize] {$f_1 + f_2$};
+
+        % Percorso del fascio laser
+        \fill[OpticRed!12] (-2.0, -0.45) rectangle (-0.6, 0.45);
+        \draw[OpticRed, thick] (-5.1, 0.05) -- (-3.8, 0.05) -- (-3.2, 0) -- (-2.0, -0.45) -- (-0.6, -0.45);
+        \draw[OpticRed, thick] (-5.1, -0.05) -- (-3.8, -0.05) -- (-3.2, 0) -- (-2.0, 0.45) -- (-0.6, 0.45);
+        \draw[OpticRed, thin, ->] (-2.0, 0) -- (-1.2, 0);
+
+        % Doppia fenditura su diapositiva
+        \draw[very thick, PoliBlue] (-0.6, 0.30) -- (-0.6, 0.85);
+        \draw[very thick, PoliBlue] (-0.6, 0.10) -- (-0.6, -0.10);
+        \draw[very thick, PoliBlue] (-0.6, -0.30) -- (-0.6, -0.85);
+        \draw[thick] (-0.6, -0.85) -- (-0.6, -1.45);
+        \node[above, align=center, font=\scriptsize] at (-0.6, 0.95) {doppia fenditura};
+
+        % ---------- Propagazione su grande distanza s ----------
+        \fill[OpticRed!7] (-0.6, 0.12) -- (3.25, 0.72) -- (3.25, -0.72) -- (-0.6, -0.12) -- cycle;
+        \draw[OpticRed, dashed, ->] (-0.6, 0) -- (3.2, 0);
+        \draw[OpticRed!60, thin] (-0.6, 0.12) -- (3.25, 0.70);
+        \draw[OpticRed!60, thin] (-0.6, -0.12) -- (3.25, -0.70);
+
+        % Quota distanza s
+        \draw[<->, thick, black!80] (-0.55, -1.15) -- (3.45, -1.15)
+            node[midway, above=2pt, font=\scriptsize] {$s \simeq 2\text{--}\SI{3}{\meter}$};
+
+        % ---------- Binario ortogonale graduato con fotodiodo e manovella ----------
+        \draw[very thick, black!75] (2.6, -1.85) -- (4.3, -1.05);
+        \draw[thick, black!50] (2.6, -1.95) -- (4.3, -1.15);
+        \foreach \t in {0.1, 0.2, ..., 0.9} {
+            \coordinate (T) at ($(2.6,-1.85)!\t!(4.3,-1.05)$);
+            \draw[thin, black!70] (T) -- ($(T)+(0,-0.08)$);
+        }
+        % Manovella laterale
+        \draw[thick] (2.6, -1.90) -- (2.3, -2.04) -- (2.3, -1.82);
+        \node[left, font=\scriptsize] at (2.22, -1.95) {manovella};
+        \node[below, align=center, font=\scriptsize] at (3.6, -1.98) {binario ortogonale};
+
+        % Supporto mobile e fotodiodo (finestra piu' aperta)
+        \draw[thick] (3.50, -1.45) -- (3.50, -0.35);
+        \draw[thick, fill=gray!15] (3.25, -0.35) rectangle (3.75, 0.35);
+        \fill[black!75] (3.25, -0.35) rectangle (3.34, 0.35);
+        \fill[black!75] (3.66, -0.35) rectangle (3.75, 0.35);
+        \draw[thick, PoliBlue] (3.34, -0.35) rectangle (3.66, 0.35);
+        \node[above, align=center, font=\scriptsize] at (3.5, 0.80) {fotodiodo};
+
+        % Voltmetro collegato al fotodiodo
+        \draw[thick] (3.75, 0) .. controls (4.65, 0) and (5.05, -0.25) .. (5.05, -0.55);
+        \draw[thick, fill=white] (5.05, -0.85) circle (0.30) node {\small $V$};
+        \node[below, font=\scriptsize] at (5.05, -1.20) {voltmetro};
+    \end{tikzpicture}
+     }
+    \caption{Schema dell'apparato sperimentale per la misura della figura di diffrazione e interferenza da doppia fenditura.}
+\end{figure}
+
+\noindent Il procedimento di misura quindi è consistito nel muovere il fotodiodo per ogni millimetro dell'asta graduata, e ad ogni misura per accertarsi del disturbo dell'ambiente è stata presa anche la misura del voltaggio di fondo.
+
+
+\section{Analisi dati}
+\subsection{Dati e procedura di fit}
+Per ciascun laser sono state acquisite 81 misure, con il fotodiodo spostato da $-40$ a $+40\,\text{mm}$ a passi di $1\,\text{mm}$. Il voltaggio $y$ usato nel fit è la differenza tra il voltaggio con il laser acceso e il voltaggio di fondo.
+
+Gli errori sono stati assegnati come segue:
+\begin{itemize}
+  \item $\sigma_x = 0{,}5/\sqrt{3}\,\text{mm}$, errore di lettura della tacca;
+  \item $\sigma_y$ dovuto alla sensibilità del voltmetro, considerando anche l'errore sul voltaggio di fondo;
+  \item $\sigma_s = 10\,\text{mm}$ sulla distanza fotodiodo--fenditura, $s = (4036 \pm 10)\,\text{mm}$.
+\end{itemize}
+
+
+\subsection{Laser verde}
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/verde/verde_fit.png}
+  \caption{Fit sui dati presi con il laser verde.}
+  \label{fig:fit_verde}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $A$ & $1{,}9477$ V  & -- \\
+    $B$ & $(1{,}7998 \pm 0{,}0004)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $C$ & $(-5{,}47 \pm 0{,}10)\cdot 10^{-2}$ mm & no  \\
+    $D$ & $(4{,}0168 \pm 0{,}0006)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $E$ & $1{,}000\cdot 10^{-3}$ V  & -- \\
+    \midrule
+    $\chi^2/\text{ndf}$ & $7650/76 = 100{,}7$ & \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri del fit del laser verde.}
+  \label{tab:fit}
+\end{table}
+
+Il $\chi^2_{\mathrm{red}} \simeq 101$ è molto maggiore di 1: il modello non descrive i dati entro i soli errori sperimentali e gli errori sui parametri restituiti dal fit sono da considerarsi sottostimati. 
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/verde/verde_hist.png}
+  \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser verde.}
+  \label{fig:hist_verde}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $\mathrm{const}$ & $42 \pm 7$ & -- \\
+    $\mu$ & $1{,}59 \pm 0{,}32$ & no  \\
+    $\sigma$ & $2{,}38 \pm 0{,}22$ & no  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri della gaussiana (per laser verde).}
+  \label{tab:fit_gauss_verde}
+\end{table}
+
+Se il modello descrivesse bene i dati, i residui normalizzati dovrebbero distribuirsi come una gaussiana standard ($\mu = 0$, $\sigma = 1$). Qui invece la media è spostata verso valori positivi, in modo incompatibile con $0$, e la larghezza $\sigma \simeq 2{,}4$ è incompatibile con $1$. L'istogramma ha inoltre una coda verso valori positivi molto lunga (fino a circa $33\sigma$), che ne allarga l'intervallo e rende poco affidabile la forma gaussiana ricavata.
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/verde/verde_residui.png}
+  \caption{Andamento dei residui ricavati dalla misura con il laser verde.}
+  \label{fig:res_verde}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $m$ & $(7{,}1 \pm 2{,}0)\cdot 10^{-6}$ $\text{V}\,\text{mm}^{-1}$ & no  \\
+    $q$ & $(3{,}96 \pm 0{,}07)\cdot 10^{-3}$ V & no  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri del fit lineare dei residui del laser verde.}
+  \label{tab:fit_lin_verde}
+\end{table}
+
+I residui non sono distribuiti in modo casuale attorno a zero: la retta che li interpola ha intercetta incompatibile con $0$ e pendenza vicino ai $3\sigma$, quindi il modello ha una deviazione sistematica. Il $\chi^2$ è concentrato sulle code. I residui normalizzati più grandi si trovano in corrispondenza dei primi minimi di diffrazione: i cinque punti peggiori da soli valgono $3982$, più della metà del $\chi^2$.
+
+Il fit tende quindi ad adattarsi meglio ai dati sul picco centrale. 
+
+\vspace{5mm}
+\subsection{Laser rosso}
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/rosso/rosso_fit.png}
+  \caption{Fit sui dati presi con il laser rosso.}
+  \label{fig:fit_rosso}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $A$ & $2{,}080\cdot 10^{-1}$ V (al limite) & -- \\
+    $B$ & $(1{,}4740 \pm 0{,}0022)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $C$ & $(5{,}23 \pm 0{,}12)\cdot 10^{-1}$ mm & no  \\
+    $D$ & $(3{,}2613 \pm 0{,}0022)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $E$ & $(1{,}001 \pm 0{,}036)\cdot 10^{-3}$ V & no  \\
+    \midrule
+    $\chi^2/\text{ndf}$ & $1407/76 = 18{,}5$ & \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri del fit del laser rosso. }
+  \label{tab:fit2}
+\end{table}
+
+Per il laser rosso il $\chi^2_{\mathrm{red}} \simeq 18{,}5$ è molto minore rispetto al verde, ma resta ben maggiore di 1. Il fondo residuo $E \simeq 1{,}0\,\text{mV}$ non è compatibile con $0$.  Anche $C$ non è compatibile con $0$.
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/rosso/rosso_hist.png}
+  \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser rosso.}
+  \label{fig:hist_rosso}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $\mathrm{const}$ & $46 \pm 7$ & -- \\
+    $\mu$ & $-0{,}75 \pm 0{,}34$ & sì  \\
+    $\sigma$ & $2{,}71 \pm 0{,}23$ & no  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri della gaussiana (per laser rosso)}
+  \label{tab:fit_gauss_rosso}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/rosso/rosso_residui.png}
+  \caption{Andamento dei residui ricavati dalla misura con il laser rosso.}
+  \label{fig:res_rosso}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $m$ & $(1{,}4 \pm 1{,}2)\cdot 10^{-6}$ $\text{V}\,\text{mm}^{-1}$ & sì  \\
+    $q$ & $(0{,}4 \pm 33)\cdot 10^{-6}$ V & sì  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri del fit lineare dei residui del laser rosso.}
+  \label{tab:fit_lin_rosso}
+\end{table}
+
+Per il laser rosso i residui sono compatibili con una retta a pendenza e intercetta nulle. Tuttavia il $\chi^2/\text{ndf} = 1405/79$ del fit lineare rimane alto. Anche qui il contributo principale al $\chi^2$ viene dalle code. I residui peggiori sono vicini ai primi minimi di diffrazione. La gaussiana dei residui normalizzati ha $\sigma \simeq 2{,}7$, incompatibile con $1$. Il modello descrive comunque meglio i dati del laser rosso che quelli del laser verde.
+
+\subsection{Larghezza delle fenditure e distanza tra le fenditure}
+Dai parametri $B$ e $D$ si ricavano
+\[
+a = \frac{B\lambda s}{2\pi}, \qquad d = \frac{D\lambda s}{2\pi},
+\]
+con errori
+\[
+\sigma_a = \frac{\lambda}{2\pi}\sqrt{\left(s\,\sigma_B\right)^2 + \left(B\,\sigma_s\right)^2},
+\]
+e analogamente per $\sigma_d$. Le lunghezze d'onda nominali sono state assunte esatte. Riportiamo i valori di $2a$ e $2d$ ricavati con i due laser.
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Grandezza & Valore [mm] & Compatibilità  \\
+    \midrule
+    $2a_{\mathrm{verde}}$ & $(1{,}230 \pm 0{,}003)\cdot 10^{-1}$ & \\
+    $2a_{\mathrm{rosso}}$ & $(1{,}231 \pm 0{,}004)\cdot 10^{-1}$ &\\
+    \midrule
+    $|2a_{\mathrm{verde}} - 2a_{\mathrm{rosso}}|$  & $(0{,}8 \pm 4{,}7)\cdot 10^{-4}$ & sì  \\
+    \midrule
+    $2d_{\mathrm{verde}}$ & $(2{,}745 \pm 0{,}007)\cdot 10^{-1}$ & \\
+    $2d_{\mathrm{rosso}}$ & $(2{,}723 \pm 0{,}007)\cdot 10^{-1}$ &\\
+    \midrule
+    $|2d_{\mathrm{verde}} - 2d_{\mathrm{rosso}}|$  & $(2{,}2 \pm 1{,}0)\cdot 10^{-3}$ & sì  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Confronto tra i valori di $2a$ e $2d$ ottenuti per il verde e per il rosso.}
+  \label{tab:confronto_ad}
+\end{table}
+\noindent dove l'errore sulla differenza, è stato calcolato come:
+\[
+\sigma_{dif}= \sqrt{\sigma_{verde}^2 + \sigma_{rosso}^2}
+\]
+\noindent I valori di $2a$ ottenuti con i due laser sono compatibili ($0{,}2\sigma_{dif}$). Anche i valori di $2d$ sono compatibili entro $3\sigma_{dif}$, ma più vicini alla soglia ($2{,}3\sigma_{dif}$). 
+
+\subsection{Confronto tra i parametri dei due laser}
+
+Come ulteriore verifica si è controllato che i parametri ricavati con i due laser siano coerenti tra loro.
+La doppia fenditura e la distanza $s$ sono le stesse per entrambe le prese dati, quindi dalle relazioni
+$B = \frac{2\pi a}{\lambda s}$ e $D = \frac{2\pi d}{\lambda s}$ segue che i prodotti $B\lambda$ e $D\lambda$ devono essere uguali per i due laser:
+\begin{equation}
+  \frac{B_{\mathrm{verde}}}{B_{\mathrm{rosso}}} = \frac{D_{\mathrm{verde}}}{D_{\mathrm{rosso}}} = \frac{\lambda_{\mathrm{rosso}}}{\lambda_{\mathrm{verde}}}
+  \label{eq:rapporto_lambda}
+\end{equation}
+Inoltre il rapporto $D/B = d/a$ dipende solo dalla geometria della doppia fenditura, e non da $\lambda$ né da $s$: deve quindi risultare uguale per i due laser. 
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{cccc}
+    \toprule
+    Grandezza & Misurato & Atteso & Compatibilità \\
+    \midrule
+    $B_{\mathrm{v}}/B_{\mathrm{r}}$ & $1{,}2210 \pm 0{,}0018$ & $1{,}222$ & sì  \\
+    $D_{\mathrm{v}}/D_{\mathrm{r}}$ & $1{,}2317 \pm 0{,}0008$ & $1{,}222$ & no  \\
+    $(D/B)_{\mathrm{verde}}$ & $2{,}2319 \pm 0{,}0006$ & & \\
+    $(D/B)_{\mathrm{rosso}}$ & $2{,}212 \pm 0{,}004$ & & \\
+    \bottomrule
+  \end{tabular}
+  \caption{Confronto tra i rapporti dei parametri $B$ e $D$ e tra i rapporti $d/a$ per i due laser.}
+  \label{tab:confronto_lambda}
+\end{table}
+
+
+Il rapporto $B_{\mathrm{v}}/B_{\mathrm{r}}$ è quindi in accordo con il valore atteso $\lambda_{\mathrm{rosso}}/\lambda_{\mathrm{verde}}$. Il rapporto $D_{\mathrm{v}}/D_{\mathrm{r}}$ risulta invece superiore al valore atteso di circa lo $0{,}8\%$, e lo stesso scarto si ritrova nel rapporto $d/a$, che per costruzione deve essere uguale. 
+
+
+
+\section{Conclusioni}
+
+\noindent Lo scopo dell'esperimento era quello di ricavare la larghezza di una singola fenditura e la distanza tra le due fenditure di una doppia fenditura tramite il fit
+della figura di diffrazione e interferenza.
+
+\noindent La larghezza della singola fenditura stimata per il laser verde è $2a_{verde} = (1{,}230 \pm 0{,}003) \cdot 10^{-1} \text{mm}$, per il laser
+rosso $2a_{rosso} = (1{,}231 \pm 0{,}004) \cdot 10^{-1} \text{mm}$. La distanza tra le fenditure risulta invece $2d_{verde} = (2{,}745 \pm 0{,}007) \cdot 10^{-1} \text{mm}$
+e $2d_{rosso} = (2{,}723 \pm 0{,}007) \cdot 10^{-1} \text{mm}$.
+
+\noindent I valori ottenuti con i due laser risultano compatibili entro $3\sigma$ ($0{,}2\sigma$ per $2a$ e $2{,}3\sigma$ per $2d$).
+
+\noindent Infine, la verifica sui rapporti tra i parametri dei due laser ha confermato il rapporto atteso $\lambda_{rosso}/\lambda_{verde} = 1{,}222$ per il parametro $B$. Per il parametro $D$ si è trovato invece $1{,}232$, superiore di circa lo $0{,}8\%$ al valore atteso: resta quindi un piccolo scarto sistematico nella determinazione di $D$.
+
+
+
+\onecolumn
+\section{Tabelle con i dati}
+Le tabelle riportano le misure grezze per i due laser. Le tensioni sono espresse in mV. Il voltaggio misurato è la differenza tra il voltaggio con il laser acceso e il voltaggio di fondo.
+
+\subsection{Tabella dati laser verde}
+
+\begin{center}
+\small
+\begin{longtable}{rcccc}
+\caption{Misure di voltaggio in funzione della posizione del fotodiodo (laser verde).}
+\label{tab:misure_fotodiodo_verde} \\
+\toprule
+{\textbf{MISURA}} &
+{\textbf{X (mm)}} &
+{\textbf{Voltaggio laser (mV)}} &
+{\textbf{Voltaggio fondo (mV)}} &
+{\textbf{Voltaggio misurato (mV)}} \\
+\midrule
+\endfirsthead
+
+\toprule
+{\textbf{\# MISURA}} &
+{\textbf{X (mm)}} &
+{\textbf{Voltaggio laser (mV)}} &
+{\textbf{Voltaggio fondo (mV)}} &
+{\textbf{Voltaggio misurato (mV)}} \\
+\midrule
+\endhead
+
+\midrule
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+0 & -40 & 24,5 & 0,1 & 24,4 \\
+1 & -39 & 31,7 & 0,1 & 31,6 \\
+2 & -38 & 27,8 & 0,3 & 27,5 \\
+3 & -37 & 15,0 & 0,1 & 14,9 \\
+4 & -36 & 6,0 & 0,2 & 5,8 \\
+5 & -35 & 3,3 & 0,1 & 3,2 \\
+6 & -34 & 10,4 & 0,1 & 10,3 \\
+7 & -33 & 25,0 & 0,1 & 24,9 \\
+8 & -32 & 35,0 & 0,1 & 34,9 \\
+9 & -31 & 37,0 & 0,1 & 36,9 \\
+10 & -30 & 29,9 & 0,1 & 29,8 \\
+11 & -29 & 17,5 & 0,1 & 17,4 \\
+12 & -28 & 4,8 & 0,0 & 4,8 \\
+13 & -27 & 4,0 & 0,1 & 3,9 \\
+14 & -26 & 22,3 & 0,0 & 22,3 \\
+15 & -25 & 54,6 & 0,1 & 54,5 \\
+16 & -24 & 81,9 & 0,1 & 81,8 \\
+17 & -23 & 86,3 & 0,1 & 86,2 \\
+18 & -22 & 58,1 & 0,1 & 58,0 \\
+19 & -21 & 22,5 & 0,1 & 22,4 \\
+20 & -20 & 5,6 & 0,1 & 5,5 \\
+21 & -19 & 4,8 & 0,1 & 4,7 \\
+22 & -18 & 16,7 & 0,1 & 16,6 \\
+23 & -17 & 38,8 & 0,1 & 38,7 \\
+24 & -16 & 56,7 & 0,1 & 56,6 \\
+25 & -15 & 69,5 & 0,1 & 69,4 \\
+26 & -14 & 65,6 & 0,1 & 65,5 \\
+27 & -13 & 39,0 & 0,1 & 38,9 \\
+28 & -12 & 14,7 & 0,1 & 14,6 \\
+29 & -11 & 64,0 & 0,1 & 63,9 \\
+30 & -10 & 229,0 & 0,1 & 228,9 \\
+31 & -9 & 560,0 & 0,1 & 559,9 \\
+32 & -8 & 785,0 & 0,1 & 784,9 \\
+33 & -7 & 815,0 & 0,2 & 814,8 \\
+34 & -6 & 589,0 & 0,1 & 588,9 \\
+35 & -5 & 180,0 & 0,2 & 179,8 \\
+36 & -4 & 52,0 & 0,2 & 51,8 \\
+37 & -3 & 358,0 & 0,2 & 357,8 \\
+38 & -2 & 973,0 & 0,3 & 972,7 \\
+39 & -1 & 1660,0 & 0,3 & 1659,7 \\
+40 & 0 & 1848,0 & 0,3 & 1847,7 \\
+41 & 1 & 1596,0 & 0,2 & 1595,8 \\
+42 & 2 & 950,0 & 0,2 & 949,8 \\
+43 & 3 & 282,0 & 0,2 & 281,8 \\
+44 & 4 & 53,9 & 0,2 & 53,7 \\
+45 & 5 & 380,0 & 0,2 & 379,8 \\
+46 & 6 & 833,0 & 0,2 & 832,8 \\
+47 & 7 & 984,0 & 0,3 & 983,7 \\
+48 & 8 & 893,0 & 0,2 & 892,8 \\
+49 & 9 & 561,0 & 0,2 & 560,8 \\
+50 & 10 & 176,1 & 0,5 & 175,6 \\
+51 & 11 & 28,8 & 0,2 & 28,6 \\
+52 & 12 & 23,0 & 0,2 & 22,8 \\
+53 & 13 & 62,5 & 0,2 & 62,3 \\
+54 & 14 & 84,5 & 0,2 & 84,3 \\
+55 & 15 & 74,8 & 0,2 & 74,6 \\
+56 & 16 & 51,5 & 0,2 & 51,3 \\
+57 & 17 & 32,7 & 0,2 & 32,5 \\
+58 & 18 & 15,8 & 0,2 & 15,6 \\
+59 & 19 & 3,9 & 0,2 & 3,7 \\
+60 & 20 & 10,8 & 0,1 & 10,7 \\
+61 & 21 & 39,3 & 0,2 & 39,1 \\
+62 & 22 & 70,2 & 0,3 & 69,9 \\
+63 & 23 & 94,3 & 0,2 & 94,1 \\
+64 & 24 & 86,2 & 0,2 & 86,0 \\
+65 & 25 & 55,1 & 0,1 & 55,0 \\
+66 & 26 & 19,4 & 0,2 & 19,2 \\
+67 & 27 & 6,2 & 0,2 & 6,0 \\
+68 & 28 & 8,3 & 0,2 & 8,1 \\
+69 & 29 & 28,6 & 0,2 & 28,4 \\
+70 & 30 & 41,3 & 0,1 & 41,2 \\
+71 & 31 & 43,1 & 0,2 & 42,9 \\
+72 & 32 & 33,5 & 0,2 & 33,3 \\
+73 & 33 & 20,6 & 0,2 & 20,4 \\
+74 & 34 & 5,7 & 0,2 & 5,5 \\
+75 & 35 & 2,8 & 0,1 & 2,7 \\
+76 & 36 & 8,8 & 0,2 & 8,6 \\
+77 & 37 & 26,4 & 0,1 & 26,3 \\
+78 & 38 & 35,6 & 0,2 & 35,4 \\
+79 & 39 & 37,6 & 0,2 & 37,4 \\
+80 & 40 & 29,2 & 0,2 & 29,0 \\
+\end{longtable}
+\end{center}
+
+
+\subsection{Tabella dati laser rosso}
+
+\begin{center}
+\small
+\begin{longtable}{rcccc}
+\caption{Misure di voltaggio in funzione della posizione del fotodiodo (laser rosso).}
+\label{tab:misure_fotodiodo_rosso} \\
+\toprule
+{\textbf{\# MISURA}} &
+{\textbf{X  (mm)}} &
+{\textbf{Voltaggio laser (mV)}} &
+{\textbf{Voltaggio fondo (mV)}} &
+{\textbf{Voltaggio misurato (mV)}} \\
+\midrule
+\endfirsthead
+
+\toprule
+{\textbf{\# MISURA}} &
+{\textbf{X (mm)}} &
+{\textbf{Voltaggio laser (mV)}} &
+{\textbf{Voltaggio fondo (mV)}} &
+{\textbf{Voltaggio misurato (mV)}} \\
+\midrule
+\endhead
+
+\midrule
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+0 & -40 & 1,6 & 0,1 & 1,5 \\
+1 & -39 & 2,8 & 0,2 & 2,6 \\
+2 & -38 & 3,3 & 0,2 & 3,1 \\
+3 & -37 & 3,1 & 0,6 & 2,5 \\
+4 & -36 & 2,4 & 0,2 & 2,2 \\
+5 & -35 & 1,6 & 0,2 & 1,4 \\
+6 & -34 & 0,6 & 0,1 & 0,5 \\
+7 & -33 & 0,3 & 0,1 & 0,2 \\
+8 & -32 & 1,1 & 0,1 & 1,0 \\
+9 & -31 & 3,2 & 0,1 & 3,1 \\
+10 & -30 & 6,5 & 0,2 & 6,3 \\
+11 & -29 & 9,2 & 0,1 & 9,1 \\
+12 & -28 & 10,5 & 0,1 & 10,4 \\
+13 & -27 & 9,3 & 0,1 & 9,2 \\
+14 & -26 & 6,2 & 0,1 & 6,1 \\
+15 & -25 & 2,8 & 0,1 & 2,7 \\
+16 & -24 & 0,7 & 0,1 & 0,6 \\
+17 & -23 & 0,6 & 0,1 & 0,5 \\
+18 & -22 & 1,9 & 0,4 & 1,5 \\
+19 & -21 & 3,3 & 0,1 & 3,2 \\
+20 & -20 & 4,4 & 0,4 & 4,0 \\
+21 & -19 & 5,1 & 0,1 & 5,0 \\
+22 & -18 & 5,6 & 0,1 & 5,5 \\
+23 & -17 & 5,6 & 0,1 & 5,5 \\
+24 & -16 & 4,5 & 0,2 & 4,3 \\
+25 & -15 & 2,2 & 0,1 & 2,1 \\
+26 & -14 & 0,7 & 0,2 & 0,5 \\
+27 & -13 & 4,2 & 0,6 & 3,6 \\
+28 & -12 & 19,2 & 0,2 & 19,0 \\
+29 & -11 & 37,9 & 0,1 & 37,8 \\
+30 & -10 & 65,1 & 0,1 & 65,0 \\
+31 & -9 & 90,2 & 0,2 & 90,0 \\
+32 & -8 & 95,7 & 0,2 & 95,5 \\
+33 & -7 & 76,7 & 0,1 & 76,6 \\
+34 & -6 & 39,4 & 0,1 & 39,3 \\
+35 & -5 & 8,3 & 0,1 & 8,2 \\
+36 & -4 & 3,2 & 0,1 & 3,1 \\
+37 & -3 & 37,8 & 0,2 & 37,6 \\
+38 & -2 & 100,5 & 0,2 & 100,3 \\
+39 & -1 & 170,6 & 0,2 & 170,4 \\
+40 & 0 & 205,0 & 0,3 & 204,7 \\
+41 & 1 & 205,0 & 0,6 & 204,4 \\
+42 & 2 & 163,5 & 0,2 & 163,3 \\
+43 & 3 & 96,1 & 0,2 & 95,9 \\
+44 & 4 & 36,3 & 0,3 & 36,0 \\
+45 & 5 & 5,2 & 0,1 & 5,1 \\
+46 & 6 & 10,5 & 0,1 & 10,4 \\
+47 & 7 & 43,2 & 0,2 & 43,0 \\
+48 & 8 & 75,0 & 0,2 & 74,8 \\
+49 & 9 & 98,7 & 0,2 & 98,5 \\
+50 & 10 & 99,3 & 0,2 & 99,1 \\
+51 & 11 & 71,4 & 0,2 & 71,2 \\
+52 & 12 & 45,8 & 0,2 & 45,6 \\
+53 & 13 & 21,1 & 0,2 & 20,9 \\
+54 & 14 & 4,7 & 0,1 & 4,6 \\
+55 & 15 & 1,1 & 0,2 & 0,9 \\
+56 & 16 & 3,4 & 0,1 & 3,3 \\
+57 & 17 & 6,3 & 0,1 & 6,2 \\
+58 & 18 & 7,7 & 0,2 & 7,5 \\
+59 & 19 & 7,1 & 0,2 & 6,9 \\
+60 & 20 & 6,0 & 0,1 & 5,9 \\
+61 & 21 & 4,6 & 0,1 & 4,5 \\
+62 & 22 & 3,3 & 0,1 & 3,2 \\
+63 & 23 & 1,6 & 0,1 & 1,5 \\
+64 & 24 & 0,6 & 0,1 & 0,5 \\
+65 & 25 & 0,9 & 0,2 & 0,7 \\
+66 & 26 & 2,4 & 0,2 & 2,2 \\
+67 & 27 & 5,0 & 0,1 & 4,9 \\
+68 & 28 & 7,9 & 0,2 & 7,7 \\
+69 & 29 & 9,0 & 0,2 & 8,8 \\
+70 & 30 & 8,2 & 0,1 & 8,1 \\
+71 & 31 & 5,9 & 0,2 & 5,7 \\
+72 & 32 & 3,1 & 0,1 & 3,0 \\
+73 & 33 & 1,1 & 0,2 & 0,9 \\
+74 & 34 & 0,4 & 0,2 & 0,2 \\
+75 & 35 & 0,7 & 0,2 & 0,5 \\
+76 & 36 & 1,8 & 0,2 & 1,6 \\
+77 & 37 & 2,7 & 0,2 & 2,5 \\
+78 & 38 & 3,3 & 0,1 & 3,2 \\
+79 & 39 & 3,3 & 0,2 & 3,1 \\
+80 & 40 & 2,9 & 0,2 & 2,7 \\
+\end{longtable}
+\end{center}
+
+
+
+
+\end{document}
