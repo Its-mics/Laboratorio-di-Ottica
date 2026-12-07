@@ -6,7 +6,7 @@
 \contentsline {subsection}{\numberline {3.1}Dati e procedura di fit}{3}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Laser verde}{3}{subsection.3.2}%
 \contentsline {subsection}{\numberline {3.3}Laser rosso}{5}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Larghezza delle fenditure e distanza tra le fenditure}{5}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.4}Larghezza delle fenditure e distanza tra le fenditure}{6}{subsection.3.4}%
 \contentsline {subsection}{\numberline {3.5}Confronto tra i parametri dei due laser}{6}{subsection.3.5}%
 \contentsline {section}{\numberline {4}Conclusioni}{6}{section.4}%
 \contentsline {section}{\numberline {5}Tabelle con i dati}{7}{section.5}%
