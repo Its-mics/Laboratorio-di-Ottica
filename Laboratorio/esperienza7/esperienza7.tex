@@ -103,8 +103,7 @@
       \begin{abstract}
         \centering
         \large
-        La prova consisteva nel ricavare la larghezza di una singola fenditura e la distanza tra le due fenditure di una doppia fenditura
-        tramite il fit della figura di diffrazione e interferenza creatasi da un raggio laser incidente sulle fenditure stesse.
+        La prova consisteva nell'analisi di una curva di diffrazzione creata dal passaggio di un fascio laser attraverso una doppia fenditura. L'obbiettivo era quello di ricavare la larghezza di ciascuna fenditura e la distanza tra le due fenditure.
       \end{abstract}
 
       \newpage
@@ -112,7 +111,7 @@
     \twocolumn
 \section{Introduzione}
 L'obbiettivo dell'esperimento è ricavare la figura di diffrazione e interferenza prodotta da una doppia fenditura, utilizzando come sorgenti luminose due laser con lunghezze d'onda differenti. Il grafico che si ottiene avrà in ascissa il valore dello spostamento del fotodiodo utilizzato e in ordinata il voltaggio registrato con un voltmetro collegato a quest'ultimo. Dal fit del campione otterremo dei
-parametri. In particolare due di essi ($B$ e $D$) ci permetteranno di ricavare rispettivamente la semi-larghezza $a$ di ciascuna fenditura e la semi-distanza $d$ tra i centri delle due fenditure. Lo scopo è quello di verificare se i valori di $2a$ e di $2d$ ottenuti con due laser differenti risultino compatibili.
+parametri. In particolare due di essi ($B$ e $D$) ci permetteranno di ricavare rispettivamente la semi-larghezza $a$ di ciascuna fenditura e la semi-distanza $d$ tra i centri delle due fenditure. Lo scopo è quello di verificare se i valori di $2a$ e di $2d$ ottenuti con i due laser differenti risultino compatibili.
 La curva da fittare sui dati raccolti è:
 \begin{equation*}
     y = A \frac{\sin^2\bigl(B(x - C)\bigr)}{\bigl[B(x - C)\bigr]^2}\cos^2\bigl(D(x - C)\bigr) + E
@@ -121,18 +120,18 @@ dove i parametri rappresentano:
 \begin{itemize}
     \item $A$: il valore massimo di tensione $V_{\max}$ sul picco centrale;
     \item $B = \dfrac{2\pi}{\lambda} \dfrac{a}{s}$, dove $2a$ è la larghezza di ciascuna fenditura e $s$ è la distanza tra le fenditure e il fotodiodo;
-    \item $C$: è un parametro di allineamento, atteso intorno a $0$;
+    \item $C$: è un parametro di allineamento, atteso compatibile con $0$;
     \item $D = \dfrac{2\pi}{\lambda} \dfrac{d}{s}$, dove $2d$ è la distanza tra i centri delle due fenditure;
-    \item $E$: il voltaggio residuo di fondo (atteso intorno a $0$ una volta sottratto il fondo).
+    \item $E$: il voltaggio residuo di fondo, atteso compatibile con $0$ una volta sottratto il fondo.
 \end{itemize}
 
 Dal fit si ricavano $B \pm \sigma_B$ e $D \pm \sigma_D$ e da essi $a \pm \sigma_a$ e $d \pm \sigma_d$.
 
 \section{Apparato di misura}
- L'apparato sperimentale utilizzato è stato sistemato su tavoli contrapposti e gli strumenti utilizzati posti sopra binari graduati reciprocamente allineati e situati sui due tavoli. Sono stati posizionati nel binario graduato del primo tavolo:
+ L'apparato sperimentale utilizzato è stato sistemato su tavoli contrapposti e gli strumenti utilizzati sono stati posti sopra binari graduati reciprocamente allineati e situati sui due tavoli. Sono stati posizionati nel binario graduato del primo tavolo:
  \begin{itemize}
-  \item I laser, le cui lunghezza d'onda sono di 532 nm e 650 nm rispettivamente.
-  \item Due lenti, per amplificare e collimare il fascio luminoso, poste a una distanza pari alla somma delle distanze focali delle due lenti
+  \item i laser, le cui lunghezza d'onda sono di 532 nm e 650 nm rispettivamente.
+  \item due lenti, per amplificare e collimare il fascio luminoso, poste a una distanza pari alla somma delle distanze focali delle due lenti
   \item la doppia fenditura
  \end{itemize}
  sul binario graduato del secondo tavolo è stato posizionato un fotodiodo libero di muoversi a sua volta su un'ulteriore asta graduata posta ortogonalmente al binario. 
@@ -217,7 +216,7 @@ Dal fit si ricavano $B \pm \sigma_B$ e $D \pm \sigma_D$ e da essi $a \pm \sigma_
     \caption{Schema dell'apparato sperimentale per la misura della figura di diffrazione e interferenza da doppia fenditura.}
 \end{figure}
 
-\noindent Il procedimento di misura quindi è consistito nel muovere il fotodiodo per ogni millimetro dell'asta graduata, e ad ogni misura per accertarsi del disturbo dell'ambiente è stata presa anche la misura del voltaggio di fondo.
+\noindent Il procedimento di misura quindi è consistito nel muovere il fotodiodo per ogni millimetro dell'asta graduata, e ad ogni step è stata presa anche la misura del voltaggio di fondo.
 
 
 \section{Analisi dati}
@@ -226,7 +225,7 @@ Per ciascun laser sono state acquisite 81 misure, con il fotodiodo spostato da $
 
 Gli errori sono stati assegnati come segue:
 \begin{itemize}
-  \item $\sigma_x = 0{,}5/\sqrt{3}\,\text{mm}$, errore di lettura della tacca;
+  \item $\sigma_x = 0{,}2/\sqrt{3}\,\text{mm}$, errore di lettura della tacca;
   \item $\sigma_y$ dovuto alla sensibilità del voltmetro, considerando anche l'errore sul voltaggio di fondo;
   \item $\sigma_s = 10\,\text{mm}$ sulla distanza fotodiodo--fenditura, $s = (4036 \pm 10)\,\text{mm}$.
 \end{itemize}
@@ -248,13 +247,13 @@ Gli errori sono stati assegnati come segue:
     \toprule
     Parametro & Valore & Compatibilità \\
     \midrule
-    $A$ & $1{,}9477$ V  & -- \\
+    $A$ & $(1{,}9500 \pm 0{,}0001)$ V & -- \\
     $B$ & $(1{,}7998 \pm 0{,}0004)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
     $C$ & $(-5{,}47 \pm 0{,}10)\cdot 10^{-2}$ mm & no  \\
     $D$ & $(4{,}0168 \pm 0{,}0006)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
-    $E$ & $1{,}000\cdot 10^{-3}$ V  & -- \\
+    $E$ & $(1{,}0000 \pm 0{,}0006)\cdot 10^{-3}$ V  & no \\
     \midrule
-    $\chi^2/\text{ndf}$ & $7650/76 = 100{,}7$ & \\
+    $\chi^2/\text{ndf}$ & $7650/76 = 101$ & \\
     \bottomrule
   \end{tabular}
   \caption{Parametri del fit del laser verde.}
@@ -309,9 +308,11 @@ Se il modello descrivesse bene i dati, i residui normalizzati dovrebbero distrib
   \label{tab:fit_lin_verde}
 \end{table}
 
-I residui non sono distribuiti in modo casuale attorno a zero: la retta che li interpola ha intercetta incompatibile con $0$ e pendenza vicino ai $3\sigma$, quindi il modello ha una deviazione sistematica. Il $\chi^2$ è concentrato sulle code. I residui normalizzati più grandi si trovano in corrispondenza dei primi minimi di diffrazione: i cinque punti peggiori da soli valgono $3982$, più della metà del $\chi^2$.
+I residui non sono distribuiti in modo casuale attorno a zero: la retta che li interpola ha intercetta incompatibile con $0$ e pendenza vicino ai $3\sigma$, quindi il modello ha una deviazione sistematica, come evidente dall'andamento agli estremi dei reisudi.
+Il $\chi^2$ è concentrato sulle code. I valori dei residui normalizzati maggiori si trovano in corrispondenza dei primi minimi di diffrazione: i cinque punti peggiori da soli valgono $\simeq 4000$, più della metà del $\chi^2$.
 
-Il fit tende quindi ad adattarsi meglio ai dati sul picco centrale. 
+Il fit tende quindi ad adattarsi meglio ai dati sulle code. Ciò è dimostrato anche dal fatto che, eliminando 10 dati dal dataset totale (5 da ciascuna coda), il $\chi^2_{red}$ scende a $\simeq 75$. 
+Nonostante questo, non si evidenziano miglioramenti nella compatibilità dei parametri, dunque si è deciso di non riportare i grafici ottenuti togliendo questi punti. 
 
 \vspace{5mm}
 \subsection{Laser rosso}
@@ -330,11 +331,11 @@ Il fit tende quindi ad adattarsi meglio ai dati sul picco centrale.
     \toprule
     Parametro & Valore & Compatibilità \\
     \midrule
-    $A$ & $2{,}080\cdot 10^{-1}$ V (al limite) & -- \\
-    $B$ & $(1{,}4740 \pm 0{,}0022)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
-    $C$ & $(5{,}23 \pm 0{,}12)\cdot 10^{-1}$ mm & no  \\
-    $D$ & $(3{,}2613 \pm 0{,}0022)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
-    $E$ & $(1{,}001 \pm 0{,}036)\cdot 10^{-3}$ V & no  \\
+    $A$ & $(2{,}080 \pm 0{,}002)\cdot 10^{-1}$ V & sì \\
+    $B$ & $(1{,}474 \pm 0{,}002)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $C$ & $(5{,}2 \pm 0{,}1)\cdot 10^{-1}$ mm & no  \\
+    $D$ & $(3{,}261 \pm 0{,}002)\cdot 10^{-1}$ $\text{mm}^{-1}$ & -- \\
+    $E$ & $(1{,}00 \pm 0{,}04)\cdot 10^{-3}$ V & no  \\
     \midrule
     $\chi^2/\text{ndf}$ & $1407/76 = 18{,}5$ & \\
     \bottomrule
@@ -344,6 +345,7 @@ Il fit tende quindi ad adattarsi meglio ai dati sul picco centrale.
 \end{table}
 
 Per il laser rosso il $\chi^2_{\mathrm{red}} \simeq 18{,}5$ è molto minore rispetto al verde, ma resta ben maggiore di 1. Il fondo residuo $E \simeq 1{,}0\,\text{mV}$ non è compatibile con $0$.  Anche $C$ non è compatibile con $0$.
+Il valore di A risulta invece compatibile col massimo voltaggio misurato.
 
 \begin{figure}[H]
   \centering
@@ -390,7 +392,35 @@ Per il laser rosso il $\chi^2_{\mathrm{red}} \simeq 18{,}5$ è molto minore risp
   \label{tab:fit_lin_rosso}
 \end{table}
 
-Per il laser rosso i residui sono compatibili con una retta a pendenza e intercetta nulle. Tuttavia il $\chi^2/\text{ndf} = 1405/79$ del fit lineare rimane alto. Anche qui il contributo principale al $\chi^2$ viene dalle code. I residui peggiori sono vicini ai primi minimi di diffrazione. La gaussiana dei residui normalizzati ha $\sigma \simeq 2{,}7$, incompatibile con $1$. Il modello descrive comunque meglio i dati del laser rosso che quelli del laser verde.
+Per il laser rosso i residui sono compatibili con una retta a pendenza e intercetta nulle. Tuttavia il $\chi^2/\text{ndf} = 1405/79$ del fit lineare rimane alto. Anche qui il contributo principale al $\chi^2$ viene dalle code. I residui peggiori sono vicini ai primi minimi di diffrazione. La gaussiana dei residui normalizzati ha $\sigma \simeq 2{,}7$, incompatibile con $1$.
+L'istogramma dei residui normalizzati e i parametri della gaussiana migliorano notevolmente se si eliminano i dati alle code, ciò è rappresentativo del fatto che 
+le code anomale dell'istogramma siano proprio causate da questi dati.
+
+\begin{figure}[H]
+  \centering
+  \fig{1.0}{Immagini/rosso/rosso_hist_menocode.png}
+  \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser rosso.}
+  \label{fig:hist_rosso}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{ccc}
+    \toprule
+    Parametro & Valore & Compatibilità \\
+    \midrule
+    $\mathrm{const}$ & $46 \pm 7$ & -- \\
+    $\mu$ & $-0{,}75 \pm 0{,}34$ & sì  \\
+    $\sigma$ & $2{,}71 \pm 0{,}23$ & no  \\
+    \bottomrule
+  \end{tabular}
+  \caption{Parametri della gaussiana (per laser rosso)}
+  \label{tab:fit_gauss_rosso}
+\end{table}
+
+
+Il modello descrive comunque meglio i dati del laser rosso che quelli del laser verde.
 
 \subsection{Larghezza delle fenditure e distanza tra le fenditure}
 Dai parametri $B$ e $D$ si ricavano
@@ -427,7 +457,7 @@ e analogamente per $\sigma_d$. Le lunghezze d'onda nominali sono state assunte e
 \[
 \sigma_{dif}= \sqrt{\sigma_{verde}^2 + \sigma_{rosso}^2}
 \]
-\noindent I valori di $2a$ ottenuti con i due laser sono compatibili ($0{,}2\sigma_{dif}$). Anche i valori di $2d$ sono compatibili entro $3\sigma_{dif}$, ma più vicini alla soglia ($2{,}3\sigma_{dif}$). 
+\noindent I valori di $2a$ ottenuti con i due laser sono compatibili ($0{,}2 \cdot \sigma_{dif}$). Anche i valori di $2d$ sono compatibili, ma pù vicini alla soglia dei $3\sigma_{dif}$ ($2{,}3 \cdot \sigma_{dif}$). 
 
 \subsection{Confronto tra i parametri dei due laser}
 
@@ -446,8 +476,8 @@ Inoltre il rapporto $D/B = d/a$ dipende solo dalla geometria della doppia fendit
     \toprule
     Grandezza & Misurato & Atteso & Compatibilità \\
     \midrule
-    $B_{\mathrm{v}}/B_{\mathrm{r}}$ & $1{,}2210 \pm 0{,}0018$ & $1{,}222$ & sì  \\
-    $D_{\mathrm{v}}/D_{\mathrm{r}}$ & $1{,}2317 \pm 0{,}0008$ & $1{,}222$ & no  \\
+    $B_{\mathrm{v}}/B_{\mathrm{r}}$ & $1{,}221 \pm 0{,}002$ & $1{,}222$ & sì  \\
+    $D_{\mathrm{v}}/D_{\mathrm{r}}$ & $1{,}232 \pm 0{,}001$ & $1{,}222$ & no  \\
     $(D/B)_{\mathrm{verde}}$ & $2{,}2319 \pm 0{,}0006$ & & \\
     $(D/B)_{\mathrm{rosso}}$ & $2{,}212 \pm 0{,}004$ & & \\
     \bottomrule
@@ -457,9 +487,7 @@ Inoltre il rapporto $D/B = d/a$ dipende solo dalla geometria della doppia fendit
 \end{table}
 
 
-Il rapporto $B_{\mathrm{v}}/B_{\mathrm{r}}$ è quindi in accordo con il valore atteso $\lambda_{\mathrm{rosso}}/\lambda_{\mathrm{verde}}$. Il rapporto $D_{\mathrm{v}}/D_{\mathrm{r}}$ risulta invece superiore al valore atteso di circa lo $0{,}8\%$, e lo stesso scarto si ritrova nel rapporto $d/a$, che per costruzione deve essere uguale. 
-
-
+Il rapporto $B_{\mathrm{v}}/B_{\mathrm{r}}$ è quindi in accordo con il valore atteso $\lambda_{\mathrm{rosso}}/\lambda_{\mathrm{verde}}$. Il rapporto $D_{\mathrm{v}}/D_{\mathrm{r}}$ risulta invece superiore al valore atteso di circa lo $0{,}8\%$, e lo stesso vale per il rapporto $d/a$ tra i due laser. 
 
 \section{Conclusioni}
 
