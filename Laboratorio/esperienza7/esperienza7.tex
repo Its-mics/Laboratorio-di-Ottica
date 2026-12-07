@@ -362,8 +362,8 @@ Il valore di A risulta invece compatibile col massimo voltaggio misurato.
     Parametro & Valore & Compatibilità \\
     \midrule
     $\mathrm{const}$ & $46 \pm 7$ & -- \\
-    $\mu$ & $-0{,}75 \pm 0{,}34$ & sì  \\
-    $\sigma$ & $2{,}71 \pm 0{,}23$ & no  \\
+    $\mu$ & $-0{,}8 \pm 0{,}3$ & sì  \\
+    $\sigma$ & $2{,}7 \pm 0{,}2$ & no  \\
     \bottomrule
   \end{tabular}
   \caption{Parametri della gaussiana (per laser rosso)}
@@ -393,32 +393,15 @@ Il valore di A risulta invece compatibile col massimo voltaggio misurato.
 \end{table}
 
 Per il laser rosso i residui sono compatibili con una retta a pendenza e intercetta nulle. Tuttavia il $\chi^2/\text{ndf} = 1405/79$ del fit lineare rimane alto. Anche qui il contributo principale al $\chi^2$ viene dalle code. I residui peggiori sono vicini ai primi minimi di diffrazione. La gaussiana dei residui normalizzati ha $\sigma \simeq 2{,}7$, incompatibile con $1$.
-L'istogramma dei residui normalizzati e i parametri della gaussiana migliorano notevolmente se si eliminano i dati alle code, ciò è rappresentativo del fatto che 
+L'istogramma dei residui normalizzati migliora notevolmente se si eliminano i dati alle code, ciò è rappresentativo del fatto che 
 le code anomale dell'istogramma siano proprio causate da questi dati.
 
 \begin{figure}[H]
   \centering
   \fig{1.0}{Immagini/rosso/rosso_hist_menocode.png}
-  \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser rosso.}
+  \caption{Istogramma dei residui normalizzati ricavati dalla misura con il laser rosso senza i dati alle code.}
   \label{fig:hist_rosso}
 \end{figure}
-
-\begin{table}[H]
-  \centering
-  \small
-  \begin{tabular}{ccc}
-    \toprule
-    Parametro & Valore & Compatibilità \\
-    \midrule
-    $\mathrm{const}$ & $46 \pm 7$ & -- \\
-    $\mu$ & $-0{,}75 \pm 0{,}34$ & sì  \\
-    $\sigma$ & $2{,}71 \pm 0{,}23$ & no  \\
-    \bottomrule
-  \end{tabular}
-  \caption{Parametri della gaussiana (per laser rosso)}
-  \label{tab:fit_gauss_rosso}
-\end{table}
-
 
 Il modello descrive comunque meglio i dati del laser rosso che quelli del laser verde.
 

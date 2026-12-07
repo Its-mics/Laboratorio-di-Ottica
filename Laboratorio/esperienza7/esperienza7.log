@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  7 DEC 2026 10:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  7 DEC 2026 10:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -864,9 +864,6 @@ File: l3backend-pdftex.def 2025-03-14 L3 backend support: PDF output (pdfTeX)
 
 LaTeX Warning: Label `fig:hist_rosso' multiply defined.
 
-
-LaTeX Warning: Label `tab:fit_gauss_rosso' multiply defined.
-
 )
 \openout1 = `esperienza7.aux'.
 
@@ -1099,19 +1096,19 @@ Package pdftex.def Info: Immagini/rosso/rosso_hist_menocode.png  used on input l
 
 
 [5 <./Immagini/rosso/rosso_fit.png> <./Immagini/rosso/rosso_hist.png> <./Immagini/rosso/rosso_residui.png>]
-Overfull \hbox (10.1776pt too wide) in paragraph at lines 438--453
+Overfull \hbox (10.1776pt too wide) in paragraph at lines 421--436
  [][] 
  []
 
 
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 503--504
+Underfull \hbox (badness 1496) in paragraph at lines 486--487
 \T1/cmr/m/n/10 Infine, la ve-ri-fi-ca sui rap-por-ti tra i pa-ra-me-tri
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 503--504
+Underfull \hbox (badness 1024) in paragraph at lines 486--487
 \T1/cmr/m/n/10 dei due la-ser ha con-fer-ma-to il rap-por-to at-te-so
  []
 
@@ -1134,17 +1131,17 @@ Package rerunfilecheck Info: File `esperienza7.out' has not changed.
 (rerunfilecheck)             Checksum: F22B46D323A7CF0F192C4C28893CC8CD;1990.
  ) 
 Here is how much of TeX's memory you used:
- 55831 strings out of 469959
- 1344646 string characters out of 5469834
- 2026872 words of memory out of 5000000
+ 55830 strings out of 469959
+ 1344629 string characters out of 5469834
+ 2026893 words of memory out of 5000000
  81903 multiletter control sequences out of 15000+600000
  651504 words of font info for 107 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  88i,12n,96p,642b,1345s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on esperienza7.pdf (9 pages, 397978 bytes).
+Output written on esperienza7.pdf (9 pages, 397280 bytes).
 PDF statistics:
- 575 PDF objects out of 1000 (max. 8388607)
- 42 named destinations out of 1000 (max. 500000)
+ 574 PDF objects out of 1000 (max. 8388607)
+ 41 named destinations out of 1000 (max. 500000)
  288 words of extra memory for PDF output out of 10000 (max. 10000000)
 
