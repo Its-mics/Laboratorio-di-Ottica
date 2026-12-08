@@ -238,7 +238,7 @@ Gli errori sono stati assegnati come segue:
   \centering
   \fig{1.0}{Immagini/verde/verde_fit.png}
   \caption{Fit sui dati presi con il laser verde.}
-  \label{fig:fit_verde}
+  \label{fig:fit_verde_laser}
 \end{figure}
 
 \begin{table}[H]
@@ -474,12 +474,19 @@ Inoltre il rapporto $D/B = d/a$ dipende solo dalla geometria della doppia fendit
 Il rapporto $B_{\mathrm{v}}/B_{\mathrm{r}}$ è quindi in accordo con il valore atteso $\lambda_{\mathrm{rosso}}/\lambda_{\mathrm{verde}}$. Il rapporto $D_{\mathrm{v}}/D_{\mathrm{r}}$ risulta invece superiore al valore atteso di circa lo $0{,}8\%$, e lo stesso vale per il rapporto $d/a$ tra i due laser. 
 
 \subsection{Errore dovuto alla forma del fascio}
-I raggi laser sono onde del tipo $TEM_{00}$ e il loro andamento spaziale è del tipo:
+ \label{par}
+I raggi laser sono onde del tipo $TEM_{00}$ e l'andamento della densità in funzione della posizione è:
 \begin{equation*}
   I(\rho, z) = I_0 \left[ \frac{W_0}{W(z)} \right]^2 \exp\left[ -\frac{2\rho^2}{W^2(z)} \right] \label{eq: fascio gaussiano}
 \end{equation*}
-con $\rho^2 = x^2 + y^2$ e $W(z) = W_0 \sqrt{1 + \left( \frac{z}{z_0} \right)^2}$ ($z_0$ la lunghezza di Rayleight).\\
-Questo comportamento porta ad avere intensità diverse in base a diverse distanze dall'asse di propagazione ($\parallel \vec{k}$). 
+con 
+\begin{itemize}
+  \item $z$ la distanza dal focus del fascio
+  \item $\rho^2 = x^2 + y^2$
+  \item $W(z) = W_0 \sqrt{1 + \left( \frac{z}{z_0} \right)^2}$, distanza alla quale l'ampiezza del campo è diminuita di un fattore $1/e$ rispetto al valore su l'asse $z$.
+  \item $z_0$ la lunghezza di Rayleight
+\end{itemize}
+Questo andamento fa si che si hanno intensità diverse in base alla posizione rispetto all'asse $z$. 
 \begin{figure}[H]
     \centering
      \resizebox{0.6\columnwidth}{!}{
@@ -552,8 +559,9 @@ Questo comportamento porta ad avere intensità diverse in base a diverse distanz
     \label{fig: fascio gaussiano}
   \end{figure}
 
-Nel caso che il fascio non sia perfettamente centrato, si avrà intensità diverse tra le due fenditure (\ref{fig: fascio gaussiano}). Questo porta ad avere un profilo di interferenza maggiormente intenso da un lato, coerentemetne con quanto osservato dai nostri dati. Questo fenomeno sarà tanto più marcato quanto più intenso è il nostro fascio e la posizione delle fenditure prossima a $z_0$.\\
-Questo comportamento ci porta dunque o a scarare il modello teorico (\ref{eq: modello teorico}), o a dover introdurre errori maggiori che tengano conto di questo fenomeno.
+\noindent Se il fascio non è perfettamente centrato fra le due fenditure, il campo elettrico sarà più intenso da un lato rispetto all'altro (fig. \ref{fig: fascio gaussiano}). Ciò è osservabile dai dati raccolti durante questa esperienza 
+(molto più evidente nel grafico del laser verde, fig. \ref{fig:fit_verde_laser}). Questo fenomeno sarà tanto più marcato quanto più intenso è il fascio e quanto più asimmetrica è la posizione delle fenditure rispetto al focus del fascio.\\
+
 
 
 \section{Conclusioni}
@@ -567,9 +575,10 @@ e $2d_{rosso} = (2{,}723 \pm 0{,}007) \cdot 10^{-1} \text{mm}$.
 
 \noindent I valori ottenuti con i due laser risultano compatibili entro $3\sigma$ ($0{,}2\sigma$ per $2a$ e $2{,}3\sigma$ per $2d$).
 
-\noindent Infine, la verifica sui rapporti tra i parametri dei due laser ha confermato il rapporto atteso $\lambda_{rosso}/\lambda_{verde} = 1{,}222$ per il parametro $B$. Per il parametro $D$ si è trovato invece $1{,}232$, superiore di circa lo $0{,}8\%$ al valore atteso: resta quindi un piccolo scarto sistematico nella determinazione di $D$.
+\noindent La verifica sui rapporti tra i parametri dei due laser ha confermato il rapporto atteso $\lambda_{rosso}/\lambda_{verde} = 1{,}222$ per il parametro $B$. Per il parametro $D$ si è trovato invece $1{,}232$, superiore di circa lo $0{,}8\%$ al valore atteso: resta quindi un piccolo scarto sistematico nella determinazione di $D$.
 
-
+\noindent L'andamento del modello teorico (\ref{eq: modello teorico}) rispetto ai nostri dati, insieme a quanto argomentato nel paragrafo \ref{par}, 
+ci fa concludere che il modello teorico non descrive adeguatamente i dati sperimentali, e che quindi debba essere scartato oppure migliorato, con l'introduzione di errori maggiori per spiegare il fenomeno osservato.
 
 \onecolumn
 \section{Tabelle con i dati}
