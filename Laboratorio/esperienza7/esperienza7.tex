@@ -114,7 +114,7 @@ L'obbiettivo dell'esperimento è ricavare la figura di diffrazione e interferenz
 parametri. In particolare due di essi ($B$ e $D$) ci permetteranno di ricavare rispettivamente la semi-larghezza $a$ di ciascuna fenditura e la semi-distanza $d$ tra i centri delle due fenditure. Lo scopo è quello di verificare se i valori di $2a$ e di $2d$ ottenuti con i due laser differenti risultino compatibili.
 La curva da fittare sui dati raccolti è:
 \begin{equation*}
-    y = A \frac{\sin^2\bigl(B(x - C)\bigr)}{\bigl[B(x - C)\bigr]^2}\cos^2\bigl(D(x - C)\bigr) + E
+    y = A \frac{\sin^2\bigl(B(x - C)\bigr)}{\bigl[B(x - C)\bigr]^2}\cos^2\bigl(D(x - C)\bigr) + E \label{eq: modello teorico}
 \end{equation*}
 dove i parametri rappresentano:
 \begin{itemize}
@@ -473,6 +473,89 @@ Inoltre il rapporto $D/B = d/a$ dipende solo dalla geometria della doppia fendit
 
 Il rapporto $B_{\mathrm{v}}/B_{\mathrm{r}}$ è quindi in accordo con il valore atteso $\lambda_{\mathrm{rosso}}/\lambda_{\mathrm{verde}}$. Il rapporto $D_{\mathrm{v}}/D_{\mathrm{r}}$ risulta invece superiore al valore atteso di circa lo $0{,}8\%$, e lo stesso vale per il rapporto $d/a$ tra i due laser. 
 
+\subsection{Errore dovuto alla forma del fascio}
+I raggi laser sono onde del tipo $TEM_{00}$ e il loro andamento spaziale è del tipo:
+\begin{equation*}
+  I(\rho, z) = I_0 \left[ \frac{W_0}{W(z)} \right]^2 \exp\left[ -\frac{2\rho^2}{W^2(z)} \right] \label{eq: fascio gaussiano}
+\end{equation*}
+con $\rho^2 = x^2 + y^2$ e $W(z) = W_0 \sqrt{1 + \left( \frac{z}{z_0} \right)^2}$ ($z_0$ la lunghezza di Rayleight).\\
+Questo comportamento porta ad avere intensità diverse in base a diverse distanze dall'asse di propagazione ($\parallel \vec{k}$). 
+\begin{figure}[H]
+    \centering
+     \resizebox{0.6\columnwidth}{!}{
+    \begin{tikzpicture}[>=Stealth, scale=0.92]
+
+     % Parametri del fascio e delle fenditure
+    \def\xc{-0.55}   % Centro del fascio
+    \def\sig{1.45}    % Larghezza (sigma) della gaussiana
+    \def\xL{-1.1}     % Posizione x fenditura sinistra
+    \def\xR{1.1}      % Posizione x fenditura destra
+    \def\wSlit{0.24}  % Larghezza fenditura
+    \def\yMin{-1.7}   % Estremo inferiore fenditura
+    \def\yMax{1.7}    % Estremo superiore fenditura
+
+    % Sfondo bianco dello schermo frontale
+    %\fill[white, rounded corners=4pt] (-4.5,-3) rectangle (4.5,3);
+    %\draw[black!25, thick, rounded corners=4pt] (-4.5,-3) rectangle (4.5,3);
+
+    % Fascio laser gaussiano: rosso intenso al centro, sfumato verso l'esterno
+    \foreach \i in {1,...,100} {
+        \pgfmathsetmacro{\r}{3.4*(1 - (\i-1)/100)}
+        \pgfmathsetmacro{\gVal}{exp(-(\r*\r)/(2*(\sig*\sig)))}
+        % Al centro (\gVal = 1) -> rosso saturo/profondo (red!95!black)
+        % Ai bordi (\gVal = 0) -> bianco
+        \pgfmathsetmacro{\redMix}{min(100, max(0, 100*\gVal))}
+        \pgfmathsetmacro{\darkPct}{min(35, max(0, 35*\gVal*\gVal))}
+        \pgfmathsetmacro{\opVal}{0.015 + 0.065*\gVal}
+        \fill[red!\redMix!white, opacity=\opVal] (\xc, 0) circle (\r);
+        \fill[black!\darkPct!red, opacity={0.02*\gVal*\gVal}] (\xc, 0) circle ({\r*0.75});
+    }
+
+    % Fenditura sinistra: colorata in base alla sfumatura del fascio in x = \xL e y
+    \foreach \k in {0,...,169} {
+        \pgfmathsetmacro{\yA}{\yMin + \k*(\yMax - \yMin)/170}
+        \pgfmathsetmacro{\yB}{\yMin + (\k+1)*(\yMax - \yMin)/170}
+        \pgfmathsetmacro{\yMid}{0.5*(\yA + \yB)}
+        \pgfmathsetmacro{\rSq}{(\xL - \xc)*(\xL - \xc) + \yMid*\yMid}
+        \pgfmathsetmacro{\gVal}{exp(-\rSq/(2*(\sig*\sig)))}
+        \pgfmathsetmacro{\redMix}{min(100, max(0, 100*\gVal))}
+        \pgfmathsetmacro{\darkPct}{min(35, max(0, 35*\gVal*\gVal))}
+        \pgfmathsetmacro{\opVal}{min(0.96, max(0.08, 0.90*\gVal))}
+        \fill[red!\redMix!white, opacity=\opVal] (\xL - 0.5*\wSlit, \yA) rectangle (\xL + 0.5*\wSlit, \yB);
+        \fill[black!\darkPct!red, opacity={0.35*\gVal*\gVal}] (\xL - 0.5*\wSlit, \yA) rectangle (\xL + 0.5*\wSlit, \yB);
+    }
+    \draw[black!80, line width=1pt] (\xL - 0.5*\wSlit, \yMin) rectangle (\xL + 0.5*\wSlit, \yMax);
+
+    % Fenditura destra: colorata in base alla sfumatura del fascio in x = \xR e y
+    \foreach \k in {0,...,169} {
+        \pgfmathsetmacro{\yA}{\yMin + \k*(\yMax - \yMin)/170}
+        \pgfmathsetmacro{\yB}{\yMin + (\k+1)*(\yMax - \yMin)/170}
+        \pgfmathsetmacro{\yMid}{0.5*(\yA + \yB)}
+        \pgfmathsetmacro{\rSq}{(\xR - \xc)*(\xR - \xc) + \yMid*\yMid}
+        \pgfmathsetmacro{\gVal}{exp(-\rSq/(2*(\sig*\sig)))}
+        \pgfmathsetmacro{\redMix}{min(100, max(0, 100*\gVal))}
+        \pgfmathsetmacro{\darkPct}{min(35, max(0, 35*\gVal*\gVal))}
+        \pgfmathsetmacro{\opVal}{min(0.96, max(0.08, 0.90*\gVal))}
+        \fill[red!\redMix!white, opacity=\opVal] (\xR - 0.5*\wSlit, \yA) rectangle (\xR + 0.5*\wSlit, \yB);
+        \fill[black!\darkPct!red, opacity={0.35*\gVal*\gVal}] (\xR - 0.5*\wSlit, \yA) rectangle (\xR + 0.5*\wSlit, \yB);
+    }
+    \draw[black!80, line width=1pt] (\xR - 0.5*\wSlit, \yMin) rectangle (\xR + 0.5*\wSlit, \yMax);
+
+
+
+    % Etichette essenziali
+    \node[black, font=\footnotesize\bfseries, above] at (\xL, \yMax + 0.08) {$I_1$};
+    \node[black, font=\footnotesize\bfseries, above] at (\xR, \yMax + 0.08) {$I_2$};
+
+    \end{tikzpicture}}
+    \caption{Rappresentazione dell'incidenza del fascio laser rispetto alle due fenditure}
+    \label{fig: fascio gaussiano}
+  \end{figure}
+
+Nel caso che il fascio non sia perfettamente centrato, si avrà intensità diverse tra le due fenditure (\ref{fig: fascio gaussiano}). Questo porta ad avere un profilo di interferenza maggiormente intenso da un lato, coerentemetne con quanto osservato dai nostri dati. Questo fenomeno sarà tanto più marcato quanto più intenso è il nostro fascio e la posizione delle fedniture prossima a $z_0$.\\
+Questo comportamento ci porta dunque o a scarare il modello teorico (\ref{eq: modello teorico}), o a dover introdurre errori maggiori che tengano conto di questo fenomeno.
+
+
 \section{Conclusioni}
 
 \noindent Lo scopo dell'esperimento era quello di ricavare la larghezza di una singola fenditura e la distanza tra le due fenditure di una doppia fenditura tramite il fit
@@ -500,7 +583,7 @@ Le tabelle riportano le misure per i due laser. Il voltaggio misurato è la diff
 \caption{Misure di voltaggio in funzione della posizione del fotodiodo (laser verde).}
 \label{tab:misure_fotodiodo_verde} \\
 \toprule
-{\textbf{MISURA}} &
+{\textbf{\# MISURA}} &
 {\textbf{X (mm)}} &
 {\textbf{Voltaggio laser (mV)}} &
 {\textbf{Voltaggio fondo (mV)}} &
@@ -509,7 +592,7 @@ Le tabelle riportano le misure per i due laser. Il voltaggio misurato è la diff
 \endfirsthead
 
 \toprule
-{\textbf{ MISURA}} &
+{\textbf{\# MISURA}} &
 {\textbf{X (mm)}} &
 {\textbf{Voltaggio laser (mV)}} &
 {\textbf{Voltaggio fondo (mV)}} &
@@ -616,7 +699,7 @@ Le tabelle riportano le misure per i due laser. Il voltaggio misurato è la diff
 \caption{Misure di voltaggio in funzione della posizione del fotodiodo (laser rosso).}
 \label{tab:misure_fotodiodo_rosso} \\
 \toprule
-{\textbf{ MISURA}} &
+{\textbf{\# MISURA}} &
 {\textbf{X  (mm)}} &
 {\textbf{Voltaggio laser (mV)}} &
 {\textbf{Voltaggio fondo (mV)}} &
@@ -625,7 +708,7 @@ Le tabelle riportano le misure per i due laser. Il voltaggio misurato è la diff
 \endfirsthead
 
 \toprule
-{\textbf{ MISURA}} &
+{\textbf{\# MISURA}} &
 {\textbf{X (mm)}} &
 {\textbf{Voltaggio laser (mV)}} &
 {\textbf{Voltaggio fondo (mV)}} &
