@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.3)  8 DEC 2026 09:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.3)  8 DEC 2026 09:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1023,10 +1023,10 @@ Underfull \hbox (badness 5519) in paragraph at lines 229--230
 <Immagini/verde/verde_fit.png, id=118, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_fit.png Graphic file (type png)
 <use Immagini/verde/verde_fit.png>
-Package pdftex.def Info: Immagini/verde/verde_fit.png  used on input line 238.
+Package pdftex.def Info: Immagini/verde/verde_fit.png  used on input line 239.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
-Overfull \hbox (20.68674pt too wide) in paragraph at lines 246--259
+Overfull \hbox (20.68674pt too wide) in paragraph at lines 247--260
  [][] 
  []
 
@@ -1037,60 +1037,60 @@ Overfull \hbox (20.68674pt too wide) in paragraph at lines 246--259
 <Immagini/verde/verde_hist.png, id=138, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_hist.png Graphic file (type png)
 <use Immagini/verde/verde_hist.png>
-Package pdftex.def Info: Immagini/verde/verde_hist.png  used on input line 266.
+Package pdftex.def Info: Immagini/verde/verde_hist.png  used on input line 267.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 <Immagini/verde/verde_residui.png, id=139, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_residui.png Graphic file (type png)
 <use Immagini/verde/verde_residui.png>
-Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 291.
+Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 292.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
-Overfull \hbox (1.41298pt too wide) in paragraph at lines 299--307
+Overfull \hbox (1.41298pt too wide) in paragraph at lines 300--308
  [][] 
  []
 
 <Immagini/rosso/rosso_fit.png, id=140, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_fit.png Graphic file (type png)
 <use Immagini/rosso/rosso_fit.png>
-Package pdftex.def Info: Immagini/rosso/rosso_fit.png  used on input line 322.
+Package pdftex.def Info: Immagini/rosso/rosso_fit.png  used on input line 323.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 [4 <./Immagini/verde/verde_hist.png> <./Immagini/verde/verde_residui.png>]
-Overfull \hbox (11.4368pt too wide) in paragraph at lines 330--343
+Overfull \hbox (11.4368pt too wide) in paragraph at lines 331--344
  [][] 
  []
 
 <Immagini/rosso/rosso_hist.png, id=155, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_hist.png Graphic file (type png)
 <use Immagini/rosso/rosso_hist.png>
-Package pdftex.def Info: Immagini/rosso/rosso_hist.png  used on input line 352.
+Package pdftex.def Info: Immagini/rosso/rosso_hist.png  used on input line 353.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 <Immagini/rosso/rosso_residui.png, id=156, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_residui.png Graphic file (type png)
 <use Immagini/rosso/rosso_residui.png>
-Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 375.
+Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 376.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 
-Overfull \hbox (1.41298pt too wide) in paragraph at lines 383--391
+Overfull \hbox (1.41298pt too wide) in paragraph at lines 384--392
  [][] 
  []
 
 <Immagini/rosso/rosso_hist_menocode.png, id=157, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_hist_menocode.png Graphic file (type png)
 <use Immagini/rosso/rosso_hist_menocode.png>
-Package pdftex.def Info: Immagini/rosso/rosso_hist_menocode.png  used on input line 401.
+Package pdftex.def Info: Immagini/rosso/rosso_hist_menocode.png  used on input line 402.
 (pdftex.def)             Requested size: 226.07481pt x 162.45032pt.
 [5 <./Immagini/rosso/rosso_fit.png> <./Immagini/rosso/rosso_hist.png> <./Immagini/rosso/rosso_residui.png>]
-Overfull \hbox (10.1776pt too wide) in paragraph at lines 421--436
+Overfull \hbox (10.1776pt too wide) in paragraph at lines 422--437
  [][] 
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 486--487
+Underfull \hbox (badness 1496) in paragraph at lines 487--488
 \T1/cmr/m/n/10 Infine, la ve-ri-fi-ca sui rap-por-ti tra i pa-ra-me-tri
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 486--487
+Underfull \hbox (badness 1024) in paragraph at lines 487--488
 \T1/cmr/m/n/10 dei due la-ser ha con-fer-ma-to il rap-por-to at-te-so
  []
 
@@ -1119,7 +1119,7 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  88i,12n,96p,626b,1357s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0900.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on esperienza7.pdf (9 pages, 435973 bytes).
+Output written on esperienza7.pdf (9 pages, 435566 bytes).
 PDF statistics:
  304 PDF objects out of 1000 (max. 8388607)
  212 compressed objects within 3 object streams

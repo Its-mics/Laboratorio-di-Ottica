@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796718823.69978 "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Laboratorio/esperienza7/esperienza7.tex" "esperienza7.pdf" "esperienza7" 1796718826.03786 0
-  "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Laboratorio/esperienza7/esperienza7.tex" 1796718823.42709 28536 0056236b1ca60fc3de8778c1937470eb ""
+["pdflatex"] 1796719544.46881 "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Laboratorio/esperienza7/esperienza7.tex" "esperienza7.pdf" "esperienza7" 1796719546.74511 0
+  "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Laboratorio/esperienza7/esperienza7.tex" 1796719541.95078 28542 34532e71c577929c4202c2787872110d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -301,10 +301,10 @@
   "Immagini/verde/verde_fit.png" 1796718814.75223 23746 5434b8fcab89baff02a80b18aa2c22c1 ""
   "Immagini/verde/verde_hist.png" 1796718820.1168 20276 488fdbb4c6d37ce049865e861641ef49 ""
   "Immagini/verde/verde_residui.png" 1796718820.73348 20118 ab77364b2852a55e7df676bcc3139398 ""
-  "esperienza7.aux" 1796718825.86354 7529 16a46850fcb22f5051d641d9ce7ae647 "pdflatex"
-  "esperienza7.out" 1796718825.86537 1990 f22b46d323a7cf0f192c4c28893cc8cd "pdflatex"
-  "esperienza7.tex" 1796718823.42709 28536 0056236b1ca60fc3de8778c1937470eb ""
-  "esperienza7.toc" 1796718825.86567 1058 815e6b3adfa21affd35cd66bcaf7707d "pdflatex"
+  "esperienza7.aux" 1796719546.58929 7529 5e27ea23f9251ccd3ecac4f14cabec4a "pdflatex"
+  "esperienza7.out" 1796719546.59103 1990 f22b46d323a7cf0f192c4c28893cc8cd "pdflatex"
+  "esperienza7.tex" 1796719541.95078 28542 34532e71c577929c4202c2787872110d ""
+  "esperienza7.toc" 1796719546.59131 1058 815e6b3adfa21affd35cd66bcaf7707d "pdflatex"
   (generated)
   "esperienza7.aux"
   "esperienza7.log"
