@@ -80,7 +80,15 @@
 \newif\ifhints
 \hintstrue
 \newcommand{\sugg}[1]{%
-  \ifhints
+  \if}
+
+\setlength{\intextsep}{8pt}
+\setlength{\columnsep}{60pt}
+\setlength{\tabcolsep}{4pt}
+
+% --- Hyperref sempre per ultimo ---
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+hints
   \par\vspace{6pt}\noindent
   \fcolorbox{orange!70!black}{yellow!12}{%
     \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\footnotesize\justifying\noindent\texHf{Da dire:} #1}}%
