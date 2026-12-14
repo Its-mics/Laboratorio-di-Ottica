@@ -618,7 +618,7 @@ la cui soluzione generale (tramite sovrapposizione) è:
 \end{equation}
 In questo modo la soluzione generale può essere espressa come un'onda con ampiezza dipendente dalla posizione e fase dipendente dalla posizione:
 \begin{equation}
-    v(\vec{r}, t) = A(\vec{r}) e^{-i k_0 S(\vec{r})}
+    v(\vec{r}, t) = A(\vec{r}) e^{i k_0 S(\vec{r})}
 \end{equation}
 dove $k_0$ e $k_0 S(\vec{r}) = \text{costante}$ (superfici d'onda). Se supponiamo che l'ampiezza vari lentamente, possiamo sviluppare la funzione iconale $S$ in serie di Taylor nell'intorno di un punto $\vec{r}_0$:
 \begin{align}
@@ -739,15 +739,15 @@ Siano:
 
 Posso definire la variazione di energia elettromagnetica interna al volume come:
 \begin{equation}
-    \Delta E = \partial_t \left\{ \int_V u \, dV \right\} \Delta t
+    \Delta E = \left\{  \partial_t \int_V u \, dV \right\} \Delta t
 \end{equation}
 In presenza di un lavoro esterno, la variazione di energia è data da:
 \begin{equation}
-    \Delta E = \partial_t \left\{ \oint_{\partial V} \vec{S} \cdot \hat{n} \, dA \right\} \Delta t + \left\{ \int_V \frac{\Delta L}{\Delta t} dV \right\} \Delta t
+    \Delta E = - \left\{ \oint_{\partial V} \vec{S} \cdot \hat{n} \, dA \right\} \Delta t + \left\{ \int_V \frac{\Delta L}{\Delta t} dV \right\} \Delta t
 \end{equation}
 dove il termine di lavoro meccanico sulle cariche è dato dalla forza di Lorentz:
 \begin{equation}
-    \frac{\Delta L}{\Delta t} = \vec{F} \cdot \vec{v} = \vec{E} \cdot \vec{J}(\vec{r}, t)
+    \frac{\Delta L}{\Delta t} = \vec{F} \cdot \vec{v} \to \text{potenza su unità di volume: } p_{mecc}(\vec{r},t) = \vec{E} \cdot \vec{J}(\vec{r}, t)
 \end{equation}
 
 La variazione di energia elettromagnetica nel volume, unita al bilancio dei flussi e del lavoro sulle cariche, ci dà:
@@ -860,7 +860,7 @@ L'incertezza sulle ordinate (Voltaggio) è data invece dalla somma quadratica de
 
 \subsection*{Analisi Dati e Preparazione per ROOT}
 
-\textbf{ATTENZIONE agli Errori nel Fit:} Per eseguire il fit (es. in ROOT), si assegna ai punti \textbf{solo} l'incertezza sulla coordinata $x_i$ (ovvero $\sigma_x$) e l'errore di lettura del voltmetro su $V_i$. \textbf{NON propagare subito $x_0$ e $D$} nei punti sperimentali, altrimenti si introdurrebbero false correlazioni che sballerebbero i risultati.
+\textbf{ATTENZIONE agli Errori nel Fit:} Per eseguire il fit (es. in ROOT), si assegna ai punti \textbf{solo} l'incertezza sulla coordinata $x_i$ (ovvero $\sigma_x$) e l'errore sul voltaggio. \textbf{NON propagare subito $x_0$ e $D$} nei punti sperimentali, altrimenti si introdurrebbero false correlazioni che sballerebbero i risultati.
 
 La funzione di \textbf{Fit 1} dovrà avere una forma del tipo:
 \begin{equation}
@@ -2608,7 +2608,7 @@ Poiché $\alpha = \theta_1' + \theta_2'$ è costante, differenziando si ha $d\th
 
 Cerchiamo la soluzione simmetrica introducendo una perturbazione $x$ rispetto al valore medio:
 \begin{equation}
-    \theta_1 = \frac{\alpha}{2} + x \quad \text{e} \quad \theta_2 = \frac{\alpha}{2} - x 
+    \theta_1' = \frac{\alpha}{2} + x \quad \text{e} \quad \theta_2' = \frac{\alpha}{2} - x 
 \end{equation}
 Sostituendo nell'uguaglianza dei coseni e sviluppando con le formule di addizione:
 \begin{equation}
@@ -3140,7 +3140,7 @@ Ricordando che $\cos^2 i = 1 - \sin^2 i$, otteniamo:
 \end{equation}
 Utilizzando l'indice di rifrazione dell'acqua ($n_{\text{acqua}} \simeq 1.33$), calcoliamo i valori numerici:
 \[
-    i \simeq 0.86 \text{ rad} \implies i \simeq 59^\circ \quad \text{ed} \quad r \simeq 40^\circ
+    sin(i) \simeq 0.86 \text{ rad} \implies i \simeq 59^\circ \quad \text{ed} \quad r \simeq 40^\circ
 \]
 Inserendo questi valori, la deviazione minima è:
 \begin{equation}
@@ -4009,7 +4009,7 @@ Vediamo cosa accade alle componenti che vanno proiettate lungo la superficie:
 \begin{itemize}
     \item \textbf{Caso TE} (proiezione di $\vec{H}$):
     \[
-        H_i \cos\theta_i + H_r \cos\theta_i = H_t \cos\theta_t
+        H_i \cos\theta_i - H_r \cos\theta_i = H_t \cos\theta_t
     \]
     Sapendo che $\vec{H} = \frac{1}{\mu \omega} \vec{k} \times \vec{E}$, si ottiene:
     \[
@@ -4017,12 +4017,13 @@ Vediamo cosa accade alle componenti che vanno proiettate lungo la superficie:
     \]
     \item \textbf{Caso TM} (proiezione di $\vec{E}$ e relazione per $\vec{H}$):
     \[
+        -k_i E_i + k_i E_r = -k_t E_t
+    \]
+    e analogamente:
+    \[
         E_i \cos\theta_i + E_r \cos\theta_i = E_t \cos\theta_t
     \]
-    e analogamente per $\vec{H}$:
-    \[
-        -k_i H_i + k_i H_r = -k_t H_t
-    \]
+    
 \end{itemize}
 
 Introduciamo ora i \textbf{coefficienti di riflessione e trasmissione} per le ampiezze dei campi nei due casi di polarizzazione:
@@ -4333,7 +4334,7 @@ dove abbiamo definito:
 \subsection*{Come osservare l'onda evanescente}
 
 Consideriamo un prisma rettangolo isoscele (con angoli $\pi/4$ e $\pi/2$) e facciamo entrare un raggio di luce perpendicolarmente a uno dei cateti: il raggio inciderà sull'ipotenusa con un angolo di $\pi/4$ ($45^\circ$) rispetto alla normale.
-Per un vetro con indice di rifrazione $n_1 = \num{1.5}$ (verso aria $n_2 = 1$), l'angolo critico vale $\theta_c \simeq 41^\circ$. Poiché l'angolo di incidenza supera $\theta_c$, il prisma produce una riflessione totale interna e dall'altra parte non emerge alcun raggio trasmesso.
+Per un vetro con indice di rifrazione $n_1 = \num{1.5}$ (verso aria $n_2 = 1$), l'angolo critico vale $\theta_c \simeq 42^\circ$. Poiché l'angolo di incidenza supera $\theta_c$, il prisma produce una riflessione totale interna e dall'altra parte non emerge alcun raggio trasmesso.
 
 Se però avviciniamo molto un secondo prisma al primo, osserviamo che al diminuire della distanza tra le due superfici ricompare un raggio trasmesso: ciò dimostra l'effettiva esistenza del campo evanescente oltre l'interfaccia, come dedotto in precedenza.
 Realizzare questa esperienza con la luce visibile è tuttavia molto difficile. L'ampiezza dell'onda evanescente decade infatti come $\exp(-\alpha |y|)$, dove il coefficiente di attenuazione $\alpha$ è proporzionale al numero d'onda $k = 2\pi/\lambda$: di conseguenza, la distanza caratteristica $1/\alpha$ entro cui l'onda si attenua è dello stesso ordine di grandezza della lunghezza d'onda $\lambda$. Poiché la luce visibile ha $\lambda \lesssim \SI{700}{\nano\meter}$, i due prismi andrebbero posizionati a una distanza inferiore a $\SI{700}{\nano\meter}$ per evitare che l'onda si estingua prima di raggiungere il secondo prisma; per osservare facilmente il fenomeno conviene quindi utilizzare onde con lunghezza d'onda maggiore.
@@ -4375,7 +4376,7 @@ Realizzare questa esperienza con la luce visibile è tuttavia molto difficile. L
 Riprendiamo i coefficienti di riflessione nel caso di onda evanescente ($\theta_i > \theta_c$):
 \begin{align*}
     \text{TE:} \quad r_s &= e^{-i\delta_s} = \frac{A e^{-i\alpha}}{A e^{i\alpha}}, & \text{con } \delta_s &= 2\alpha \\
-    \text{TM:} \quad r_p &= e^{-i\delta_p} = -\frac{B e^{-i\beta}}{B e^{i\beta}}, & \text{con } \delta_p &= 2\beta 
+    \text{TM:} \quad r_p &= -e^{-i\delta_p} = -\frac{B e^{-i\beta}}{B e^{i\beta}}, & \text{con } \delta_p &= 2\beta 
 \end{align*}
 dove abbiamo posto:
 \begin{align*}
@@ -4436,7 +4437,7 @@ In regime di riflessione totale, quindi, le componenti TM e TE subiscono sfasame
     \end{tikzpicture}
     \caption{Andamento degli sfasamenti $\delta_p$ (TM) e $\delta_s$ (TE) nella riflessione totale interna al variare di $\theta_i$.}
 \end{figure}
-L'andamento di $\Delta$ parte da $\theta_c$ ed è crescente (lo sfasamento aumenta maggiormente per la polarizzazione TM). Il valore massimo della differenza tra le due fasi si osserva intorno a $\theta \simeq 54^\circ$, dove:
+L'andamento di $\Delta$ parte da $\theta_c$ (e lo sfasamento aumenta maggiormente per la polarizzazione TM). Il valore massimo della differenza tra le due fasi si osserva intorno a $\theta \simeq 54^\circ$, dove:
 \[
     \Delta(\theta \simeq 54^\circ) \simeq 45^\circ
 \]
@@ -4607,7 +4608,7 @@ Poiché $\theta_0$ corrisponde al tratto rettilineo del fascio (a $180^\circ$, r
     \theta_B = \frac{\pi - |\theta_i - \theta_0|}{2}
 \]
 Misureremo quindi prima $\theta_0$ senza il prisma e successivamente cercheremo $\theta_i$ con il prisma inserito.
-Poiché ci aspettiamo $\theta_B \simeq 57^\circ$ (per luce polarizzata TM su vetro), la differenza angolare attesa è $|\theta_i - \theta_0| \simeq 66^\circ$ ($\sim 60^\circ$): per la ricerca del raggio riflesso basterà quindi posizionare il cannocchiale a circa $60^\circ$ (cioè a circa un terzo di angolo $\pi/3$) rispetto alla misura di zero $\theta_0$.
+Poiché ci aspettiamo $\theta_B \simeq 57^\circ$ (per luce polarizzata TM su vetro), la differenza angolare attesa è $|\theta_i - \theta_0| \simeq 66^\circ$ ($\sim 60^\circ$): per la ricerca del raggio riflesso basterà quindi posizionare il cannocchiale a circa $60^\circ$ (cioè a circa un terzo di angolo piatto ($\pi/3$)) rispetto alla misura di zero $\theta_0$.
 Ricordando l'andamento della riflettanza $R(\theta)$ per le polarizzazioni TM e TE:
 
  \begin{figure}[H]
@@ -4723,10 +4724,6 @@ Le principali fonti di incertezza e le accortezze nell'analisi dei dati sono le 
 \end{figure}
 
     Sebbene si possa pensare di eseguire un fit gaussiano, ciò non è strettamente necessario (e nemmeno garantito), poiché la distribuzione non è necessariamente gaussiana: è infatti difficile commettere errori verso la zona in cui l'intensità cresce rapidamente (la curva è più ripida), quindi si avranno prevalentemente code dal lato in cui l'intensità rimane bassa e varia lentamente, generando una distribuzione asimmetrica.
-
-    \begin{nota}
-        \textit{(Nota mia: interessante calcolare l'indice di curtosi qui?)}
-    \end{nota}
 
     Dai dati raccolti si calcolano la media $\bar{\theta}_B$, la deviazione standard $\sigma_{\theta_B}$ e l'incertezza sulla media:
     \[
@@ -6407,7 +6404,7 @@ La condizione di interferenza costruttiva $\frac{y H}{x} = \frac{y \cdot 2h}{D +
 
 Questo dispositivo produce quindi una figura di interferenza analoga a quella di Young; operativamente, quando si fa incidere sul biprisma un intero fascio di luce, le due metà deviano il fascio verso l'asse sovrapponendolo e restringendolo, creando le frange di interferenza nella regione centrale del fascio rifratto.
 
-\section{Specchio antiriflesso}
+\section{Rivestimento antiriflesso}
 
 Consideriamo una lente (o lamina) di spessore $h$ e indice di rifrazione $n$, e supponiamo di far incidere su di essa un'onda elettromagnetica a un piccolo angolo $\theta$. Una parte dell'onda incidente $E_0$ viene riflessa dalla prima superficie ($E_1$, onda riflessa primaria), mentre la parte trasmessa $E_2$ attraversa lo spessore $h$, si riflette sulla seconda superficie ($E_3$, onda riflessa secondaria) ed emerge interferendo con l'onda riflessa iniziale $E_1$.
 
@@ -6549,7 +6546,7 @@ che rappresenta la grandezza fisica che andremo a misurare.
 
 \section{Esperienza 8: Potere rotatorio dello zucchero}
 
-In questa esperienza utilizzeremo due laser: uno verde ($\lambda = \SI{532}{\nano\meter}$) e uno rosso ($\lambda = \SI{670}{\nano\meter}$). Dalla relazione $\delta = \phi/l = \frac{\pi}{\lambda}(n_R - n_S)$, poiché le due lunghezze d'onda sono relativamente vicine, ci aspettiamo in prima analisi che il potere rotatorio non cambi sensibilmente tra i due laser.
+In questa esperienza utilizzeremo due laser: uno verde ($\lambda = \SI{532}{\nano\meter}$) e uno rosso ($\lambda = \SI{670}{\nano\meter}$). Dalla relazione $\delta = \phi/l = \frac{\pi}{\lambda}(n_R - n_S)$, poiché le due lunghezze d'onda sono relativamente vicine, ci aspettiamo in prima analisi che il potere rotatorio non cambi di molto tra i due laser (tuttavia essendo 2 $\lambda$ diverse ci si aspetta comunque una piccola variazione).
 
 \subsection*{Apparato sperimentale}
 

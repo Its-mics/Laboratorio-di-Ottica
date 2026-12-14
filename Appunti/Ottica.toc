@@ -31,7 +31,7 @@
 \contentsline {section}{\numberline {5.5}Esperienza 7: Diffrazione da doppia fenditura}{77}{section.5.5}%
 \contentsline {section}{\numberline {5.6}Tre fenditure e reticolo di diffrazione}{80}{section.5.6}%
 \contentsline {section}{\numberline {5.7}Biprisma di Fresnel}{83}{section.5.7}%
-\contentsline {section}{\numberline {5.8}Specchio antiriflesso}{85}{section.5.8}%
+\contentsline {section}{\numberline {5.8}Rivestimento antiriflesso}{85}{section.5.8}%
 \contentsline {chapter}{\numberline {6}Attività ottica e birifrangenza}{87}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Attività ottica}{87}{section.6.1}%
 \contentsline {section}{\numberline {6.2}Esperienza 8: Potere rotatorio dello zucchero}{89}{section.6.2}%

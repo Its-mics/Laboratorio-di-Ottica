@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797262787.06752 "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Appunti/Ottica.tex" "Ottica.pdf" "Ottica" 1797262799.74217 0
-  "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Appunti/Ottica.tex" 1797262785.75657 390365 d35d521139f40bbc4b8ad1bede323961 ""
+["pdflatex"] 1797267153.18866 "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Appunti/Ottica.tex" "Ottica.pdf" "Ottica" 1797267166.44681 0
+  "/Users/michele/Documents/Vscode/Laboratorio-di-Ottica/Appunti/Ottica.tex" 1797267153.83916 390365 ea34d42093de4053c2ee8dffc6dc2bf4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1254269338 2375 baa924870cfb487815765f9094cf3728 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc" 1202520719 3486 c7eadf5dcc57b3b2d11736679f6636ba ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1202520719 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
@@ -371,9 +371,9 @@
   "Immagini/fit3 iminuit immmagine 2.png" 1790598520.01001 28194 01f69ed9ce175584be62a092d77f7e7b ""
   "Immagini/fit3 iminuit immmagine 3.png" 1790598520.00773 19037 66200aec00100d3a3541a7b590d6883d ""
   "Immagini/fit_iminuit immagine.png" 1790598520.01552 30612 7f0606ceab6311696b3eeb005ba2e105 ""
-  "Ottica.aux" 1797262799.62346 42173 9563ab21a7540d84b8bca1ebc91ad06d "pdflatex"
-  "Ottica.tex" 1797262785.75657 390365 d35d521139f40bbc4b8ad1bede323961 ""
-  "Ottica.toc" 1797262799.63764 3665 67dd5f6e19be73eca70d1364740d4780 "pdflatex"
+  "Ottica.aux" 1797267166.32617 42217 b5f2cd5e31756d066b6c4281c31ad6e3 "pdflatex"
+  "Ottica.tex" 1797267153.83916 390365 ea34d42093de4053c2ee8dffc6dc2bf4 ""
+  "Ottica.toc" 1797267166.34067 3669 0a815f06a7579212221c24c0825c21de "pdflatex"
   (generated)
   "Ottica.aux"
   "Ottica.log"
