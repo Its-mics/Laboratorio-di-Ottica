@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.3)  14 DEC 2026 15:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.3)  14 DEC 2026 16:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1149,6 +1149,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <8> on input line 4.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6> on input line 4.
+
+Underfull \vbox (badness 2653) has occurred while \output is active []
+
  [1
 
 {/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}])
@@ -1178,7 +1181,7 @@ l.261 plt.
 
 
 {/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
-<Immagini/fit_iminuit immagine.png, id=150, 412.6617pt x 328.8285pt>
+<Immagini/fit_iminuit immagine.png, id=164, 412.6617pt x 328.8285pt>
 File: Immagini/fit_iminuit immagine.png Graphic file (type png)
 <use Immagini/fit_iminuit immagine.png>
 Package pdftex.def Info: Immagini/fit_iminuit immagine.png  used on input line 295.
@@ -1193,19 +1196,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has b
                    \relax 
 l.299 
        [2] [3 <./Immagini/fit_iminuit immagine.png>]
-<Immagini/fit3 iminuit immmagine 1.png, id=210, 401.8212pt x 328.8285pt>
+<Immagini/fit3 iminuit immmagine 1.png, id=224, 401.8212pt x 328.8285pt>
 File: Immagini/fit3 iminuit immmagine 1.png Graphic file (type png)
 <use Immagini/fit3 iminuit immmagine 1.png>
 Package pdftex.def Info: Immagini/fit3 iminuit immmagine 1.png  used on input line 376.
 (pdftex.def)             Requested size: 227.62206pt x 186.27515pt.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 377.
-<Immagini/fit3 iminuit immmagine 2.png, id=211, 400.3758pt x 328.8285pt>
+<Immagini/fit3 iminuit immmagine 2.png, id=225, 400.3758pt x 328.8285pt>
 File: Immagini/fit3 iminuit immmagine 2.png Graphic file (type png)
 <use Immagini/fit3 iminuit immmagine 2.png>
 Package pdftex.def Info: Immagini/fit3 iminuit immmagine 2.png  used on input line 386.
 (pdftex.def)             Requested size: 218.51521pt x 179.47139pt.
-<Immagini/fit3 iminuit immmagine 3.png, id=212, 417.7206pt x 328.8285pt>
+<Immagini/fit3 iminuit immmagine 3.png, id=226, 417.7206pt x 328.8285pt>
 File: Immagini/fit3 iminuit immmagine 3.png Graphic file (type png)
 <use Immagini/fit3 iminuit immmagine 3.png>
 Package pdftex.def Info: Immagini/fit3 iminuit immmagine 3.png  used on input line 393.
@@ -1236,7 +1239,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 Package cleveref Info: loaded `italian' language definitions on input line 556.
  [8]
-Package cleveref Info: loaded `italian' language definitions on input line 614.
+Package cleveref Info: loaded `italian' language definitions on input line 618.
  [9]
 Package cleveref Info: loaded `italian' language definitions on input line 684.
  [10]
@@ -1382,116 +1385,117 @@ Package cleveref Info: loaded `italian' language definitions on input line 4249.
  [55]
 Package cleveref Info: loaded `italian' language definitions on input line 4284.
  [56]
-Package cleveref Info: loaded `italian' language definitions on input line 4326.
+Package cleveref Info: loaded `italian' language definitions on input line 4325.
  [57]
-Package cleveref Info: loaded `italian' language definitions on input line 4380.
+Package cleveref Info: loaded `italian' language definitions on input line 4379.
  [58]
-Package cleveref Info: loaded `italian' language definitions on input line 4447.
+Package cleveref Info: loaded `italian' language definitions on input line 4446.
  [59]
-Package cleveref Info: loaded `italian' language definitions on input line 4524.
+Package cleveref Info: loaded `italian' language definitions on input line 4523.
  [60]
-Package cleveref Info: loaded `italian' language definitions on input line 4652.
+Package cleveref Info: loaded `italian' language definitions on input line 4651.
  [61]
 Underfull \vbox (badness 2951) has occurred while \output is active []
 
-Package cleveref Info: loaded `italian' language definitions on input line 4725.
+Package cleveref Info: loaded `italian' language definitions on input line 4724.
  [62]
-Package cleveref Info: loaded `italian' language definitions on input line 4754.
+Package cleveref Info: loaded `italian' language definitions on input line 4753.
  [63]
 Capitolo 5.
 [64
 
 ]
-Package cleveref Info: loaded `italian' language definitions on input line 4896.
+Package cleveref Info: loaded `italian' language definitions on input line 4895.
  [65]
-Package cleveref Info: loaded `italian' language definitions on input line 4958.
+Package cleveref Info: loaded `italian' language definitions on input line 4957.
  [66]
-Package cleveref Info: loaded `italian' language definitions on input line 5012.
+Package cleveref Info: loaded `italian' language definitions on input line 5011.
  [67]
-Package cleveref Info: loaded `italian' language definitions on input line 5144.
+Package cleveref Info: loaded `italian' language definitions on input line 5143.
  [68]
-Package cleveref Info: loaded `italian' language definitions on input line 5203.
+Package cleveref Info: loaded `italian' language definitions on input line 5202.
  [69]
-Package cleveref Info: loaded `italian' language definitions on input line 5308.
+Package cleveref Info: loaded `italian' language definitions on input line 5307.
  [70]
-Package cleveref Info: loaded `italian' language definitions on input line 5328.
+Package cleveref Info: loaded `italian' language definitions on input line 5326.
  [71]
-Package cleveref Info: loaded `italian' language definitions on input line 5461.
+Package cleveref Info: loaded `italian' language definitions on input line 5460.
  [72]
-Package cleveref Info: loaded `italian' language definitions on input line 5492.
+Package cleveref Info: loaded `italian' language definitions on input line 5491.
  [73]
-Package cleveref Info: loaded `italian' language definitions on input line 5595.
+Package cleveref Info: loaded `italian' language definitions on input line 5594.
  [74]
-Package cleveref Info: loaded `italian' language definitions on input line 5652.
+Underfull \vbox (badness 4144) has occurred while \output is active []
+
+Package cleveref Info: loaded `italian' language definitions on input line 5651.
  [75]
-Package cleveref Info: loaded `italian' language definitions on input line 5704.
+Package cleveref Info: loaded `italian' language definitions on input line 5703.
  [76]
-Package cleveref Info: loaded `italian' language definitions on input line 5785.
+Package cleveref Info: loaded `italian' language definitions on input line 5784.
  [77]
-Package cleveref Info: loaded `italian' language definitions on input line 5932.
+Package cleveref Info: loaded `italian' language definitions on input line 5931.
  [78]
-Package cleveref Info: loaded `italian' language definitions on input line 5949.
+Package cleveref Info: loaded `italian' language definitions on input line 5948.
  [79]
-Package cleveref Info: loaded `italian' language definitions on input line 6057.
+Package cleveref Info: loaded `italian' language definitions on input line 6012.
  [80]
-Package cleveref Info: loaded `italian' language definitions on input line 6091.
+Package cleveref Info: loaded `italian' language definitions on input line 6092.
  [81]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6091.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6091.
-
-Package cleveref Info: loaded `italian' language definitions on input line 6191.
-[82]
-Package cleveref Info: loaded `italian' language definitions on input line 6319.
+Package cleveref Info: loaded `italian' language definitions on input line 6192.
+ [82]
+Package cleveref Info: loaded `italian' language definitions on input line 6320.
  [83]
-Overfull \hbox (3.99352pt too wide) detected at line 6332
+Overfull \hbox (3.99352pt too wide) detected at line 6333
 \OML/lmm/m/it/12 h \OMS/lmsy/m/n/12 ' \OML/lmm/m/it/12 D [] ^^R \OT1/lmr/m/n/12 + \OML/lmm/m/it/12 D [] [] \OT1/lmr/m/n/12 = \OML/lmm/m/it/12 D [] ^^R \OT1/lmr/m/n/12 + \OML/lmm/m/it/12 D [] [] \OMS/lmsy/m/n/12 ' \OML/lmm/m/it/12 D^^R \OT1/lmr/m/n/12 + \OML/lmm/m/it/12 D []
  []
 
-Package cleveref Info: loaded `italian' language definitions on input line 6401.
+Package cleveref Info: loaded `italian' language definitions on input line 6402.
 [84]
 Package cleveref Info: loaded `italian' language definitions on input line 6467.
  [85]
-Package cleveref Info: loaded `italian' language definitions on input line 6499.
+Package cleveref Info: loaded `italian' language definitions on input line 6488.
  [86]
-Package cleveref Info: loaded `italian' language definitions on input line 6537.
- [87]
-Package cleveref Info: loaded `italian' language definitions on input line 6570.
+Capitolo 6.
+[87
+
+]
+Package cleveref Info: loaded `italian' language definitions on input line 6550.
  [88]
-Package cleveref Info: loaded `italian' language definitions on input line 6667.
+Package cleveref Info: loaded `italian' language definitions on input line 6652.
  [89]
-Package cleveref Info: loaded `italian' language definitions on input line 6714.
+Underfull \vbox (badness 1028) has occurred while \output is active []
+
+Package cleveref Info: loaded `italian' language definitions on input line 6700.
  [90]
-Package cleveref Info: loaded `italian' language definitions on input line 6736.
+Package cleveref Info: loaded `italian' language definitions on input line 6720.
  [91]
-Package cleveref Info: loaded `italian' language definitions on input line 6842.
+Package cleveref Info: loaded `italian' language definitions on input line 6804.
  [92]
-Package cleveref Info: loaded `italian' language definitions on input line 6875.
+Package cleveref Info: loaded `italian' language definitions on input line 6860.
  [93]
-Package cleveref Info: loaded `italian' language definitions on input line 6947.
+Package cleveref Info: loaded `italian' language definitions on input line 6932.
  [94]
-Package cleveref Info: loaded `italian' language definitions on input line 7026.
+Package cleveref Info: loaded `italian' language definitions on input line 6943.
  [95]
-Package cleveref Info: loaded `italian' language definitions on input line 7105.
- [96]
-Package cleveref Info: loaded `italian' language definitions on input line 7170.
+Capitolo 7.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [96
+
+]
+Package cleveref Info: loaded `italian' language definitions on input line 7039.
  [97]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-Package cleveref Info: loaded `italian' language definitions on input line 7281.
+Package cleveref Info: loaded `italian' language definitions on input line 7120.
  [98]
-Package cleveref Info: loaded `italian' language definitions on input line 7353.
+Package cleveref Info: loaded `italian' language definitions on input line 7219.
  [99]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-Package cleveref Info: loaded `italian' language definitions on input line 7443.
+Package cleveref Info: loaded `italian' language definitions on input line 7300.
  [100]
-Package cleveref Info: loaded `italian' language definitions on input line 7447.
- [101] (./Ottica.aux
+Package cleveref Info: loaded `italian' language definitions on input line 7398.
+ [101]
+Package cleveref Info: loaded `italian' language definitions on input line 7449.
+ [102] (./Ottica.aux
 Package cleveref Info: loaded `italian' language definitions on input line 8.
 Package cleveref Info: loaded `italian' language definitions on input line 9.
 )
@@ -1501,18 +1505,18 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 76255 strings out of 467525
- 1879164 string characters out of 5418983
- 3841628 words of memory out of 5000000
- 103234 multiletter control sequences out of 15000+600000
- 780048 words of font info for 361 fonts, out of 8000000 for 9000
+ 76265 strings out of 467525
+ 1879194 string characters out of 5418983
+ 3840334 words of memory out of 5000000
+ 103238 multiletter control sequences out of 15000+600000
+ 779951 words of font info for 360 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  103i,19n,108p,1065b,2805s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtk10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on Ottica.pdf (105 pages, 1104314 bytes).
+Output written on Ottica.pdf (106 pages, 1104535 bytes).
 PDF statistics:
- 1449 PDF objects out of 1728 (max. 8388607)
- 1229 compressed objects within 13 object streams
- 622 named destinations out of 1000 (max. 500000)
- 82367 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 1489 PDF objects out of 1728 (max. 8388607)
+ 1268 compressed objects within 13 object streams
+ 630 named destinations out of 1000 (max. 500000)
+ 82423 words of extra memory for PDF output out of 89155 (max. 10000000)
 

@@ -561,7 +561,7 @@ c3.SaveAs('c3.png')
 
 
 
-\section*{Richiamo sulle equazioni di Maxwell}
+\section{Equazioni di Maxwell}
 In \textbf{presenza di sorgenti}, le equazioni di Maxwell assumono la forma:
 \begin{align}
     \nabla \cdot \vec{E}(\vec{r},t) &= \frac{\rho}{\varepsilon} & \nabla \times \vec{E}(\vec{r},t) &= - \partial_t \vec{B}(\vec{r},t) \\
@@ -598,7 +598,7 @@ Eseguendo lo stesso procedimento per il campo magnetico si ottiene un risultato 
     \end{cases}
 \end{equation}
 
-\section{Onde elettromagnetiche e approssimazione Iconale}
+\section{Approssimazione iconale e principio di Fermat}
 La soluzione all'equazione d'onda per campi monocromatici è data da:
 \begin{align}
     \vec{E}(\vec{r}, t) &= \vec{E}_0 e^{i(\vec{k} \cdot \vec{r} - \omega t)} \\
@@ -694,7 +694,7 @@ Definita la variazione di una funzione $\delta l$, il Principio di Fermat afferm
 \end{equation}
 \end{definizione}
 
-\section{Trasporto di energia}
+\section{Trasporto di energia e irradianza}
 Consideriamo un volume $V$ contenente delle cariche in movimento. 
 
 \begin{figure}[H]
@@ -786,7 +786,7 @@ Se considero un'onda piana monocromatica:
 
 
 
-\section{Esperienza 1: Verifica dell'Irradianza di una sorgente puntiforme}
+\section{Esperienza 1: Irradianza di una sorgente puntiforme}
 
 \textbf{Obiettivo}: Realizzare un apparato assimilabile ad una sorgente puntiforme per verificare la legge dell'irradianza per tale sorgente.
 
@@ -950,8 +950,8 @@ Per un'analisi completa e corretta, la relazione di laboratorio dovrà presentar
     \caption{Diagnostica statistica post-fit.}
 \end{figure}
 
-\chapter{Ottica geometrica: riflessione, rifrazione e lenti}
-\section{Riflessione e rifrazione dal principio di Fermat}
+\chapter{Ottica geometrica}
+\section{Riflessione e rifrazione}
 Ricordiamo il principio di Fermat, il quale stabilisce che la luce segue il percorso per cui la variazione del cammino ottico è nulla (cammino stazionario, tipicamente un minimo):
 \begin{equation}
     \delta l = \delta \int_\gamma n(\vec r) ds = 0 
@@ -1073,7 +1073,7 @@ Ciò significa che per angoli di incidenza superiori a un certo valore critico, 
 \end{figure}
 
 
-\section{Equazione delle lenti sottili}
+\section{Lenti sottili}
 
 Vogliamo ora modellare il comportamento di una lente sferica immersa in un mezzo omogeneo. Supponiamo che la lente abbia un indice di rifrazione $n_2$, raggi di curvatura $R_1$ e $R_2$ e sia immersa in un mezzo con indice $n_1$ (ad esempio aria, $n_{aria} = 1.0003$). 
 
@@ -1959,7 +1959,7 @@ dove $d_1$ e $d_2$ indicano la posizione dei cosiddetti "piani principali" della
     \frac{1}{f} = \frac{n_2 - n_1}{n_1} \left[ \frac{1}{R_1} - \frac{1}{R_2} + \frac{(n_2 - n_1) d}{n_2 R_1 R_2} \right]
 \end{equation}
 Questa espressione estende l'equazione dei costruttori di lenti aggiungendo un termine correttivo dipendente dallo spessore $d$. Se $d \to 0$, il termine correttivo scompare e si ritorna al caso della lente sottile.
-\section{Esperienza 2: Verifica della legge lenti sottili}
+\section{Esperienza 2: Legge delle lenti sottili}
 devo verificare l'andamento: 
 \begin{equation}
     \frac{1}{f} = \frac{1}{p} + \frac{1}{q}
@@ -3379,7 +3379,7 @@ Fenomeni aggiuntivi di interferenza tra i raggi all'interno della goccia possono
 
 \chapter{Polarizzazione, riflessione e trasmissione}
 
-\section{Esperienza 4: Polarizzazione della luce}
+\section{Polarizzazione della luce}
 
 Ricordando che le onde elettromagnetiche sono onde trasversali: il campo elettrico $\vec{E}$ e il campo magnetico $\vec{B}$ oscillano su un piano ortogonale alla direzione di propagazione. Possiamo prendere come riferimento il campo elettrico e descriverlo come un vettore bidimensionale nel piano trasverso alla direzione di propagazione (asse $z$). Scegliamo come base gli assi $x$ e $y$.
 
@@ -3700,7 +3700,7 @@ Si nota immediatamente che il risultato è una polarizzazione lineare. Questo si
 % ---------------------------------------------------------
 
 
-\subsection*{Verifica della legge di Malus}
+\section{Esperienza 4: legge di Malus}
 
 \subsubsection*{Apparato Sperimentale}
 L'apparato per verificare la legge di Malus è montato su un binario ottico ed è composto da:
@@ -4285,8 +4285,7 @@ Proviamo a determinare analiticamente quando i coefficienti di riflessione posso
 
 Questo fenomeno costituisce un modo per ottenere luce riflessa linearmente polarizzata (nella sola componente TE); tuttavia, poiché a questo angolo la riflettanza della componente TE vale circa $R \simeq \num{0.150}$, il metodo non è molto efficiente. Nel caso di interfaccia aria--vetro, l'angolo di Brewster vale circa $\theta_B \simeq 57^\circ$.
 
-\subsection*{Angolo critico}
-
+\section{Riflessione totale}
 Esaminiamo ora il significato fisico dell'angolo critico $\theta_c$. Nel caso $n_1 > n_2$ (ossia $n_i > n_t$), il termine sotto radice nei coefficienti di Fresnel può diventare negativo; ciò accade quando:
 \[
     \sin\theta_i > \frac{n_t}{n_i}
@@ -4508,7 +4507,7 @@ Se facciamo incidere un raggio di luce polarizzato linearmente a $45^\circ$ su u
 
 Trattandosi di riflessione totale interna, il processo avviene senza perdita di energia. Possiamo infine verificare che la polarizzazione ottenuta sia effettivamente circolare applicando la legge di Malus tramite un analizzatore rotante: prima del rombo si osserverà un andamento del tipo $\cos^2$, mentre in uscita si rileverà un'intensità costante al variare dell'angolo.
 
-\section{Esperienza 5: Misura dell'angolo di Brewster}
+\section{Esperienza 5: Angolo di Brewster}
 
 In questa esperienza sarà necessario raccogliere molte misure ripetute, poiché l'incertezza sulla singola lettura è ignota (o comunque difficile da stimare a priori, analogamente alla stima dell'intervallo di messa a fuoco per la deviazione minima e la lunghezza focale). Ripetendo la misura potremo ricavare dalla dispersione dei dati la deviazione standard $\sigma_{\theta_B}$ (incertezza sulla distribuzione) e l'errore sulla media $\sigma_{\bar{\theta}_B} = \sigma_{\theta_B} / \sqrt{N}$.
 L'obiettivo dell'esperienza è misurare l'indice di rifrazione del vetro.
@@ -5145,7 +5144,7 @@ Altri dispositivi classici per generare fenomeni di interferenza coerente sono:
 
 
 
-\section{Esperienza 6: diffrazione da una fenditura}
+\section{Diffrazione da una fenditura}
 
 \subsection*{Diffrazione da una fenditura: teoria}
 
@@ -5312,8 +5311,8 @@ La posizione dei \textbf{minimi} si ricava facilmente ponendo uguale a zero l'ar
 \]
 Da questa relazione si deduce che la figura di diffrazione risulta tanto più allargata quanto più è grande la lunghezza d'onda $\lambda$ (o la distanza $s$) e quanto più è piccola la larghezza $2d$ della fenditura; al contrario, se $2d \gg \lambda$ i minimi si schiacciano verso il centro e non si osservano più effetti apprezzabili di diffrazione.
 
+\section{Esperienza 6: Diffrazione da una fenditura}
 \subsection*{Apparato sperimentale}
-
 Per la misura si utilizzano due laser (con diametro del fascio di circa $\SI{1}{\milli\meter}$), uno rosso e uno verde, le cui lunghezze d'onda vanno annotate in laboratorio.
 Il laser emette un fascio molto sottile e collimato. Per espanderlo in un'onda piana di diametro maggiore si utilizza un sistema di due lenti convergenti:
 \begin{itemize}
@@ -5499,7 +5498,7 @@ Poiché non è risolvibile analiticamente, si ricorre a un metodo grafico o nume
 \end{align*}
 Si osserva che al crescere dell'ordine $m$ ($m \to \infty$), le posizioni dei massimi tendono asintoticamente ai multipli seminteri dispari di $\pi$: $x_m \to \frac{2m+1}{2}\pi$.
 
-\section{Diffrazione da una fenditura rettangolare e circolare e da un filo}
+\section{Aperture rettangolari, circolari e filo}
 
 Estendiamo il calcolo precedente al caso di una fenditura bidimensionale finita (senza più assumere che la fenditura sia infinitamente lunga lungo una direzione).
 
@@ -5948,8 +5947,10 @@ Rispetto all'esperienza precedente intervengono alcune complicazioni aggiuntive:
     \item Avendo un'intensità luminosa più bassa rispetto alla singola fenditura, nel caso del laser verde non è necessario coprire strettamente la finestra del fotodiodo con il nastro. Questo rappresenta anzi un vantaggio: eventuali variazioni di intensità lungo la direzione ortogonale (verticale), dovute alle imperfezioni della diapositiva o del fascio, vengono così integrate e mediate automaticamente su tutta l'altezza del sensore.
 \end{itemize}
 
-\section{Caso delle 3 fenditure}
+\section{Tre fenditure e reticolo di diffrazione}
 
+
+\subsection*{Caso delle 3 fenditure}
 Nel passaggio a più fenditure, anziché ricavare direttamente un singolo coseno dagli esponenziali complessi (come accade nel caso simmetrico a 2 fenditure), conviene calcolare direttamente l'irradianza risultante a partire dalle differenze di cammino e di fase tra le coppie di sorgenti.
 
 Riprendiamo prima il caso delle 2 fenditure di Young (separate da una distanza $h$):
@@ -6088,7 +6089,7 @@ dove il termine costante di base passa da $2I_0$ (due fenditure) a $3I_0$ (tre f
 
 
 
-\section{Caso a $N$ fenditure: Reticolo di diffrazione}
+\subsection*{Caso a $N$ fenditure: Reticolo di diffrazione}
 
 Un esempio comune di reticolo di diffrazione è costituito dalla superficie di un CD.
 Consideriamo un sistema formato da $N$ aperture parallele, ciascuna di larghezza $2a$, i cui centri sono distanziati tra loro di $2d$.
@@ -6406,7 +6407,7 @@ La condizione di interferenza costruttiva $\frac{y H}{x} = \frac{y \cdot 2h}{D +
 
 Questo dispositivo produce quindi una figura di interferenza analoga a quella di Young; operativamente, quando si fa incidere sul biprisma un intero fascio di luce, le due metà deviano il fascio verso l'asse sovrapponendolo e restringendolo, creando le frange di interferenza nella regione centrale del fascio rifratto.
 
-\subsection{Specchio antiriflesso}
+\section{Specchio antiriflesso}
 
 Consideriamo una lente (o lamina) di spessore $h$ e indice di rifrazione $n$, e supponiamo di far incidere su di essa un'onda elettromagnetica a un piccolo angolo $\theta$. Una parte dell'onda incidente $E_0$ viene riflessa dalla prima superficie ($E_1$, onda riflessa primaria), mentre la parte trasmessa $E_2$ attraversa lo spessore $h$, si riflette sulla seconda superficie ($E_3$, onda riflessa secondaria) ed emerge interferendo con l'onda riflessa iniziale $E_1$.
 
@@ -6484,8 +6485,8 @@ Scegliendo opportunamente l'indice di rifrazione $n$ (o lo spessore $h$) è quin
 
 
 
+\chapter{Attività ottica e birifrangenza}
 \section{Attività ottica}
-
 L'attività ottica è il fenomeno per il quale alcuni materiali modificano lo stato di polarizzazione della luce che li attraversa (un esempio classico di dispositivo che altera la polarizzazione è il polarizzatore).
 Esistono in particolare materiali in grado di ruotare la direzione di polarizzazione di un fascio polarizzato linearmente: per descrivere questa proprietà si parla di \textit{potere rotatorio specifico}. A seconda della sostanza, la rotazione può essere \textbf{levogira} o \textbf{destrogira}; ne sono esempi molte sostanze organiche, il quarzo cristallino e diversi zuccheri. Questo fenomeno, coinvolgendo la propagazione di onde elettromagnetiche nella materia, può dipendere anche dalla lunghezza d'onda $\lambda$.
 
@@ -6937,6 +6938,9 @@ Misurando la distanza spaziale tra due minimi successivi e confrontandola con la
 Ad esempio: 
 Con $\lambda \simeq \SI{600}{\nano\meter}$ e $l \simeq \SI{3}{\milli\meter}$ si avrebbe $\lambda/l \simeq 2 \times 10^{-4}$
 
+
+
+\chapter{Strumenti e applicazioni}
 \section{Interferometro di Michelson-Morley}
 
 Nel caso dei gas, misurare l'indice di rifrazione tramite l'angolo di deviazione (come con un prisma) è molto difficile, poiché è piccolissimo e l'errore relativo sulla deviazione risulterebbe elevatissimo. Si ricorre quindi a una misura interferometrica mediante l'\textbf{interferometro di Michelson}.
@@ -7035,8 +7039,7 @@ Se invece nel contenitore si introduce un liquido come l'acqua, essendo $(n - 1)
 
 
 
-\subsection*{Fibre ottiche}
-
+\section{Fibre ottiche}
 Una fibra ottica è un lungo cilindro trasparente (nucleo) di indice di rifrazione $n_1$, rivestito da un mantello (guaina) di indice di rifrazione $n_2$ ($n_2 < n_1$) e immerso esternamente in aria ($n_{\text{aria}} \simeq 1$).
 Supponiamo che un raggio di luce entri nella faccia frontale della fibra formando un angolo $\theta$ rispetto all'asse orizzontale: all'interno del nucleo il raggio viene rifratto con un angolo $\theta'$ rispetto all'orizzontale e incide quindi sulla superficie di separazione tra nucleo e rivestimento formando un angolo $\theta''$ rispetto alla normale.
 
@@ -7125,8 +7128,7 @@ Affinché la guida d'onda funzioni per \textbf{qualsiasi} angolo di incidenza $\
 \end{equation}
 Da questa relazione si ricavano i vincoli costruttivi sui materiali per garantire sempre la riflessione totale interna. Se inoltre la fibra viene curvata, il vincolo geometrico diventa ancora più restrittivo per continuare a soddisfare la condizione oltre l'angolo critico; infine, poiché gli indici di rifrazione dipendono da $\lambda$, il comportamento ottimale è riferito a una specifica lunghezza d'onda di lavoro.
 
-\subsection*{Lenti per sistemi ottici}
-
+\section{Aberrazioni delle lenti}
 Nella progettazione di lenti per sistemi ottici è necessario tenere conto di due principali fenomeni di \textbf{aberrazione}: l'aberrazione cromatica e l'aberrazione sferica.
 
 \subsubsection*{Aberrazione cromatica}
