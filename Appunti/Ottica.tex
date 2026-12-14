@@ -217,40 +217,6 @@
     {\raggedleft\small --- #2\par}
   \end{quote}}
 
-\chapter*{Premessa}
-\markboth{Premessa}{}
-\phantomsection
-\addcontentsline{toc}{chapter}{Premessa}
-
-Questi appunti sono stati fatti nel corso 
-dell'anno accademico 2026/27 e si basano esclusivamente sulle lezioni del
-prof.~Della Ricca. 
-Eventuali errori sono stati inseriti volutamente per
-verificare che qualcuno stesse leggendo.
-
-\noindent Prima di addentrarci negli appunti, rendiamo omaggio a chi
-ha studiato questi argomenti prima di noi, con qualche libertà sulle fonti.
-
-\citazione{Se ho visto più lontano, è perché ho sbirciato la relazione
-di quelli dell'anno prima.}%
-{Isaac Newton (liberamente riadattato)}
-
-\citazione{Eppur si muove.}%
-{Galileo Galilei, guardando lo spot del laser dopo aver toccato il
-tavolo }
-
-\citazione{Fatti non foste per vivere come negri}
-{Prof.~Della Ricca}
-
-\citazione{Ma dio can dove cazzo è?:<}{Erwin Schroedinger}
-
-\citazione{Si sono stato io il mandante di Bossetti}{Prof. Giacomo VIto margagliotti}
-\citazione{Fatti non foste per scoparvi donne obese}{Erwin Rommel}
-
-\citazione{Ma se n'immondo esistesse un po' di pene...}{Alan Turing}
-
-\citazione{Dio can che ciocca}{Giovanni Comelli}
-
 
 
 
@@ -7069,12 +7035,411 @@ Se invece nel contenitore si introduce un liquido come l'acqua, essendo $(n - 1)
 
 
 
+\subsection*{Fibre ottiche}
+
+Una fibra ottica è un lungo cilindro trasparente (nucleo) di indice di rifrazione $n_1$, rivestito da un mantello (guaina) di indice di rifrazione $n_2$ ($n_2 < n_1$) e immerso esternamente in aria ($n_{\text{aria}} \simeq 1$).
+Supponiamo che un raggio di luce entri nella faccia frontale della fibra formando un angolo $\theta$ rispetto all'asse orizzontale: all'interno del nucleo il raggio viene rifratto con un angolo $\theta'$ rispetto all'orizzontale e incide quindi sulla superficie di separazione tra nucleo e rivestimento formando un angolo $\theta''$ rispetto alla normale.
+
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Rivestimento esterno (cladding, indice n2)
+        \fill[PoliBlue!18] (0, 1.3) rectangle (7.3, 2.0);
+        \fill[PoliBlue!18] (0, -2.0) rectangle (7.3, -1.3);
+        % Nucleo interno (core, indice n1)
+        \fill[PoliBlue!7] (0, -1.3) rectangle (7.3, 1.3);
+
+        % Contorni della fibra ottica
+        \draw[thick, PoliBlue] (0, 2.0)  -- (7.3, 2.0);
+        \draw[thick, PoliBlue] (0, 1.3)  -- (7.3, 1.3);
+        \draw[thick, PoliBlue] (0, -1.3) -- (7.3, -1.3);
+        \draw[thick, PoliBlue] (0, -2.0) -- (7.3, -2.0);
+        \draw[thick, PoliBlue] (0, -2.0) -- (0, 2.0);
+
+        % Coordinate principali (theta ≈ 32°, theta' = 20°, theta'' = 70°)
+        \coordinate (O)        at (0, 0);
+        \coordinate (I)        at (-2.6, -1.62);
+        \coordinate (Hleft)    at (-2.2, 0);
+        \coordinate (Hright)   at (3.2, 0);
+        \coordinate (P1)       at (3.57, 1.3);
+        \coordinate (P2)       at (7.14, -1.3);
+        \coordinate (CladLeft) at (0, 1.3);
+        \coordinate (Ndown)    at (3.57, -0.5);
+
+        % Asse orizzontale e normale alla parete interna in P1
+        \draw[dashed, black!70] (Hleft) -- (7.3, 0);
+        \draw[dashed, black!70] (3.57, -0.55) -- (3.57, 2.20);
+
+        % Raggio incidente, rifratto e riflesso totalmente
+        \draw[OpticRed, very thick, ->] (I) -- ($(I)!0.55!(O)$);
+        \draw[OpticRed, very thick] ($(I)!0.50!(O)$) -- (O);
+        \draw[OpticRed, very thick, ->] (O) -- ($(O)!0.58!(P1)$);
+        \draw[OpticRed, very thick] ($(O)!0.52!(P1)$) -- (P1);
+        \draw[OpticRed, very thick, ->] (P1) -- ($(P1)!0.55!(P2)$);
+        \draw[OpticRed, very thick] ($(P1)!0.50!(P2)$) -- (P2);
+
+        % Angoli acuti (tutti in senso antiorario e ben separati)
+        \pic[draw, <-, angle radius=1.25cm, angle eccentricity=1.24, "$\theta$" {font=\small}] {angle = Hleft--O--I};
+        \pic[draw, ->, angle radius=1.05cm, angle eccentricity=1.30, "$\theta'$" {font=\small}] {angle = Hright--O--P1};
+        \pic[draw, ->, angle radius=1.25cm, angle eccentricity=1.26, "$\theta'$" {font=\small}] {angle = CladLeft--P1--O};
+        \pic[draw, <-, angle radius=0.80cm, angle eccentricity=1.35, "$\theta''$" {font=\small}] {angle = O--P1--Ndown};
+
+        % Indici di rifrazione dei mezzi
+        \node[font=\small, align=center] at (-1.65, 0.78) {aria\\($n_{\text{aria}} \simeq 1$)};
+        \node[draw=PoliBlue, circle, inner sep=1.5pt, fill=white, font=\small] at (1.5, -0.65) {$n_1$};
+        \node[draw=PoliBlue, circle, inner sep=1.2pt, fill=white, font=\footnotesize] at (1.5, -1.65) {$n_2$};
+    \end{tikzpicture}
+    \caption{Propagazione guidata di un raggio luminoso in una fibra ottica tramite riflessione totale interna all'interfaccia tra nucleo ($n_1$) e rivestimento ($n_2$).}
+\end{figure}
+
+Applicando la legge di Snell alla faccia d'ingresso ($n_{\text{aria}} \simeq 1$):
+\begin{equation}
+    n_{\text{aria}} \sin\theta = n_1 \sin\theta' \implies \sin\theta' = \frac{\sin\theta}{n_1}
+\end{equation}
+
+Affinché il raggio resti guidato nella fibra, alla parete interna deve verificarsi una \textbf{riflessione totale interna}, ovvero deve valere $\theta'' > \theta_c$ (dove $\theta_c$ è l'angolo critico tra $n_1$ e $n_2$) per qualsiasi angolo di incidenza $\theta$ desiderato.
+Sapendo che $\theta_c = \arcsin\left(\frac{n_2}{n_1}\right)$ (cioè $\sin\theta_c = \frac{n_2}{n_1}$) e che geometricamente $\theta'' = \frac{\pi}{2} - \theta'$, la condizione diventa:
+\begin{equation}
+    \frac{\pi}{2} - \arcsin\left(\frac{\sin\theta}{n_1}\right) > \arcsin\left(\frac{n_2}{n_1}\right)
+\end{equation}
+Applicando la funzione seno ad entrambi i membri:
+\begin{equation}
+    \sin\left(\frac{\pi}{2} - \arcsin\left(\frac{\sin\theta}{n_1}\right)\right) > \frac{n_2}{n_1} \implies \cos\left(\arcsin\left(\frac{\sin\theta}{n_1}\right)\right) > \frac{n_2}{n_1}
+\end{equation}
+ovvero:
+\begin{equation}
+    \sqrt{1 - \sin^2\left(\arcsin\left(\frac{\sin\theta}{n_1}\right)\right)} > \frac{n_2}{n_1} \implies 1 - \left(\frac{\sin\theta}{n_1}\right)^2 > \left(\frac{n_2}{n_1}\right)^2
+\end{equation}
+Moltiplicando per $n_1^2$:
+\begin{equation}
+    n_1^2 - \sin^2\theta > n_2^2 \implies \sin\theta < \sqrt{n_1^2 - n_2^2}
+\end{equation}
+da cui si ricava l'angolo massimo di accettazione:
+\begin{equation}
+    \theta < \arcsin\left(\sqrt{n_1^2 - n_2^2}\right)
+\end{equation}
+Affinché la guida d'onda funzioni per \textbf{qualsiasi} angolo di incidenza $\theta$ (essendo sempre $\sin\theta \le 1$), occorre che $n_1^2 - n_2^2 > 1$, ossia:
+\begin{equation}
+    n_1^2 > 1 + n_2^2
+\end{equation}
+Da questa relazione si ricavano i vincoli costruttivi sui materiali per garantire sempre la riflessione totale interna. Se inoltre la fibra viene curvata, il vincolo geometrico diventa ancora più restrittivo per continuare a soddisfare la condizione oltre l'angolo critico; infine, poiché gli indici di rifrazione dipendono da $\lambda$, il comportamento ottimale è riferito a una specifica lunghezza d'onda di lavoro.
+
+\subsection*{Lenti per sistemi ottici}
+
+Nella progettazione di lenti per sistemi ottici è necessario tenere conto di due principali fenomeni di \textbf{aberrazione}: l'aberrazione cromatica e l'aberrazione sferica.
+
+\subsubsection*{Aberrazione cromatica}
+
+Riprendiamo la formula dei costruttori di lenti (in aria) per la lunghezza focale $f$:
+\begin{equation}
+    \frac{1}{f} = (n_1 - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Asse ottico
+        \draw[dashed, black!70] (-3.3, 0) -- (4.8, 0);
+
+        % Lente biconvessa (indice n1)
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (0, -1.35) .. controls (-0.38, -0.6) and (-0.38, 0.6) .. (0, 1.35)
+                       .. controls (0.38, 0.6)  and (0.38, -0.6) .. (0, -1.35) -- cycle;
+
+        % Etichette R1, R2, n1 e aria (= 1)
+        \node[above left=1pt, font=\small] at (-0.15, 1.25) {$R_1$};
+        \node[above right=1pt, font=\small] at (0.15, 1.25) {$R_2$};
+        \node[font=\small] at (0, -0.45) {$n_1$};
+        \node[font=\small] at (-2.6, -1.15) {$n_{\text{aria}} \simeq 1$};
+
+        % Raggi paralleli incidenti e convergenti nel fuoco
+        \coordinate (F) at (3.6, 0);
+        \foreach \y in {1.05, 0.65, 0.25, -0.25, -0.65, -1.05} {
+            \draw[OpticRed, thick, ->] (-3.1, \y) -- (-1.5, \y);
+            \draw[OpticRed, thick] (-1.6, \y) -- (0, \y) -- (F);
+        }
+
+        % Piano focale
+        \draw[dashed, black!75] (3.6, -1.3) -- (3.6, 1.3);
+        \fill[black] (F) circle (1.8pt);
+        \draw[<->, thick, black!80] (0, -1.55) -- (3.6, -1.55) node[midway, below=1pt, font=\small] {$f$};
+    \end{tikzpicture}
+    \caption{Focalizzazione di un fascio di raggi paralleli attraverso una lente biconvessa di indice $n_1$ e raggi di curvatura $R_1$ e $R_2$.}
+\end{figure}
+
+Poiché l'indice di rifrazione $n_1$ dipende dalla lunghezza d'onda $\lambda$, raggi di colori diversi vengono focalizzati su piani differenti rispetto alla lente: una parte dell'immagine risulta a fuoco più vicino e una parte più lontano, impedendo di ottenere un'immagine perfettamente nitida.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Asse ottico
+        \draw[dashed, black!70] (-3.2, 0) -- (5.8, 0);
+
+        % Lente convergente
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (0, -1.35) .. controls (-0.38, -0.6) and (-0.38, 0.6) .. (0, 1.35)
+                       .. controls (0.38, 0.6)  and (0.38, -0.6) .. (0, -1.35) -- cycle;
+
+        % Raggi bianchi incidenti paralleli (superiore e inferiore)
+        \foreach \y in {0.95, -0.95} {
+            \draw[black!80, very thick, ->] (-3.0, \y) -- (-1.4, \y);
+            \draw[black!80, very thick] (-1.5, \y) -- (0, \y);
+        }
+
+        % Punti focali per i diversi colori (n_blu > n_verde > n_rosso => f_blu < f_verde < f_rosso)
+        \coordinate (FB) at (3.0, 0);
+        \coordinate (FG) at (3.85, 0);
+        \coordinate (FR) at (4.7, 0);
+
+        % Raggi dispersi nei diversi colori
+        \foreach \y in {0.95, -0.95} {
+            \draw[blue!80!black, thick] (0, \y) -- ($(FB)!-0.18!(0,\y)$);
+            \draw[ForestGreen, thick]   (0, \y) -- ($(FG)!-0.15!(0,\y)$);
+            \draw[OpticRed, thick]      (0, \y) -- ($(FR)!-0.12!(0,\y)$);
+        }
+
+        % Piani focali e punti di fuoco
+        \draw[dashed, blue!80!black] (3.0, 0) -- (3.0, -1.20);
+        \fill[blue!80!black] (FB) circle (1.8pt);
+        \node[below, blue!80!black, font=\scriptsize] at (2.85, -1.22) {$F_{\text{blu}}$};
+
+        \draw[dashed, ForestGreen] (3.85, 0) -- (3.85, 1.20);
+        \fill[ForestGreen] (FG) circle (1.8pt);
+        \node[above, ForestGreen, font=\scriptsize] at (3.85, 1.22) {$F_{\text{verde}}$};
+
+        \draw[dashed, OpticRed] (4.7, 0) -- (4.7, -1.20);
+        \fill[OpticRed] (FR) circle (1.8pt);
+        \node[below, OpticRed, font=\scriptsize] at (4.85, -1.22) {$F_{\text{rosso}}$};
+    \end{tikzpicture}
+    \caption{Aberrazione cromatica: poiché l'indice di rifrazione varia con la lunghezza d'onda ($n_{\text{blu}} > n_{\text{verde}} > n_{\text{rosso}}$), i diversi colori vanno a fuoco su piani differenti ($f_{\text{blu}} < f_{\text{verde}} < f_{\text{rosso}}$).}
+\end{figure}
+
+Per compensare questo difetto si costruisce una lente composta accoppiando due lenti di materiali diversi. Ricordando la formula della lunghezza focale equivalente di due lenti separate da una distanza $d$:
+\begin{equation}
+    \frac{1}{f_{\text{tot}}} = \frac{1}{f_1} + \frac{1}{f_2} - \frac{d}{f_1 f_2}
+\end{equation}
+possiamo incollare direttamente le due lenti l'una all'altra ($d = 0$) sagomandole come mostrato in figura (con le facce a contatto piane, ossia $R_2 \to \infty$ per la prima lente e $R_1' \to \infty$ per la seconda, mantenendo solo i raggi esterni $R_1$ e $R_2'$):
+
+
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % ---------- Sinistra: le due mezze lenti separate ----------
+        % Prima lente (n1, faccia curva a sx R1, faccia piana a dx R2 -> inf)
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (-3.2, -1.35) .. controls (-3.85, -0.6) and (-3.85, 0.6) .. (-3.2, 1.35) -- cycle;
+        \node[font=\small] at (-3.44, 0) {$n_1$};
+        \node[above left=1pt, font=\small] at (-3.55, 0.85) {$R_1$};
+        \node[above=2pt, font=\scriptsize] at (-3.15, 1.35) {$R_2 \to \infty$};
+
+        % Seconda lente (n1', faccia piana a sx R1' -> inf, faccia curva a dx R2')
+        \filldraw[fill=PoliBlue!18, draw=PoliBlue, thick]
+            (-2.0, -1.35) .. controls (-1.35, -0.6) and (-1.35, 0.6) .. (-2.0, 1.35) -- cycle;
+        \node[font=\small] at (-1.76, 0) {$n_1'$};
+        \node[below=2pt, font=\scriptsize] at (-2.05, -1.35) {$R_1' \to \infty$};
+        \node[above right=1pt, font=\small] at (-1.65, 0.85) {$R_2'$};
+
+        % ---------- Freccia di unione (d = 0) ----------
+        \draw[->, very thick, black!75] (-1.05, 0) -- (-0.15, 0)
+            node[midway, above=2pt, font=\small] {$d = 0$};
+
+        % ---------- Destra: le due lenti accoppiate con i raggi verso lo stesso fuoco ----------
+        % Asse ottico
+        \draw[dashed, black!70] (0.25, 0) -- (5.6, 0);
+
+        % Lente composta (centro in x = 1.6)
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (1.6, -1.35) .. controls (0.95, -0.6) and (0.95, 0.6) .. (1.6, 1.35) -- cycle;
+        \filldraw[fill=PoliBlue!18, draw=PoliBlue, thick]
+            (1.6, -1.35) .. controls (2.25, -0.6) and (2.25, 0.6) .. (1.6, 1.35) -- cycle;
+
+        \node[font=\scriptsize] at (1.35, -0.45) {$n_1$};
+        \node[font=\scriptsize] at (1.85, -0.45) {$n_1'$};
+        \node[above left=1pt, font=\small] at (1.25, 0.85) {$R_1$};
+        \node[above right=1pt, font=\small] at (1.95, 0.85) {$R_2'$};
+
+        % Raggi paralleli incidenti (blu e rosso) che convergono nello stesso fuoco F
+        \coordinate (F) at (4.9, 0);
+        \foreach \y in {0.90, -0.90} {
+            \draw[black!80, very thick, ->] (0.35, \y) -- (0.90, \y);
+            \draw[black!80, very thick] (0.80, \y) -- (1.26, \y);
+            \draw[blue!80!black, thick] (1.26, \y) -- (1.95, {0.92*\y}) -- ($(F)!-0.14!(1.95,{0.92*\y})$);
+            \draw[OpticRed, thick, dashed] (1.26, \y) -- (1.95, {0.95*\y}) -- ($(F)!-0.14!(1.95,{0.95*\y})$);
+        }
+
+        % Piano focale unico e quota f_tot
+        \draw[dashed, black!75] (4.9, -1.10) -- (4.9, 1.10);
+        \fill[black] (F) circle (1.8pt);
+        \node[above right=2pt, font=\small] at (F) {$F$};
+        \draw[<->, thick, black!80] (1.6, -1.55) -- (4.9, -1.55)
+            node[midway, below=1pt, font=\small] {$f_{\text{tot}}$};
+    \end{tikzpicture}
+    \caption{Doppietto ottenuto unendo a contatto ($d = 0$) le due mezze lenti di materiali diversi ($n_1$ e $n_1'$): le dispersioni si compensano portando colori diversi alla stessa lunghezza focale $f_{\text{tot}}$.}
+\end{figure}
 
 
 
 
 
+In questo modo ciascuna lente contribuisce con un solo raggio di curvatura e la potenza ottica complessiva diventa:
+\begin{equation}
+    \frac{1}{f_{\text{tot}}} = \frac{n_1 - 1}{R_1} + \frac{n_1' - 1}{R_1'}
+\end{equation}
 
+
+Poiché entrambi gli indici di rifrazione $n_1(\lambda)$ e $n_1'(\lambda)$ dipendono dalla lunghezza d'onda, se si utilizzano due vetri diversi è possibile far sì che le variazioni dei due termini si compensino a vicenda.
+Non è possibile rendere $\frac{1}{f_{\text{tot}}}$ esattamente indipendente da $\lambda$ su tutto lo spettro; tuttavia, possiamo procedere in due passi:
+\begin{enumerate}
+    \item Fissiamo la lunghezza focale desiderata $f_{\text{tot}}$ a una lunghezza d'onda centrale dello spettro visibile (ad esempio il giallo, $\lambda_G$):
+    \begin{equation}
+        \frac{1}{f_{\text{tot}}} = \frac{n_1(\lambda_G) - 1}{R_1} + \frac{n_1'(\lambda_G) - 1}{R_1'}
+    \end{equation}
+    \item Imponiamo numericamente che, al variare di $\lambda$, l'espressione generale
+    \begin{equation}
+        \frac{1}{f_{\text{tot}}(\lambda)} = \frac{n_1(\lambda) - 1}{R_1} + \frac{n_1'(\lambda) - 1}{R_1'}
+    \end{equation}
+    rimanga il più vicino possibile a quel valore costante.
+\end{enumerate}
+In pratica, inserendo per $n_1(\lambda)$ e $n_1'(\lambda)$ le rispettive leggi di Sellmeier dei due vetri e risolvendo il sistema rispetto ai raggi di curvatura $R_1$ e $R_1'$ (e ai coefficienti dei materiali), si riesce a ridurre sensibilmente la dipendenza della focale dal colore della luce.
+
+
+\subsubsection*{Aberrazione sferica}
+
+La seconda limitazione è l'\textbf{aberrazione sferica}. Nei calcoli precedenti avevamo infatti assunto superfici sferiche (raggio di curvatura costante) in approssimazione parassiale. Considerando però raggi incidenti ad altezze diverse dall'asse ottico, accade che i raggi più periferici (ad altezze maggiori) vengono focalizzati \textit{prima} (a distanza minore dalla lente), mentre i raggi più parassiali (vicini al centro) convergono a distanze maggiori:
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Asse ottico
+        \draw[dashed, black!70] (-3.2, 0) -- (5.4, 0);
+
+        % Lente sferica biconvessa
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (0, -1.55) .. controls (-0.45, -0.7) and (-0.45, 0.7) .. (0, 1.55)
+                       .. controls (0.45, 0.7)  and (0.45, -0.7) .. (0, -1.55) -- cycle;
+
+        \coordinate (Fper) at (2.5, 0);
+        \coordinate (Fpar) at (4.2, 0);
+
+        % Raggi periferici (altezze maggiori -> focalizzano prima)
+        \foreach \y in {1.20, -1.20} {
+            \draw[OpticRed, thick, ->] (-3.0, \y) -- (-1.4, \y);
+            \draw[OpticRed, thick] (-1.5, \y) -- (0, \y) -- ($(Fper)!-0.28!(0,\y)$);
+        }
+
+        % Raggi parassiali (vicini al centro -> focalizzano più lontano)
+        \foreach \y in {0.42, -0.42} {
+            \draw[PoliBlue, thick, ->] (-3.0, \y) -- (-1.4, \y);
+            \draw[PoliBlue, thick] (-1.5, \y) -- (0, \y) -- ($(Fpar)!-0.18!(0,\y)$);
+        }
+
+        % Punti focali distinti
+        \draw[dashed, OpticRed] (2.5, 0) -- (2.5, 1.05);
+        \fill[OpticRed] (Fper) circle (1.8pt);
+        \node[above, OpticRed, font=\scriptsize] at (2.5, 1.08) {$F_{\text{periferici}}$};
+
+        \draw[dashed, PoliBlue] (4.2, 0) -- (4.2, -1.05);
+        \fill[PoliBlue] (Fpar) circle (1.8pt);
+        \node[below, PoliBlue, font=\scriptsize] at (4.2, -1.08) {$F_{\text{parassiali}}$};
+
+        % Piccola legenda pulita in alto a destra
+        \draw[OpticRed, thick] (3.4, 1.55) -- (3.85, 1.55) node[right, text=black, font=\scriptsize] {raggi periferici};
+        \draw[PoliBlue, thick] (3.4, 1.25) -- (3.85, 1.25) node[right, text=black, font=\scriptsize] {raggi parassiali};
+    \end{tikzpicture}
+    \caption{Aberrazione sferica: i raggi periferici vengono focalizzati a una distanza minore ($F_{\text{periferici}}$) rispetto ai raggi parassiali ($F_{\text{parassiali}}$).}
+\end{figure}
+Una prima soluzione possibile consiste nell'inserire una maschera che blocchi i raggi più esterni; questa soluzione presenta però lo svantaggio di eliminare parte della luce incidente, riducendo la luminosità dell'immagine.
+
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Asse ottico
+        \draw[dashed, black!70] (-3.2, 0) -- (5.4, 0);
+
+        % Maschera / diaframma davanti alla lente (blocca i raggi esterni)
+        \filldraw[fill=black!75, draw=black] (-0.98, 0.72) rectangle (-0.75, 1.65);
+        \filldraw[fill=black!75, draw=black] (-0.98, -1.65) rectangle (-0.75, -0.72);
+        \node[above, align=center, font=\scriptsize] at (-0.86, 1.70) {maschera};
+
+        % Lente sferica biconvessa
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            (0, -1.55) .. controls (-0.45, -0.7) and (-0.45, 0.7) .. (0, 1.55)
+                       .. controls (0.45, 0.7)  and (0.45, -0.7) .. (0, -1.55) -- cycle;
+
+        \coordinate (Fpar) at (4.2, 0);
+
+        % Raggi periferici bloccati dalla maschera
+        \foreach \y in {1.20, -1.20} {
+            \draw[OpticRed, thick, ->] (-3.0, \y) -- (-1.6, \y);
+            \draw[OpticRed, thick] (-1.7, \y) -- (-0.98, \y);
+        }
+        \node[left, OpticRed, align=right, font=\scriptsize] at (-3.05, 1.20) {raggi esterni\\bloccati};
+
+        % Raggi parassiali che attraversano la maschera e convergono nello stesso fuoco
+        \foreach \y in {0.42, -0.42} {
+            \draw[PoliBlue, thick, ->] (-3.0, \y) -- (-1.6, \y);
+            \draw[PoliBlue, thick] (-1.7, \y) -- (0, \y) -- ($(Fpar)!-0.18!(0,\y)$);
+        }
+
+        % Unico piano focale nitido (ma con minore luminosità)
+        \draw[dashed, PoliBlue] (4.2, -1.05) -- (4.2, 1.05);
+        \fill[PoliBlue] (Fpar) circle (1.8pt);
+        \node[below, PoliBlue, font=\scriptsize] at (4.2, -1.08) {$F_{\text{parassiali}}$};
+    \end{tikzpicture}
+    \caption{Correzione dell'aberrazione sferica mediante una maschera che blocca i raggi periferici, migliorando la nitidezza a scapito della luminosità.}
+\end{figure}
+
+Un approccio più efficace consiste nel modificare localmente la curvatura della lente affinché anche i raggi periferici convergano nello stesso fuoco di quelli centrali. Osservando la formula della lunghezza focale:
+\[
+    \frac{1}{f} = (n_1 - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right) \implies f \propto R
+\]
+si vede che la lunghezza focale è proporzionale al raggio di curvatura $R$ della lente: per evitare che i raggi periferici focalizzino troppo presto, occorre quindi realizzare una lente con raggio di curvatura \textbf{più grande} (superficie più piatta) per le zone periferiche e \textbf{più piccolo} (superficie più curva) nella zona centrale, facendo così convergere tutti i raggi in un unico punto focale.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth]
+        % Asse ottico
+        \draw[dashed, black!70] (-3.2, 0) -- (5.1, 0);
+
+        % Lente asferica (più curva al centro, più piatta in periferia)
+        \filldraw[fill=cyan!18, draw=PoliBlue, thick]
+            plot[domain=-1.55:1.55, samples=60] ({0.48*(1 - (sqrt(1+3*\x*\x)-1)/1.8649)}, \x) --
+            plot[domain=1.55:-1.55, samples=60] ({-0.48*(1 - (sqrt(1+3*\x*\x)-1)/1.8649)}, \x) -- cycle;
+
+        % Profilo sferico di riferimento (tratteggiato) per confronto
+        \draw[dashed, gray!80, thick]
+            plot[domain=-1.55:1.55, samples=50] ({0.48*(1 - (\x/1.55)^2)}, \x)
+            plot[domain=1.55:-1.55, samples=50] ({-0.48*(1 - (\x/1.55)^2)}, \x);
+
+        \coordinate (F) at (3.8, 0);
+
+        % Raggi periferici e raggi parassiali che convergono tutti nello stesso fuoco F
+        \foreach \y in {1.20, -1.20} {
+            \draw[OpticRed, thick, ->] (-3.0, \y) -- (-1.4, \y);
+            \draw[OpticRed, thick] (-1.5, \y) -- (0, \y) -- ($(F)!-0.18!(0,\y)$);
+        }
+        \foreach \y in {0.42, -0.42} {
+            \draw[PoliBlue, thick, ->] (-3.0, \y) -- (-1.4, \y);
+            \draw[PoliBlue, thick] (-1.5, \y) -- (0, \y) -- ($(F)!-0.18!(0,\y)$);
+        }
+
+        % Unico piano focale nitido
+        \draw[dashed, black!75] (3.8, -1.05) -- (3.8, 1.05);
+        \fill[black] (F) circle (2pt);
+        \node[above right=2pt, font=\small, align=left] at (3.8, 0.1) {$F$};
+
+        % Evidenziazione della periferia più piatta
+        \draw[->, thin, black!80] (1.35, 1.72) -- (0.12, 1.32);
+        \node[right=2pt, align=left, font=\scriptsize] at (1.35, 1.72)
+            {periferia più piatta\\($R$ maggiore)};
+
+        
+    \end{tikzpicture}
+    \caption{Correzione dell'aberrazione sferica mediante una lente asferica (più curva al centro e più piatta in periferia rispetto al profilo sferico tratteggiato): raggi parassiali e periferici convergono nello stesso fuoco $F$.}
+\end{figure}
 
 
 
