@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2026.1.30)  15 DEC 2026 12:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2026.1.30)  15 DEC 2026 23:13
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1070,7 +1070,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip85
 )
-No file esperienza8.aux.
+(./esperienza8.aux)
 \openout1 = `esperienza8.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 100.
@@ -1091,6 +1091,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 100.
 LaTeX Font Info:    ... okay on input line 100.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 100.
 LaTeX Font Info:    ... okay on input line 100.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -1178,6 +1179,8 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 LaTeX Info: Redefining \ref on input line 100.
 LaTeX Info: Redefining \pageref on input line 100.
 LaTeX Info: Redefining \nameref on input line 100.
+
+(./esperienza8.out) (./esperienza8.out)
 \@outlinefile=\write4
 \openout4 = `esperienza8.out'.
 
@@ -1229,43 +1232,195 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ (./esperienza8.toc)
 \tf@toc=\write5
 \openout5 = `esperienza8.toc'.
 
  [2
 
 
-] [3
+]
+Overfull \hbox (40.36734pt too wide) in paragraph at lines 227--228
+ [][] 
+ []
 
 
+Underfull \hbox (badness 1178) in paragraph at lines 239--241
+\T1/cmr/m/n/10 dove lo sfa-sa-men-to $\OT1/cmr/m/n/10 ^^H$ \T1/cmr/m/n/10 è esp
+ri-mi-bi-le, com-bi-nan-
+ []
 
-] (./esperienza8.aux)
 
-Package rerunfilecheck Warning: File `esperienza8.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
+Underfull \hbox (badness 1112) in paragraph at lines 239--241
+\T1/cmr/m/n/10 con-cen-tra-zio-ni con la sua de-fin-zio-ne, nel mo-do
+ []
 
-Package rerunfilecheck Info: Checksums for `esperienza8.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  32E10238D11E01DCF1EC323CFCDF0DCD;453.
+[3
+
+
+] [4
+
+]
+<Immagini/rosso/rosso_minimi.pdf, id=116, 569.12625pt x 617.30624pt>
+File: Immagini/rosso/rosso_minimi.pdf Graphic file (type pdf)
+<use Immagini/rosso/rosso_minimi.pdf>
+Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 26
+1.
+(pdftex.def)             Requested size: 512.14963pt x 555.56107pt.
+ [5
+
+ <./Immagini/rosso/rosso_minimi.pdf>]
+<Immagini/rosso/rosso_fit_lineare.png, id=165, 798.985pt x 574.145pt>
+File: Immagini/rosso/rosso_fit_lineare.png Graphic file (type png)
+<use Immagini/rosso/rosso_fit_lineare.png>
+Package pdftex.def Info: Immagini/rosso/rosso_fit_lineare.png  used on input li
+ne 269.
+(pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
+
+Overfull \hbox (30.0pt too wide) in paragraph at lines 269--270
+ [][] 
+ []
+
+
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 276--289
+ [][] 
+ []
+
+<Immagini/rosso/rosso_hist.png, id=166, 798.985pt x 574.145pt>
+File: Immagini/rosso/rosso_hist.png Graphic file (type png)
+<use Immagini/rosso/rosso_hist.png>
+Package pdftex.def Info: Immagini/rosso/rosso_hist.png  used on input line 295.
+
+(pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
+
+Overfull \hbox (30.0pt too wide) in paragraph at lines 295--296
+ [][] 
+ []
+
+
+Overfull \hbox (24.69043pt too wide) in paragraph at lines 303--322
+ [][] 
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<Immagini/rosso/rosso_residui.png, id=167, 798.985pt x 574.145pt>
+File: Immagini/rosso/rosso_residui.png Graphic file (type png)
+<use Immagini/rosso/rosso_residui.png>
+Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 3
+30.
+(pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
+
+Overfull \hbox (30.0pt too wide) in paragraph at lines 330--331
+ [][] 
+ []
+
+
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 339--352
+ [][] 
+ []
+
+[6
+
+ <./Immagini/rosso/rosso_fit_lineare.png> <./Immagini/rosso/rosso_hist.png> <./
+Immagini/rosso/rosso_residui.png>]
+<Immagini/verde/verde_minimi.pdf, id=179, 569.12625pt x 617.30624pt>
+File: Immagini/verde/verde_minimi.pdf Graphic file (type pdf)
+<use Immagini/verde/verde_minimi.pdf>
+Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 36
+3.
+(pdftex.def)             Requested size: 460.93153pt x 499.97765pt.
+
+Overfull \hbox (234.85672pt too wide) in paragraph at lines 363--364
+ [][] 
+ []
+
+[7
+
+
+ <./Immagini/verde/verde_minimi.pdf>]
+<Immagini/verde/verde_fit_lineare.png, id=230, 798.985pt x 574.145pt>
+File: Immagini/verde/verde_fit_lineare.png Graphic file (type png)
+<use Immagini/verde/verde_fit_lineare.png>
+Package pdftex.def Info: Immagini/verde/verde_fit_lineare.png  used on input li
+ne 372.
+(pdftex.def)             Requested size: 226.06723pt x 162.45032pt.
+
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 381--394
+ [][] 
+ []
+
+<Immagini/verde/verde_hist.png, id=231, 798.985pt x 574.145pt>
+File: Immagini/verde/verde_hist.png Graphic file (type png)
+<use Immagini/verde/verde_hist.png>
+Package pdftex.def Info: Immagini/verde/verde_hist.png  used on input line 400.
+
+(pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
+
+Overfull \hbox (30.0pt too wide) in paragraph at lines 400--401
+ [][] 
+ []
+
+
+Overfull \hbox (24.69043pt too wide) in paragraph at lines 408--423
+ [][] 
+ []
+
+<Immagini/verde/verde_residui.png, id=232, 798.985pt x 574.145pt>
+File: Immagini/verde/verde_residui.png Graphic file (type png)
+<use Immagini/verde/verde_residui.png>
+Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 4
+29.
+(pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
+
+Overfull \hbox (30.0pt too wide) in paragraph at lines 429--430
+ [][] 
+ []
+
+
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 438--451
+ [][] 
+ []
+
+[8
+
+ <./Immagini/verde/verde_fit_lineare.png> <./Immagini/verde/verde_hist.png> <./
+Immagini/verde/verde_residui.png>] (./esperienza8.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+Package rerunfilecheck Info: File `esperienza8.out' has not changed.
+(rerunfilecheck)             Checksum: E8F8D62AA88E658721803771C01D7F6B;842.
  ) 
 Here is how much of TeX's memory you used:
- 50705 strings out of 478287
- 1189655 string characters out of 5849289
- 1725875 words of memory out of 5000000
- 68237 multiletter control sequences out of 15000+600000
- 482829 words of font info for 63 fonts, out of 8000000 for 9000
+ 51056 strings out of 478287
+ 1197213 string characters out of 5849289
+ 1749981 words of memory out of 5000000
+ 68522 multiletter control sequences out of 15000+600000
+ 493172 words of font info for 94 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,8n,96p,415b,765s stack positions out of 5000i,500n,10000p,200000b,80000s
-{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-t1.enc}</usr/share/texmf/
-fonts/type1/public/cm-super/sfbx0900.pfb></usr/share/texmf/fonts/type1/public/c
-m-super/sfbx1440.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1728.pfb
-></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/share/texmf/f
-onts/type1/public/cm-super/sfrm1200.pfb>
-Output written on esperienza8.pdf (3 pages, 74238 bytes).
+ 88i,13n,96p,953b,1166s stack positions out of 5000i,500n,10000p,200000b,80000s
+{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-t1.enc}{/usr/share/texmf/
+fonts/enc/dvips/cm-super/cm-super-ts1.enc}</usr/share/texlive/texmf-dist/fonts/
+type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/c
+mr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texmf/fo
+nts/type1/public/cm-super/sfbx0900.pfb></usr/share/texmf/fonts/type1/public/cm-
+super/sfbx1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb><
+/usr/share/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fon
+ts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-s
+uper/sfrm0700.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></
+usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb>
+Output written on esperienza8.pdf (8 pages, 493388 bytes).
 PDF statistics:
- 92 PDF objects out of 1000 (max. 8388607)
- 52 compressed objects within 1 object stream
- 8 named destinations out of 1000 (max. 500000)
- 157 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 327 PDF objects out of 1000 (max. 8388607)
+ 198 compressed objects within 2 object streams
+ 34 named destinations out of 1000 (max. 500000)
+ 253 words of extra memory for PDF output out of 10000 (max. 10000000)
 
