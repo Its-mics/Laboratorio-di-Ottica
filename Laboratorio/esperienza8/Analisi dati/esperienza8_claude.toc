@@ -1,0 +1,12 @@
+\babel@toc {italian}{}\relax 
+\babel@toc {italian}{}\relax 
+\contentsline {section}{\numberline {1}Dati raccolti}{1}{section.1}%
+\contentsline {section}{\numberline {2}Grafici}{1}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Determinazione del minimo di trasmissione}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Laser verde}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Laser rosso}{4}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Analisi aggiuntiva}{5}{subsection.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.1}Confronto tra le pendenze dei due laser}{5}{subsubsection.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.4.2}Potere rotatorio specifico e differenza degli indici di rifrazione}{5}{subsubsection.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.4.3}Confronto tra le intercette}{5}{subsubsection.2.4.3}%
+\contentsline {section}{\numberline {3}Conclusioni}{6}{section.3}%

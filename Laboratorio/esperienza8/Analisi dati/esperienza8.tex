@@ -1,0 +1,126 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper, left=1.5cm, right=1.5cm, top=2cm, bottom=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+
+% --- Colori: va caricato PRIMA di tikz, circuitikz e tcolorbox ---
+\usepackage[x11names, dvipsnames]{xcolor}
+\definecolor{PoliBlue}{RGB}{0, 45, 114}
+\definecolor{OpticRed}{RGB}{200, 10, 30}
+\definecolor{ForestGreen}{RGB}{34, 139, 34}
+\definecolor{CodeBack}{RGB}{245, 245, 245}
+\definecolor{BoxGray}{RGB}{248, 249, 250}
+
+% --- Matematica, Fisica e Unità di misura ---
+\usepackage{amsmath, amssymb, amsfonts, amsthm}
+\usepackage{mathtools, cancel, bm}
+\usepackage{siunitx}
+\sisetup{
+    output-decimal-marker={,},
+    separate-uncertainty=true,
+    per-mode=symbol,
+    inter-unit-product = \ensuremath{{}\cdot{}}
+}
+
+% --- Layout, Tabelle e Grafica ---
+\usepackage{titling}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{relsize}
+\usepackage{titlesec}
+\usepackage{ragged2e}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{makecell}
+\usepackage{pdflscape}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{circuitikz}
+\usepackage{tikz-3dplot}
+\usepackage[most]{tcolorbox}
+
+
+
+
+
+%-----------------------------------
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\raggedbottom
+\usepackage{placeins}
+%-----------------------------------
+
+\usetikzlibrary{decorations.pathmorphing, arrows.meta, calc}
+
+\setlist[itemize]{itemsep=4pt, parsep=1pt}
+\newtcolorbox{nota}{
+  blanker,
+  before skip=1em,
+  after skip=1em,
+  left=1em,
+  borderline west={1pt}{0pt}{black},
+  fontupper=\itshape,
+  before upper={\noindent\texHf{Nota}:\quad}
+}
+
+% ---- Suggerimenti su cosa dire nella sezione Grafici ----
+\newif\ifhints
+\hintstrue
+\newcommand{\sugg}[1]{%
+  \ifhints
+    \par\vspace{6pt}\noindent
+    \fcolorbox{orange!70!black}{yellow!12}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \footnotesize\justifying\noindent\textbf{Da dire:} #1}}%
+    \par\vspace{8pt}%
+  \fi
+}
+
+\setlength{\intextsep}{8pt}
+\setlength{\columnsep}{60pt}
+\setlength{\tabcolsep}{4pt}
+
+% --- Hyperref sempre per ultimo ---
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+
+
+\begin{document}
+
+    \justifying
+
+      \title{\textbf{Misura del potere rotatorio specifico del saccarosio}}
+      \author{Tedeschini Michele \hspace{0.7cm} Stroili Emanuele \hspace{0.7cm} Mirolo Manuele \hspace{0.7cm} Brusini Alessio}
+      \date{11 dicembre2026}
+      \maketitle
+      \newgeometry{left=3cm, right=3cm, top=4cm, bottom=4cm}
+      \onecolumn
+      \tableofcontents
+    \vspace{3cm}
+      \begin{abstract}
+        \centering
+        \large
+        La prova consisteva nel determinare il potere rotatorio del saccarosio (zucchero) utilizzando due laser di lunghezza d'onda diverse
+      \end{abstract}
+
+      \newpage
+    \restoregeometry
+    \twocolumn
+     
+\section{Introduzione}
+\section{Apparto sperimentale}
+\section{Analisi dati}
+\section{Conclusione}
+    \end{document}
