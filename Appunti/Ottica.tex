@@ -515,7 +515,7 @@ f1.SetLineColor(ROOT.kRed)
 f1.Draw('same')
 
 # 3. Analisi dei Residui Normalizzati (con errore efficace calcolato da ROOT)
-x4b = array.array('f') # conterra' gli errori efficaci calcolati
+x4b = array.array('f') # conterrà gli errori efficaci calcolati
 
 for i in range(npt):
   # Varianza efficace usando f1.Derivative()
@@ -577,10 +577,10 @@ In presenza di un materiale dielettrico:
     \vec{D} = \varepsilon_0 \varepsilon_r \vec{E} \qquad \vec{B} = \mu_0 \mu_r \vec{H}
 \end{equation}
 
-Se invece siamo in \textbf{assenza di sorgenti} ($\rho = 0$, $\vec{J} = 0$), le equazioni diventano:
+Se invece siamo in \textbf{assenza di sorgenti} (Nel vuoto: $\rho = 0$, $\vec{J} = 0$), le equazioni diventano:
 \begin{align}
     \nabla \cdot \vec{E}(\vec{r},t) &= 0 & \nabla \times \vec{E}(\vec{r},t) &= - \partial_t \vec{B} \\
-    \nabla \cdot \vec{B}(\vec{r},t) &= 0 & \nabla \times \vec{B}(\vec{r},t) &= \mu \varepsilon \partial_t \vec{E}
+    \nabla \cdot \vec{B}(\vec{r},t) &= 0 & \nabla \times \vec{B}(\vec{r},t) &= \mu_0 \varepsilon_0 \partial_t \vec{E}
 \end{align}
 Possiamo ricavare l'equazione delle onde applicando il rotore alla terza equazione:
 \begin{equation}
@@ -602,7 +602,7 @@ Eseguendo lo stesso procedimento per il campo magnetico si ottiene un risultato 
 La soluzione all'equazione d'onda per campi monocromatici è data da:
 \begin{align}
     \vec{E}(\vec{r}, t) &= \vec{E}_0 e^{i(\vec{k} \cdot \vec{r} - \omega t)} \\
-    \vec{B}(\vec{r}, t) &= \frac{\vec{E}_0}{c} e^{i(\vec{k} \cdot \vec{r} - \omega t)}
+    \vec{B}_0 &= \frac{\hat{k} \times \vec{E}_0}{c} 
 \end{align}
 dove $\vec{k}$ è il vettore d'onda. Dalle equazioni di Maxwell è possibile ricavare inoltre le seguenti relazioni di ortogonalità:
 \begin{equation}
@@ -614,7 +614,7 @@ Ottengo dunque $6$ equazioni scalari, ciascuna della forma generale:
 \end{equation}
 la cui soluzione generale (tramite sovrapposizione) è:
 \begin{equation}
-    v(\vec{r}, t) = \int A(\omega) e^{i\omega t} v_0 e^{i \vec{k} \cdot \vec{r}} d\omega
+    v(\vec{r}, t) = \int A(\omega) e^{-i\omega t} v_0 e^{i \vec{k} \cdot \vec{r}} d\omega
 \end{equation}
 In questo modo la soluzione generale può essere espressa come un'onda con ampiezza dipendente dalla posizione e fase dipendente dalla posizione:
 \begin{equation}
@@ -623,11 +623,11 @@ In questo modo la soluzione generale può essere espressa come un'onda con ampie
 dove $k_0$ e $k_0 S(\vec{r}) = \text{costante}$ (superfici d'onda). Se supponiamo che l'ampiezza vari lentamente, possiamo sviluppare la funzione iconale $S$ in serie di Taylor nell'intorno di un punto $\vec{r}_0$:
 \begin{align}
     A(\vec{r}) &\approx A(\vec{r}_0) \\
-    S(\vec{r}, t) &\approx S(\vec{r}_0) + \nabla S(\vec{r}_0) \cdot (\vec{r} - \vec{r}_0)
+    S(\vec{r}) &\approx S(\vec{r}_0) + \nabla S(\vec{r}_0) \cdot (\vec{r} - \vec{r}_0)
 \end{align}
 Sviluppo in serie (Funzione iconale per approssimare le superfici d'onda come piani ortogonali alla direzione di propagazione):
 \begin{equation}
-    v(\vec{r}) \simeq A(\vec{r}_0) \exp{-i k_0 S(\vec{r}_0) - i k_0 \nabla S(\vec{r}_0) \cdot (\vec{r} - \vec{r}_0)}
+    v(\vec{r}) \simeq A(\vec{r}_0) \exp{i k_0 S(\vec{r}_0) + i k_0 \nabla S(\vec{r}_0) \cdot (\vec{r} - \vec{r}_0)}
 \end{equation}
 Definisco il vettore d'onda locale e l'indice di rifrazione $n(\vec{r})$:
 \begin{equation}
@@ -743,7 +743,7 @@ Posso definire la variazione di energia elettromagnetica interna al volume come:
 \end{equation}
 In presenza di un lavoro esterno, la variazione di energia è data da:
 \begin{equation}
-    \Delta E = - \left\{ \oint_{\partial V} \vec{S} \cdot \hat{n} \, dA \right\} \Delta t + \left\{ \int_V \frac{\Delta L}{\Delta t} dV \right\} \Delta t
+    \Delta E = - \left\{ \oint_{\partial V} \vec{S} \cdot \hat{n} \, dA \right\} \Delta t - \left\{ \int_V \frac{\Delta L}{\Delta t} dV \right\} \Delta t
 \end{equation}
 dove il termine di lavoro meccanico sulle cariche è dato dalla forza di Lorentz:
 \begin{equation}
@@ -771,17 +771,17 @@ Sostituendo $\nabla \times \vec{E} = -\partial_t \vec{B}$ dal 3° postulato di M
 \begin{equation}
     \vec{E} \cdot \vec{J} = - \frac{\nabla \cdot (\vec{E} \times \vec{B})}{\mu_0} - \frac{1}{2\mu_0} \partial_t B^2 - \frac{\varepsilon_0}{2} \partial_t E^2
 \end{equation}
-Definendo il \textbf{Vettore di Poynting} come $\vec{S} = \frac{1}{\mu_0} (\vec{E} \times \vec{B})$ e la densità di energia $u_{em}$, la relazione diventa il teorema di Poynting:
+Definendo il \textbf{Vettore di Poynting} come $\vec{S} = \frac{1}{\mu_0} (\vec{E} \times \vec{B})$ e la densità di energia $u_{em} = \frac{1}{2} \left( \varepsilon_0 E^2 + \frac{1}{\mu_0} B^2 \right)$, la relazione diventa il teorema di Poynting:
 \begin{equation}
     \vec{E} \cdot \vec{J} = - \nabla \cdot \vec{S} - \partial_t u_{em}
 \end{equation}
 Definiamo infine l'\textbf{Irradianza} di un'onda come la media temporale del modulo del vettore di Poynting:
 \begin{equation}
-    I = \langle |\vec{S}| \rangle = \frac{1}{\mu_0} \langle |\vec{E} \times \vec{B}| \rangle = \frac{1}{\mu_0 c} \langle |E|^2 \rangle
+    I = \langle |\vec{S}| \rangle = \frac{1}{\mu_0} \langle |\vec{E} \times \vec{B}| \rangle = \frac{1}{\mu_0 c} \langle |E_0|^2 \rangle
 \end{equation}
 Se considero un'onda piana monocromatica:
 \begin{equation}
-    I = \frac{\varepsilon_0 c}{2} |E|^2
+    I = \frac{\varepsilon_0 c}{2} |E_0|^2
 \end{equation}
 
 
@@ -1308,7 +1308,7 @@ L'equazione delle lenti sottili ci permette di analizzare diverse configurazioni
 
     \item \textbf{Lenti divergenti ($f < 0$)}: Fino ad ora abbiamo considerato lenti \textit{convergenti} biconvesse, caratterizzate (secondo la convenzione dei segni standard) da un valore di focale $f > 0$. È possibile tuttavia realizzare lenti \textit{divergenti} aventi facce concave ($R_1, R_2 < 0$). Inserendo raggi di curvatura negativi nell'equazione dei costruttori di lenti, otteniamo una focale $f$ negativa.
     
-    Fisicamente, una focale negativa implica che un fascio di luce parallelo incidente sulla lente, anziché concentrarsi, tenderà ad aprirsi allargandosi. In questo caso il fuoco è "virtuale": prolungando all'indietro i raggi uscenti divergenti, essi sembrano provenire da un punto situato *prima* della lente. 
+    Fisicamente, una focale negativa implica che un fascio di luce parallelo incidente sulla lente, anziché concentrarsi, tenderà ad aprirsi allargandosi. In questo caso il fuoco è "virtuale": prolungando all'indietro i raggi uscenti divergenti, essi sembrano provenire da un punto situato \emph{prima} della lente. 
     
     Un comportamento divergente (e quindi $f < 0$) si verifica matematicamente anche nel caso in cui una lente biconvessa (costruita con materiale a basso indice $n_2$) venga immersa in un mezzo otticamente più denso ($n_1 > n_2$). Il termine $(n_2 - n_1)$ diventerà negativo, trasformando la lente convergente in divergente (un classico esempio è una bolla d'aria all'interno dell'acqua).
 
@@ -1960,12 +1960,12 @@ dove $d_1$ e $d_2$ indicano la posizione dei cosiddetti "piani principali" della
 \end{equation}
 Questa espressione estende l'equazione dei costruttori di lenti aggiungendo un termine correttivo dipendente dallo spessore $d$. Se $d \to 0$, il termine correttivo scompare e si ritorna al caso della lente sottile.
 \section{Esperienza 2: Legge delle lenti sottili}
-devo verificare l'andamento: 
+Vogliamo verificare l'andamento: 
 \begin{equation}
     \frac{1}{f} = \frac{1}{p} + \frac{1}{q}
 \end{equation}
-\subsection*{Apparto sperimentale}
-Composto ddal solito binario graduato con supporto per la lampadina ed un primo supporto mobile con la lente, seguito da un altro con uno schermo (foglio di carta su supporto), dove verifichermemo la messa a fuoco. 
+\subsection*{Apparato sperimentale}
+Composto dal solito binario graduato con supporto per la lampadina ed un primo supporto mobile con la lente, seguito da un altro con uno schermo (foglio di carta su supporto), dove verificheremo la messa a fuoco. 
 
 \begin{figure}[H]
 \centering
@@ -2766,7 +2766,7 @@ L'apparato è composto dai seguenti elementi:
 
 
 \textbf{Lettura degli angoli (Il Nonio):}\\
-Il piatto del goniometro è dotato di una scala graduata principale divisa in mezzi gradi ($0.5^\circ$, da delle tacche piccole) e di un nonio diviso in 30 tacche. L'estensione del nonio copre complessivamente $0.5^\circ$, ciò garantisce una precisione di $\frac{0.5^\circ}{30} = \frac{1}{60}^\circ$.
+Il piatto del goniometro è dotato di una scala graduata principale divisa in mezzi gradi ($0.5^\circ$, con tacche piccole) e di un nonio diviso in 30 tacche. L'estensione del nonio copre complessivamente $0.5^\circ$, ciò garantisce una precisione di $\frac{0.5^\circ}{30} = \frac{1}{60}^\circ$.
 Per leggere l'angolo:
 \begin{enumerate}
     \item Si legge il valore sulla scala principale superato dallo zero del nonio (es. $175.5^\circ$).
@@ -2903,7 +2903,7 @@ Per confermare il modello teorico, effettueremo un fit dei dati secondo due mode
     \begin{equation}
         y = A + Bx
     \end{equation}
-    Da questo fit ci aspettiamo un'intercetta all'origine $A \simeq 1.5$, che solleva la retta in corrispondenza del valore medio dell'indice di rifrazione del vetro, e un coefficiente angolare $B \sim 0$ (un valore molto vicino a zero). 
+    Da questo fit ci aspettiamo un'intercetta all'origine $A \simeq 1.5$, che solleva la retta in corrispondenza del valore medio dell'indice di rifrazione del vetro, e un coefficiente angolare $B \sim 0$ (un valore negativo molto vicino a zero). 
 \end{itemize}
 
 \begin{nota}[title=Confronto tra i modelli]
@@ -2988,7 +2988,7 @@ Quando la luce colpisce la goccia, subisce diverse interazioni, suddivisibili in
 \begin{enumerate}
     \item \textbf{Raggio di prima classe:} la parte di luce che viene immediatamente riflessa all'esterno (non contribuisce all'arcobaleno).
     \item \textbf{Raggio di seconda classe:} il raggio che subisce una rifrazione, attraversa la goccia ed esce senza subire riflessioni interne.
-    \item \textbf{Raggio di terza classe:} il raggio che subisce una rifrazione, \textit{una riflessione interna} ed esce dalla goccia verso l'(osservator)e. \textbf{Questo genera l'arcobaleno primario.}
+    \item \textbf{Raggio di terza classe:} il raggio che subisce una rifrazione, \textit{una riflessione interna} ed esce dalla goccia verso l'osservatore. \textbf{Questo genera l'arcobaleno primario.}
     \item \textbf{Raggio di quarta classe:} il raggio che subisce una rifrazione, \textit{due riflessioni interne} ed esce. \textbf{Questo genera l'arcobaleno secondario.}
 \end{enumerate}
 
@@ -3140,7 +3140,7 @@ Ricordando che $\cos^2 i = 1 - \sin^2 i$, otteniamo:
 \end{equation}
 Utilizzando l'indice di rifrazione dell'acqua ($n_{\text{acqua}} \simeq 1.33$), calcoliamo i valori numerici:
 \[
-    sin(i) \simeq 0.86 \text{ rad} \implies i \simeq 59^\circ \quad \text{ed} \quad r \simeq 40^\circ
+    sin(i) \simeq 0.86xw \implies i \simeq 59.6^\circ \quad \text{ed} \quad r \simeq 40^\circ
 \]
 Inserendo questi valori, la deviazione minima è:
 \begin{equation}
@@ -3286,7 +3286,7 @@ Il supplementare di questo angolo corrisponde all'angolo a cui si osserva il sec
 i colori risultano invertiti.
 
 
-Rappresentando graficamente l'intensità luminosa $I$ in funzione dell'angolo di deviazione $\Delta$, si nota che in corrispondenza di $\Delta_3$ (primario, $138^\circ$) e $\Delta_4$ (secondario, $130^\circ$, ovvero il complementare a $230^\circ$) l'intensità presenta dei picchi asimmetrici. Tuttavia, l'arcobaleno primario è molto più luminoso perché ogni riflessione interna comporta una sensibile perdita di intensità.
+Rappresentando graficamente l'intensità luminosa $I$ in funzione dell'angolo di deviazione $\Delta$, si nota che in corrispondenza di $\Delta_3$ (primario, $138^\circ$) e $\Delta_4$ (secondario, $130^\circ$, ovvero l'esplementare (che sarebbe quando la somma delle 2 ampiezze di 2 angoli è uguale a $360^\circ$)  a $230^\circ$) l'intensità presenta dei picchi asimmetrici. Tuttavia, l'arcobaleno primario è molto più luminoso perché ogni riflessione interna comporta una sensibile perdita di intensità.
 
 \begin{center}
 \begin{tikzpicture}[scale=1.1, >=Stealth, font=\small]
@@ -4437,12 +4437,12 @@ In regime di riflessione totale, quindi, le componenti TM e TE subiscono sfasame
     \end{tikzpicture}
     \caption{Andamento degli sfasamenti $\delta_p$ (TM) e $\delta_s$ (TE) nella riflessione totale interna al variare di $\theta_i$.}
 \end{figure}
-L'andamento di $\Delta$ parte da $\theta_c$ (e lo sfasamento aumenta maggiormente per la polarizzazione TM). Il valore massimo della differenza tra le due fasi si osserva intorno a $\theta \simeq 54^\circ$, dove:
+L'andamento di $\Delta$ parte da $\theta_c$ (e lo sfasamento aumenta maggiormente per la polarizzazione TM). Il valore massimo della differenza tra le due fasi si osserva intorno a $\theta \simeq 52^\circ$, dove:
 \[
-    \Delta(\theta \simeq 54^\circ) \simeq 45^\circ
+    \Delta(\theta \simeq 52^\circ) \simeq 45^\circ
 \]
 Questo effetto fornisce un ulteriore metodo per produrre luce polarizzata, in particolare \textbf{polarizzata circolarmente}, sfruttando il \textit{rombo di Fresnel}.
-Se facciamo incidere un raggio di luce polarizzato linearmente a $45^\circ$ su un rombo di Fresnel tagliato in modo che l'angolo di incidenza interno sia di $54^\circ$:
+Se facciamo incidere un raggio di luce polarizzato linearmente a $45^\circ$ su un rombo di Fresnel tagliato in modo che l'angolo di incidenza interno sia di $52^\circ$:
 \begin{itemize}
     \item alla prima riflessione totale interna, le due componenti accumulano una differenza di fase $\Delta = \pi/4$, trasformando la polarizzazione da lineare a ellittica;
     \item una seconda riflessione totale interna introduce un'ulteriore differenza di fase di $\pi/4$, portando lo sfasamento complessivo a $\pi/2$ e generando così in uscita una \textbf{polarizzazione circolare}.
@@ -4832,7 +4832,7 @@ In base alle caratteristiche delle due onde, ci troviamo quindi in due situazion
     se $\omega_1 = \omega_2$, $|\vec{k}_1| = |\vec{k}_2|$ (con $\alpha$ angolo tra $\vec{E}_{1,0}$ ed $\vec{E}_{2,0}$ e differenza di fase $\psi_2 - \psi_1$ costante nel tempo).
 \end{itemize}
 
-Il termine di interferenza compare quindi soltanto se i due campi hanno polarizzazione non ortogonale (in particolare la stessa polarizzazione, $\cos\alpha \neq 0$), la stessa frequenza e una differenza di fase costante nel tempo.
+Il termine di interferenza compare quindi soltanto se i due campi hanno polarizzazione non ortogonale ( $\cos\alpha \neq 0$ e in particolare la stessa polarizzazione quando $\cos \alpha = 1$ ), la stessa frequenza e una differenza di fase costante nel tempo.
 
 \subsection*{Esperimento di Young}
 
@@ -5367,7 +5367,7 @@ La fenditura viene regolata in modo che la parte significativa della figura di d
     \caption{Andamento della figura di diffrazione sull'intervallo di scansione di circa $2\text{--}\SI{3}{\centi\meter}$ lungo la scala graduata del fotodiodo.}
 \end{figure}
 
-Il binario di raccolta è dotato di una manovella laterale che sposta il supporto del fotodiodo lungo una scala graduata millimetrica. Su un'escursione di $\SI{3}{\centi\meter}$ si acquisiscono complessivamente $120$ misure ($60$ misure del segnale e $60$ misure del fondo in corrispondenza di ciascuna posizione).
+Il binario di raccolta è dotato di una manovella laterale che sposta il supporto del fotodiodo lungo una scala graduata millimetrica. Su un'escursione che va da $\SI{-3}{\centi\meter}$ a $\SI{3}{\centi\meter}$ si acquisiscono complessivamente $120$ misure ($60$ misure del segnale e $60$ misure del fondo in corrispondenza di ciascuna posizione).
 
 \begin{figure}[H]
     \centering
@@ -5447,7 +5447,7 @@ Il binario di raccolta è dotato di una manovella laterale che sposta il support
     \end{tikzpicture}
     \caption{Schema completo dell'apparato sperimentale per la misura della diffrazione da una singola fenditura.}
 \end{figure}
-Il fotodiodo è orientaƒto in modo da guardare verso l'interno della stanza (lontano dalla finestra) per minimizzare la luce ambientale di fondo; quest'ultima resta comunque presente e va misurata in corrispondenza di ogni punto. Operativamente, mentre un operatore regola la posizione del fotodiodo, un secondo operatore scherma il laser per acquisire la lettura di fondo, per poi spostarsi e misurare il segnale.
+Il fotodiodo è orientato in modo da guardare verso l'interno della stanza (lontano dalla finestra) per minimizzare la luce ambientale di fondo; quest'ultima resta comunque presente e va misurata in corrispondenza di ogni punto. Operativamente, mentre un operatore regola la posizione del fotodiodo, un secondo operatore scherma il laser per acquisire la lettura di fondo, per poi spostarsi e misurare il segnale.
 
 \subsection*{Analisi dei dati e fit}
 
@@ -5469,7 +5469,7 @@ La larghezza della fenditura viene scelta in modo da raccogliere $5\text{--}6$ p
 Successivamente si sostituisce il laser (cambiando lunghezza d'onda) e si ripete l'intera procedura ricavando nuovamente $d \pm \sigma_d$. L'obiettivo è verificare:
 \begin{enumerate}
     \item con ciascun fit singolo, che i dati sperimentali seguano l'andamento teorico $\operatorname{sinc}^2$;
-    \item confrontando le due lunghezze d'onda, che entrambe forniscano valori compatibili della stessa larghezza della fenditura (stimata inferiore a $\SI{0.5}{\milli\meter}$).
+    \item confrontando le due lunghezze d'onda, che entrambe forniscano valori compatibili della stessa larghezza della fenditura (stimata a: $2d < \SI{0.5}{\milli\meter}$).
 \end{enumerate}
 
 L'incertezza su $d = \frac{B \lambda s}{2\pi}$ si ottiene propagando in quadratura gli errori su $B$ e sulla distanza $s$:
