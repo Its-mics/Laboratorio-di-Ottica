@@ -1,0 +1,387 @@
+\documentclass[11pt,a4paper]{article}
+ 
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{xfp}
+\usepackage{xcolor}
+\usepackage{hyperref}
+ 
+\sisetup{output-decimal-marker={.}}
+ 
+% ------------------------------------------------------------------
+% Segnaposto: tutto cio' che e' in rosso va completato / verificato
+% ------------------------------------------------------------------
+\newcommand{\nd}{\textcolor{red}{\textbf{?}}}            % dato da inserire
+\newcommand{\prov}[1]{\textcolor{red}{#1}}               % valore provvisorio
+ 
+% Lunghezza della vaschetta l [cm] e sua incertezza: SOSTITUIRE con i valori misurati
+\newcommand{\lcm}{1.00}
+\newcommand{\slcm}{0.05}
+ 
+% Pendenze dei fit lineari B vs c_z (valori assoluti, in rad) e lunghezze d'onda [cm]
+\newcommand{\mV}{5.00}   \newcommand{\smV}{0.0625}
+\newcommand{\mR}{3.01}   \newcommand{\smR}{0.0304}
+\newcommand{\lamV}{5.32e-5} \newcommand{\lamR}{6.70e-5}
+ 
+\title{Potere rotatorio dello zucchero}
+\author{Tedeschini Michele \and Stroili Emanuele \and Mirolo Manuele \and Brusini Alessio}
+\date{\today}
+ 
+\begin{document}
+\twocolumn
+\maketitle
+\newpage
+ 
+\tableofcontents
+\newpage
+ 
+% ==================================================================
+% >>> INCOLLA QUI IL SOMMARIO (abstract) DAL TUO FILE DEGLI APPUNTI <<<
+% ==================================================================
+% \begin{abstract}
+% ...
+% \end{abstract}
+ 
+% ==================================================================
+% >>> INCOLLA QUI: 1 Legge fisica da verificare, 2 Apparato sperimentale
+% >>> (con 2.1 Procedimento di misura) e 3 Analisi dati
+% ==================================================================
+% \section{Legge fisica da verificare}
+% \section{Apparato sperimentale}
+% \subsection{Procedimento di misura}
+% \section{Analisi dati}
+%
+% Nota: nel testo sotto si usano le convenzioni
+%   B = posizione angolare del minimo,  c_z = m_z/(m_z+m_a),
+%   B = m c_z + q  con  m = \delta_z l  e  q = \delta_0 l,
+%   e il criterio di compatibilita' |x - x*| < 2 sigma_x.
+% Se nella tua parte introduttiva usi altri simboli, adegua di conseguenza.
+ 
+% ==================================================================
+\section{Dati raccolti}
+\label{sec:dati}
+% ==================================================================
+ 
+Si riportano i valori di concentrazione in massa $c_z=m_z/(m_z+m_a)$ e di posizione angolare del minimo $B$, ottenuta dal fit parabolico (Sez.~\ref{sec:minimi}), per le due serie di misure.
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{cccccc}
+\toprule
+N. & $c_z$ & $\sigma_{c_z}$ & $B$ [rad] & $\sigma_B$ [rad] & Nota \\
+\midrule
+1  & \nd & \nd & \nd & \nd & $c_z=0$ (acqua) \\
+2  & \nd & \nd & \nd & \nd & \\
+3  & \nd & \nd & \nd & \nd & \\
+4  & \nd & \nd & \nd & \nd & \\
+5  & \nd & \nd & \nd & \nd & \\
+6  & \nd & \nd & \nd & \nd & \\
+7  & \nd & \nd & \nd & \nd & \\
+8  & \nd & \nd & \nd & \nd & \\
+9  & \nd & \nd & \nd & \nd & \\
+10 & \nd & \nd & \nd & \nd & \\
+\bottomrule
+\end{tabular}
+\caption{Dati del laser rosso ($\lambda=670$ nm), da completare con i valori del foglio Excel.}
+\label{tab:dati_rosso}
+\end{table}
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{cccccc}
+\toprule
+N. & $c_z$ & $\sigma_{c_z}$ & $B$ [rad] & $\sigma_B$ [rad] & Nota \\
+\midrule
+1 & \nd & \nd & \nd & \nd & \\
+2 & \nd & \nd & \nd & \nd & esclusa dal fit lineare \\
+3 & \nd & \nd & \nd & \nd & \\
+4 & \nd & \nd & \nd & \nd & \\
+5 & \nd & \nd & \nd & \nd & \\
+6 & \nd & \nd & \nd & \nd & \\
+7 & \nd & \nd & \nd & \nd & \\
+\bottomrule
+\end{tabular}
+\caption{Dati del laser verde ($\lambda=532$ nm), da completare con i valori del foglio Excel.}
+\label{tab:dati_verde}
+\end{table}
+ 
+% ==================================================================
+\section{Grafici}
+% ==================================================================
+ 
+Si riportano i grafici ottenuti e i parametri dei fit.
+ 
+% ------------------------------------------------------------------
+\subsection{Determinazione del minimo di trasmissione}
+\label{sec:minimi}
+% ------------------------------------------------------------------
+ 
+Per ciascuna concentrazione si è misurata la tensione $V$ del fotodiodo in funzione dell'angolo $\theta$ dell'analizzatore in 5 posizioni intorno al minimo, e i dati sono stati fittati con la parabola
+\begin{equation}
+V = A(\theta-B)^2 + C ,
+\end{equation}
+dove $B$ è la posizione angolare del minimo e $C$ la tensione al minimo. Ogni fit ha 5 punti e 3 parametri, quindi 2 gradi di libertà, e tiene conto delle incertezze su entrambe le variabili. I risultati sono riportati nelle Figure~\ref{fig:min_rosso} e~\ref{fig:min_verde}.
+ 
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Immagini/rosso/rosso_minimi.png}
+\caption{Fit parabolici per il laser rosso (10 concentrazioni).}
+\label{fig:min_rosso}
+\end{figure}
+ 
+Per il laser rosso tutti i fit descrivono bene i dati: i $\chi^2/\text{ndf}$ sono inferiori a 1 e le probabilità associate sono tutte elevate. Una distribuzione di probabilità così concentrata verso valori alti potrebbe indicare che le incertezze sulle tensioni sono leggermente sovrastimate, il che rende conservative anche le incertezze su $B$.
+ 
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Immagini/verde/verde_minimi.png}
+\caption{Fit parabolici per il laser verde (7 concentrazioni).}
+\label{fig:min_verde}
+\end{figure}
+ 
+Per il laser verde sei fit su sette sono accettabili. Fa eccezione la misura 2, per cui $\chi^2\simeq 27$ con 2 gradi di libertà ($p\sim 10^{-6}$): i cinque punti sono marcatamente asimmetrici rispetto al minimo e non seguono un andamento parabolico, quindi il valore di $B$ ottenuto non è affidabile. Questa misura è stata esclusa dal fit lineare del paragrafo successivo, che utilizza quindi 6 punti.
+ 
+% ------------------------------------------------------------------
+\subsection{Laser verde}
+% ------------------------------------------------------------------
+ 
+Le misure con il laser verde ($\lambda=532$ nm) coprono l'intervallo $0.06\lesssim c_z\lesssim 0.16$ e non comprendono la soluzione di sola acqua ($c_z=0$): l'intercetta $q$ è quindi un'estrapolazione. Si è fittata la relazione
+\begin{equation}
+B = m\,c_z + q , \qquad m=\delta_z\, l, \quad q=\delta_0\, l ,
+\end{equation}
+dove $l$ è la lunghezza della vaschetta, $\delta_z$ il potere rotatorio specifico dello zucchero e $\delta_0$ il contributo dovuto al disallineamento iniziale dei polarizzatori. Il fit è stato eseguito direttamente su $B$ in funzione di $c_z$, e solo in seguito si divide per $l$.
+ 
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{Immagini/verde/verde_fit_lineare.png}
+\caption{Fit lineare di $B$ in funzione di $c_z$ per il laser verde. Il punto a $c_z\simeq 0.064$ ($B\simeq 0.55$ rad) è coperto dalla legenda.}
+\label{fig:verde_fit}
+\end{figure}
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{cc}
+\toprule
+Parametri & Valori \\
+\midrule
+$\chi^2/\text{ndf}$ & $12.9/4 = 3.2$ \\
+$p$ & $1.2\times10^{-2}$ \\
+$m$ [rad] & $-5.00\pm0.06$ \\
+$q$ [rad] & $0.869\pm0.006$ \\
+\bottomrule
+\end{tabular}
+\caption{Parametri del fit lineare per il laser verde.}
+\label{tab:verde_fit}
+\end{table}
+ 
+Il $\chi^2$ ridotto vale 3.2 ($p=0.012$): il modello lineare non viene rigettato al livello dell'1\%, ma lo sarebbe al livello del 5\%. Gran parte del $\chi^2$ proviene da due punti con residuo di circa $2\sigma$ (a $c_z\simeq0.064$ e $c_z\simeq0.091$). Poiché $\chi^2_{\text{rid}}>1$, le incertezze su $m$ e $q$ potrebbero essere sottostimate; riscalandole per $\sqrt{\chi^2_{\text{rid}}}\simeq1.8$ si otterrebbe $\sigma_m\simeq0.11$ e $\sigma_q\simeq0.011$.
+ 
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Immagini/verde/verde_hist.png}
+\caption{Istogramma dei residui normalizzati.}
+\label{fig:verde_hist}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Immagini/verde/verde_residui.png}
+\caption{Residui in funzione di $c_z$.}
+\label{fig:verde_res}
+\end{subfigure}
+\caption{Analisi dei residui del fit lineare per il laser verde.}
+\label{fig:verde_residui}
+\end{figure}
+ 
+I residui normalizzati sono $r=(B_{\text{fit}}-B_{\text{misurato}})/\sigma_{\text{eff}}$. Con soli 6 punti l'istogramma ha pochissimi bin e il fit gaussiano, con 3 parametri su 3 bin, ha 0 gradi di libertà: i suoi parametri sono compatibili con quelli attesi, ma solo perché le incertezze sono enormi, e il fit non è un test significativo. Sono più informativi la media e lo scarto quadratico medio dei residui.
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\toprule
+Parametri & Valori & Compatibilità \\
+\midrule
+$\mu$ (fit) & $-0.66\pm2.16$ & [sì] \\
+$\sigma$ (fit) & $1.80\pm2.28$ & [sì] \\
+const & $2.18\pm1.32$ & [-]$^1$ \\
+Media dei residui & $-0.49\pm0.46$ & [sì] \\
+Scarto quadratico medio & $1.12\pm0.35$ & [sì] \\
+\bottomrule
+\end{tabular}
+\caption{Parametri della gaussiana, media e scarto quadratico medio dei residui normalizzati (laser verde). Gli errori su media e scarto quadratico medio sono $\sigma/\sqrt{N}$ e $\sigma/\sqrt{2(N-1)}$.}
+\label{tab:verde_hist}
+\end{table}
+\footnotetext[1]{Con [-] si indica che non ci si aspettava una compatibilità con un certo valore.}
+ 
+La media e lo scarto quadratico medio dei residui risultano compatibili con 0 e 1. Anche per la retta dei residui in funzione di $c_z$ si ottengono pendenza e intercetta compatibili con 0 (Tab.~\ref{tab:verde_resfit}); essendo il modello lineare, però, questo risultato è garantito dal metodo dei minimi quadrati (i residui sono ortogonali a $1$ e a $c_z$) e non costituisce un test indipendente. L'informazione utile sta nell'andamento dei punti: i residui hanno segni $(-,+,+,+,-,-)$, che potrebbero suggerire una lieve curvatura, ma con sei punti non è significativa.
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\toprule
+Parametri & Valori & Compatibilità \\
+\midrule
+$m$ & $(5\times10^{-7})\pm6.3\times10^{-2}$ & [sì] \\
+$q$ [rad] & $(-7\times10^{-10})\pm6.3\times10^{-3}$ & [sì] \\
+\bottomrule
+\end{tabular}
+\caption{Parametri della retta fittata ai residui in funzione di $c_z$ (laser verde).}
+\label{tab:verde_resfit}
+\end{table}
+ 
+% ------------------------------------------------------------------
+\subsection{Laser rosso}
+% ------------------------------------------------------------------
+ 
+Le misure con il laser rosso ($\lambda=670$ nm) coprono l'intervallo $0\le c_z\lesssim0.16$, inclusa la misura di sola acqua, e usano tutti e 10 i punti (8 gradi di libertà).
+ 
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{Immagini/rosso/rosso_fit_lineare.png}
+\caption{Fit lineare di $B$ in funzione di $c_z$ per il laser rosso. I punti a $c_z=0$ ($B\simeq0.85$ rad) e $c_z\simeq0.017$ sono coperti dalla legenda.}
+\label{fig:rosso_fit}
+\end{figure}
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{cc}
+\toprule
+Parametri & Valori \\
+\midrule
+$\chi^2/\text{ndf}$ & $14.9/8 = 1.9$ \\
+$p$ & $6.2\times10^{-2}$ \\
+$m$ [rad] & $-3.01\pm0.03$ \\
+$q$ [rad] & $0.845\pm0.003$ \\
+\bottomrule
+\end{tabular}
+\caption{Parametri del fit lineare per il laser rosso.}
+\label{tab:rosso_fit}
+\end{table}
+ 
+Il $\chi^2$ ridotto vale 1.9 ($p=0.06$): il modello lineare non è rigettato, anche se l'accordo non è ottimo. Come nel caso del verde, riscalando le incertezze per $\sqrt{\chi^2_{\text{rid}}}\simeq1.4$ si avrebbe $\sigma_m\simeq0.04$.
+ 
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Immagini/rosso/rosso_hist.png}
+\caption{Istogramma dei residui normalizzati.}
+\label{fig:rosso_hist}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{Immagini/rosso/rosso_residui.png}
+\caption{Residui in funzione di $c_z$.}
+\label{fig:rosso_res}
+\end{subfigure}
+\caption{Analisi dei residui del fit lineare per il laser rosso.}
+\label{fig:rosso_residui}
+\end{figure}
+ 
+% Se per il numero di bin hai usato la formula di Scott come in esperienza3, aggiungi qui la formula e il commento.
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\toprule
+Parametri & Valori & Compatibilità \\
+\midrule
+$\mu$ (fit) & $-0.49\pm0.30$ & [sì] \\
+$\sigma$ (fit) & $0.80\pm0.27$ & [sì] \\
+const & $5.05\pm2.36$ & [-] \\
+Media dei residui & $0.02\pm0.39$ & [sì] \\
+Scarto quadratico medio & $1.22\pm0.29$ & [sì] \\
+\bottomrule
+\end{tabular}
+\caption{Parametri della gaussiana, media e scarto quadratico medio dei residui normalizzati (laser rosso).}
+\label{tab:rosso_hist}
+\end{table}
+ 
+I parametri della gaussiana sono compatibili con $\mu=0$ e $\sigma=1$, anche se $\mu$ lo è solo per poco ($1.6\,\sigma$). Il fit è fatto su 4 bin con 1 grado di libertà ($\chi^2=1.96$, $p=0.16$), quindi è poco vincolato; la media dei residui calcolata direttamente ($0.02\pm0.39$) è più affidabile e risulta ben compatibile con 0.
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\toprule
+Parametri & Valori & Compatibilità \\
+\midrule
+$m$ & $(1\times10^{-6})\pm3.0\times10^{-2}$ & [sì] \\
+$q$ [rad] & $(2\times10^{-10})\pm2.9\times10^{-3}$ & [sì] \\
+\bottomrule
+\end{tabular}
+\caption{Parametri della retta fittata ai residui in funzione di $c_z$ (laser rosso).}
+\label{tab:rosso_resfit}
+\end{table}
+ 
+Valgono le stesse osservazioni fatte per il verde sulla compatibilità di $m$ e $q$ con zero, che è garantita dal fit stesso. I residui in funzione di $c_z$ non mostrano alcun andamento sistematico: i segni si alternano e quasi tutti i punti sono entro $2\sigma$, con il massimo scarto, circa $2\sigma$, a $c_z\simeq0.09$.
+ 
+% ------------------------------------------------------------------
+\subsection{Analisi aggiuntiva}
+% ------------------------------------------------------------------
+ 
+\subsubsection{Confronto tra le pendenze dei due laser}
+ 
+Dalla relazione $\delta=\frac{\pi}{\lambda}(n_R-n_S)$ si era previsto, in prima analisi, che per due lunghezze d'onda vicine il potere rotatorio cambiasse poco. Se $n_R-n_S$ fosse indipendente da $\lambda$, il rapporto tra le pendenze dei due laser (la lunghezza $l$ della vaschetta è la stessa e si semplifica) sarebbe $\lambda_{\text{rosso}}/\lambda_{\text{verde}}=670/532\simeq1.26$. Dai fit si ottiene invece
+\begin{equation}
+\frac{|m_{\text{verde}}|}{|m_{\text{rosso}}|}=\frac{5.00\pm0.06}{3.01\pm0.03}=1.66\pm0.03 ,
+\end{equation}
+nettamente incompatibile con 1.26. Il potere rotatorio dello zucchero varia quindi in modo marcato tra 532 nm e 670 nm, e $n_R-n_S$ non è costante in $\lambda$. Il rapporto osservato corrisponde a una dipendenza $|\delta_z|\propto\lambda^{-2.2}$, che è vicina a $1/\lambda^2$ (rapporto atteso $1.59$, a circa $2.8\sigma$ da quello misurato) ed è qualitativamente coerente con l'andamento atteso lontano dalle risonanze, del tipo $\delta\propto1/(\lambda^2-\lambda_0^2)$. Con due sole lunghezze d'onda non è possibile verificare ulteriormente questa forma. Le incertezze sulle lunghezze d'onda nominali dei laser sono state trascurate.
+ 
+\subsubsection{Potere rotatorio specifico e differenza degli indici di rifrazione}
+ 
+Dalle pendenze si ricava $\delta_z=|m|/l$ e quindi $n_R-n_S=\delta_z\lambda/\pi$. L'incertezza su $l$ non è stata inclusa nei singoli punti, per non introdurre una correlazione comune a tutte le misure, ma viene propagata solo a fit concluso:
+\begin{equation}
+\sigma_{\delta_z}=\sqrt{\left(\frac{\sigma_m}{l}\right)^2+\left(\frac{m\,\sigma_l}{l^2}\right)^2},
+\qquad
+\sigma_{n_R-n_S}=\frac{\lambda}{\pi}\,\sigma_{\delta_z}.
+\end{equation}
+Con $l=(\prov{\lcm}\pm\prov{\slcm})$ cm si ottiene:
+ 
+\begin{table}[H]
+\centering
+\begin{tabular}{cccc}
+\toprule
+Laser & $|m|$ [rad] & $\delta_z$ [rad/cm] & $n_R-n_S$ \\
+\midrule
+Verde (532 nm) & $5.00\pm0.06$ &
+$\prov{\num[round-mode=figures,round-precision=2]{\fpeval{\mV/\lcm}}\pm\num[round-mode=figures,round-precision=1]{\fpeval{sqrt((\smV/\lcm)^2+(\mV*\slcm/\lcm^2)^2)}}}$ &
+$\prov{\num[round-mode=figures,round-precision=2]{\fpeval{\mV/\lcm*\lamV/pi}}\pm\num[round-mode=figures,round-precision=1]{\fpeval{sqrt((\smV/\lcm)^2+(\mV*\slcm/\lcm^2)^2)*\lamV/pi}}}$ \\
+Rosso (670 nm) & $3.01\pm0.03$ &
+$\prov{\num[round-mode=figures,round-precision=2]{\fpeval{\mR/\lcm}}\pm\num[round-mode=figures,round-precision=1]{\fpeval{sqrt((\smR/\lcm)^2+(\mR*\slcm/\lcm^2)^2)}}}$ &
+$\prov{\num[round-mode=figures,round-precision=2]{\fpeval{\mR/\lcm*\lamR/pi}}\pm\num[round-mode=figures,round-precision=1]{\fpeval{sqrt((\smR/\lcm)^2+(\mR*\slcm/\lcm^2)^2)*\lamR/pi}}}$ \\
+\bottomrule
+\end{tabular}
+\caption{Potere rotatorio specifico dello zucchero e differenza tra gli indici di rifrazione per polarizzazione circolare destra e sinistra. I valori in rosso dipendono da $l$ e sono calcolati con il valore provvisorio definito nel preambolo (\texttt{\textbackslash lcm}, \texttt{\textbackslash slcm}): vanno aggiornati con la lunghezza misurata, poi si può togliere il rosso.}
+\label{tab:risultati}
+\end{table}
+ 
+Si riporta il modulo di $m$: il segno negativo dipende solo dal verso scelto per misurare l'angolo $B$.
+ 
+\subsubsection{Confronto tra le intercette}
+ 
+Le intercette dei due fit sono $q_{\text{verde}}=0.869\pm0.006$ rad e $q_{\text{rosso}}=0.845\pm0.003$ rad. Esse rappresentano il disallineamento iniziale dei due polarizzatori e ci si aspetterebbe che coincidessero, mentre differiscono di $0.024$ rad, cioè circa $3.5\,\sigma$. La discrepanza è però plausibile, perché per il verde $q$ è un'estrapolazione ed è probabilmente sottostimata dato $\chi^2_{\text{rid}}=3.2$: riscalando l'errore su $q_{\text{verde}}$ per $\sqrt{\chi^2_{\text{rid}}}$ la differenza scende a circa $2\sigma$. Inoltre non è escluso che i polarizzatori abbiano una piccola dipendenza dalla lunghezza d'onda. La quantità fisicamente rilevante è la pendenza, e l'intercetta non influenza il valore di $\delta_z$.
+ 
+% ==================================================================
+\section{Conclusioni}
+% ==================================================================
+ 
+Abbiamo misurato la rotazione del piano di polarizzazione prodotta da soluzioni acquose di zucchero a concentrazioni in massa $c_z$ fino a circa $0.16$, con due laser ($\lambda=532$ nm e $\lambda=670$ nm), determinando per ogni concentrazione la posizione angolare $B$ del minimo di trasmissione con un fit parabolico.
+ 
+L'angolo $B$ varia linearmente con $c_z$, come previsto da $\delta_{\text{tot}}=\delta_z c_z+\delta_0$. Per il laser rosso il fit lineare ha $\chi^2_{\text{rid}}=1.9$ ($p=0.06$) e restituisce $m=-3.01\pm0.03$ rad, $q=0.845\pm0.003$ rad. Per il laser verde si ottiene $m=-5.00\pm0.06$ rad e $q=0.869\pm0.006$ rad, con $\chi^2_{\text{rid}}=3.2$ ($p=0.012$): il modello lineare non è rigettato all'1\% ma lo sarebbe al 5\%, per cui l'accordo è meno soddisfacente, anche in considerazione del fatto che si hanno solo 6 punti, su un intervallo di concentrazioni più ristretto, e che una misura (la 2) è stata esclusa perché il suo fit parabolico non descrive i dati. I residui normalizzati sono compatibili con una gaussiana standard e non mostrano andamenti sistematici evidenti in funzione di $c_z$, ma con così pochi punti il test ha scarsa potenza.
+ 
+Il rapporto tra le pendenze dei due laser, $1.66\pm0.03$, è incompatibile con quello previsto per $n_R-n_S$ costante ($1.26$): il potere rotatorio specifico dello zucchero dipende in modo marcato dalla lunghezza d'onda, con $|\delta_z|\propto\lambda^{-2.2}$, vicino all'andamento $1/\lambda^2$. Dalle pendenze, nota la lunghezza $l$ della vaschetta, si ricavano $\delta_z$ e $n_R-n_S$ riportati in Tab.~\ref{tab:risultati}.
+ 
+Le principali limitazioni sono il $\chi^2$ ridotto superiore a 1 in entrambe le serie, che suggerisce incertezze sottostimate (o una piccola componente sistematica), la mancanza della misura a $c_z=0$ per il laser verde e la differenza di circa $3.5\sigma$ tra le due intercette.
+ 
+\end{document}

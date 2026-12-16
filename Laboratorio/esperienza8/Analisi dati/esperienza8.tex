@@ -1,0 +1,455 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper, left=1.5cm, right=1.5cm, top=2cm, bottom=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+
+% --- Colori: va caricato PRIMA di tikz, circuitikz e tcolorbox ---
+\usepackage[x11names, dvipsnames]{xcolor}
+\definecolor{PoliBlue}{RGB}{0, 45, 114}
+\definecolor{OpticRed}{RGB}{200, 10, 30}
+\definecolor{ForestGreen}{RGB}{34, 139, 34}
+\definecolor{CodeBack}{RGB}{245, 245, 245}
+\definecolor{BoxGray}{RGB}{248, 249, 250}
+
+% --- Matematica, Fisica e Unità di misura ---
+\usepackage{amsmath, amssymb, amsfonts, amsthm}
+\usepackage{mathtools, cancel, bm}
+\usepackage{siunitx}
+\sisetup{
+    output-decimal-marker={,},
+    separate-uncertainty=true,
+    per-mode=symbol,
+    inter-unit-product = \ensuremath{{}\cdot{}}
+}
+
+% --- Layout, Tabelle e Grafica ---
+\usepackage{titling}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{relsize}
+\usepackage{titlesec}
+\usepackage{ragged2e}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{makecell}
+\usepackage{pdflscape}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{circuitikz}
+\usepackage{tikz-3dplot}
+\usepackage[most]{tcolorbox}
+
+
+
+
+
+%-----------------------------------
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\raggedbottom
+\usepackage{placeins}
+%-----------------------------------
+
+\usetikzlibrary{decorations.pathmorphing, arrows.meta, calc}
+
+\setlist[itemize]{itemsep=4pt, parsep=1pt}
+\newtcolorbox{nota}{
+  blanker,
+  before skip=1em,
+  after skip=1em,
+  left=1em,
+  borderline west={1pt}{0pt}{black},
+  fontupper=\itshape,
+  before upper={\noindent\texHf{Nota}:\quad}
+}
+
+% ---- Suggerimenti su cosa dire nella sezione Grafici ----
+\newif\ifhints
+\hintstrue
+\newcommand{\sugg}[1]{%
+  \ifhints
+    \par\vspace{6pt}\noindent
+    \fcolorbox{orange!70!black}{yellow!12}{%
+      \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+        \footnotesize\justifying\noindent\textbf{Da dire:} #1}}%
+    \par\vspace{8pt}%
+  \fi
+}
+
+\setlength{\intextsep}{8pt}
+\setlength{\columnsep}{60pt}
+\setlength{\tabcolsep}{4pt}
+
+% --- Hyperref sempre per ultimo ---
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+
+
+\begin{document}
+
+    \justifying
+
+      \title{\textbf{Misura del potere rotatorio specifico del saccarosio}}
+      \author{Tedeschini Michele \hspace{0.7cm} Stroili Emanuele \hspace{0.7cm} Mirolo Manuele \hspace{0.7cm} Brusini Alessio}
+      \date{11 dicembre2026}
+      \maketitle
+      \newgeometry{left=3cm, right=3cm, top=4cm, bottom=4cm}
+      \onecolumn
+      \tableofcontents
+    \vspace{3cm}
+      \begin{abstract}
+        \centering
+        \large
+        La prova consisteva nel determinare il potere rotatorio del saccarosio (zucchero) utilizzando due laser di lunghezza d'onda diverse
+      \end{abstract}
+
+      \newpage
+    \restoregeometry
+    \twocolumn
+     
+\section{Introduzione}
+il potere rotatorio per una determinata sostanza su cui incide un'onda elettromagnetica è dato da:
+\[
+    \delta = \frac{\phi}{l} = \frac{\pi}{\lambda}\,\bigl(n_R - n_S\bigr)
+\]
+dove:
+\begin{itemize}
+\item $\lambda$ è la lunghezza d'onda dell'onda elettromagnetica inciddente
+\item l è la lunghezza del contenitore attraversato longitudinalmente dall'onda elettromagnetica all'interno del quale il saccarosio viene disciloto in acqua.
+\item \(n_{R}\) e \(n_{S}\) sono gli indici di rifrazione del mezzo per le due componenti polarizzate circolarmente (destrogira e levogira) in cui si scompone l'onda incidente; essi definiscono i rispettivi numeri d'onda \(k_{R}\) e \(k_{S}\) all'interno della sostanza, determinando lo sfasamento tra le due onde che all'uscita si ricombinano in un'onda con piano di polarizzazione ruotato.
+\item $\phi$ rappresenta la fase dell'onda uscente e quindi lo sfasamento rispetto all'onda incidente
+
+
+\end{itemize}
+
+
+\section{Apparto sperimentale}
+
+\noindent L'apparato sperimentale utilizzato è costituito da una sorgente laser il cui fascio è allargato mediante un sistema a due lenti per tre motivi principali:
+\begin{enumerate}
+    \item evitare che il fotodiodo vada in saturazione.
+    \item facilitare l'allineamento tra il fascio e la finestra del fotodiodo;
+    \item ridurre la sensibilità alle deviazioni del fascio: aggiungendo zucchero all'acqua varia l'indice di rifrazione della soluzione e, per la legge di Snell su eventuali interfacce non perfettamente ortogonali, i raggi potrebbero spostarsi in punti diversi del rivelatore; un fascio largo attenua questo problema.
+\end{enumerate}
+
+
+
+\noindent L'apparato sperimentale è composto dai seguenti elementi, disposti lungo il cammino ottico:
+
+\begin{itemize}
+  \item Fascio laser allargato (tramite 2 lenti);
+  \item Primo polarizzatore (tenuto fisso);
+  \item Vaschetta contenente acqua e zucchero;
+  \item Secondo polarizzatore (analizzatore rotante);
+  \item Fotodiodo.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[>=Stealth, scale=0.60]
+        % ---------- Banco ottico ----------
+        \draw[very thick, black!70] (-7.0, -1.45) -- (5.5, -1.45);
+        \draw[thick, black!50] (-7.0, -1.55) -- (5.5, -1.55);
+        \node[below, font=\scriptsize] at (-0.8, -1.62) {banco ottico};
+
+        % ---------- Laser (verde 532 nm / rosso 670 nm) ----------
+        \draw[thick, fill=gray!20, rounded corners=2pt] (-6.8, -0.25) rectangle (-5.4, 0.25);
+        \draw[thick] (-6.1, -0.25) -- (-6.1, -1.45);
+        \node[above, align=center, font=\scriptsize] at (-6.1, 0.35) {laser\\(\SI{532}{\nano\meter} / \SI{670}{\nano\meter})};
+
+        % ---------- Sistema di due lenti (espansore di fascio) ----------
+        \draw[thick, fill=cyan!20] (-4.3, 0) ellipse (0.10 and 0.58);
+        \draw[thick] (-4.3, -0.58) -- (-4.3, -1.45);
+        \node[above, font=\scriptsize] at (-4.3, 0.64) {$f_1$};
+
+        \draw[thick, fill=cyan!20] (-2.7, 0) ellipse (0.12 and 0.75);
+        \draw[thick] (-2.7, -0.75) -- (-2.7, -1.45);
+        \node[above, font=\scriptsize] at (-2.7, 0.80) {$f_2$};
+
+        \draw[<->, thin, black!75] (-4.3, -1.15) -- (-2.7, -1.15)
+            node[midway, above=1pt, font=\scriptsize] {$f_1 + f_2$};
+
+        % ---------- Fascio laser allargato ----------
+        \fill[OpticRed!10] (-2.7, -0.35) rectangle (4.75, 0.35);
+        \draw[OpticRed, thick] (-5.4, 0.05) -- (-4.3, 0.05) -- (-3.75, 0) -- (-2.7, -0.35) -- (4.75, -0.35);
+        \draw[OpticRed, thick] (-5.4, -0.05) -- (-4.3, -0.05) -- (-3.75, 0) -- (-2.7, 0.35) -- (4.75, 0.35);
+        \draw[OpticRed, thin, ->] (-2.7, 0) -- (-1.9, 0);
+        \draw[OpticRed, thin, ->] (2.6, 0) -- (3.2, 0);
+        \draw[OpticRed, thin, ->] (3.9, 0) -- (4.5, 0);
+
+        % ---------- Primo polarizzatore (fisso) ----------
+        \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (-1.4, 0) ellipse (0.15 and 0.68);
+        \draw[thick] (-1.4, -0.68) -- (-1.4, -1.45);
+        \draw[->, thick, black!80] (-1.4, -0.45) -- (-1.4, 0.45);
+        \node[above, align=center, font=\scriptsize] at (-1.4, 0.76) {polarizzatore\\(fisso)};
+
+        % ---------- Vaschetta con acqua e zucchero (lunghezza l) ----------
+        \fill[cyan!14] (-0.1, -0.48) rectangle (2.5, 0.44);
+        \draw[cyan!70!blue, thick] (-0.1, 0.44) -- (2.5, 0.44); % pelo dell'acqua appena sopra il fascio
+        \draw[thick, PoliBlue] (-0.1, -0.48) rectangle (2.5, 0.65);
+        \draw[thick] (0.3, -0.48) -- (0.3, -1.45);
+        \draw[thick] (2.1, -0.48) -- (2.1, -1.45);
+        \node[above, align=center, font=\scriptsize] at (1.2, 0.72) {vaschetta\\(acqua + zucchero)};
+
+        % Quota lunghezza l della vaschetta
+        \draw[<->, thick, black!80] (-0.1, -0.82) -- (2.5, -0.82)
+            node[midway, fill=white, inner sep=1.5pt, font=\scriptsize] {$l$};
+
+        % ---------- Secondo polarizzatore (analizzatore rotante) ----------
+        \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (3.6, 0) ellipse (0.15 and 0.68);
+        \draw[thick] (3.6, -0.68) -- (3.6, -1.45);
+        \draw[->, thick, black!80] (3.44, -0.38) -- (3.76, 0.38);
+        % Freccia curva indicante la rotazione dell'analizzatore
+        \draw[->, thin, black!75] (3.85, 0.48) arc[start angle=30, end angle=110, radius=0.45];
+        \node[above, align=center, font=\scriptsize] at (3.6, 0.76) {analizzatore\\(rotante)};
+
+        % ---------- Fotodiodo e voltmetro ----------
+        \draw[thick] (5.0, -0.32) -- (5.0, -1.45);
+        \draw[thick, fill=gray!20] (4.75, -0.32) rectangle (5.25, 0.32);
+        \fill[PoliBlue!80] (4.75, -0.22) rectangle (4.82, 0.22);
+        \node[above, font=\scriptsize] at (5.0, 0.40) {fotodiodo};
+
+        \draw[thick] (5.25, 0) .. controls (5.8, 0) and (5.95, -0.25) .. (5.95, -0.55);
+        \draw[thick, fill=white] (5.95, -0.85) circle (0.30) node {\small $V$};
+        \node[below, font=\scriptsize] at (6.25, -1.20) {voltmetro};
+    \end{tikzpicture}
+    \caption{Schema dell'apparato sperimentale per la misura del potere rotatorio dello zucchero.}
+\end{figure}
+
+\section{Procedimento di misura}
+Per eseguire la misura per prima cosa  è stata riempita la vaschetta dell'acqua, dopodichè è statat fatta una prima aggiunta di zucchero: aggiungendo zucchero alla soluzione il voltaggio misurato dal fotodiodo subisce una traslazione orrizzontale dei propri valori. Per quantificare tale traslazione ci si concentra sui valori minimi del voltaggio poichè nonostante il fascio ingrandito il fotodiodo va comunque in saturazione per un certo valore di voltaggio e i massimi non sono dunque misurabili. Per individuare correttamnte il valore minimo del voltaggio si è utilizzato il polarizzatore posto davanti al fotodiodo ruotandolo fino a individuare il minimo voltaggio, succesivamente sono stati miurati altri 4 valori (tutti reciprocamente distanziati di 5 gradi) per poter eseguire un fit a parabola ed estrapolare in modo più preciso il minimo.La funzione di fit utilizzata su ciascuna parabola è data da:
+\[
+y=A(x-B)^2C
+\] 
+Il parametro di questo fit a cui siamo interessati è B che rappresenta il punto di minimo in corrispondenza del quale si ha il valore minimo del voltaggio. A ogni aggiunta dello zucchero il valore del parametro B cambia, B è dunque una grandezza che ha una determinata dipendenza dalla comcentrazione della soluzione posto $B_0$ il valore di B quando nella soluzione non è presente zucchero allora si ha che:
+\[
+B(C_z)=B_0-\Phi(C_z)
+\]
+dove lo sfasamento $\Phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni con la sua definzione, nel modo seguente:
+\[
+\Phi=lC_z\delta_z
+\]
+Da cui è possibile ricavare il potere rotatorio specfico dello zucchero $\delta_z$ dal grafico che si ottiene mettendo a confronto B con le diverse concentrazioni.
+\[
+B(C_z)=B_0-C_z\delta-zl
+\]
+Determinando il coefficiente angolare di questa retta si ricava $\delta_z$.Un'altra accortezza apportata durante il procedimento di misura consiste nella misurazione delle quantità di zucchero immesse in soluzione: innanzitutto ad ogni aggiunta ci si è accertati che lo zucchero immesso fosse completamente sciolto, dopodichè
+si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da cui esso è stato prelevato ogni volta e, dopo ogni prelievo, si è ripesata la massa residua ($M_i$): la massa sciolta dunque è $m_{z,i} = M_0 - M_i$. Si è adottato questo metodo per evitare una correlazione di errori che si avrebbe avuto tra tutte le misure se si avesse pesato sepratamente ogni volta la quantità di zucchero da aggiungere. In questo modo le misure hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta alla misura iniziale $M_0$, che risulta trascurabile).
+\section{Analisi dati}
+
+
+
+\subsection{laser rosso}
+
+
+ \newpage
+ \onecolumn
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\textwidth]{Immagini/rosso/rosso_minimi.pdf}
+\caption{Fit parabolici per il laser rosso (10 concentrazioni).}
+\label{fig:min_rosso}
+\end{figure}
+
+\twocolumn
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.50\textwidth]{Immagini/rosso/rosso_fit_lineare.png}
+\caption{Fit lineare di $B$ in funzione di $c_z$ per il laser rosso.}
+\label{fig:rosso_fit}
+\end{figure}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$m$ & $-3,01 \pm 0,03 \ \text{rad}$ & [-] \\
+\hline
+$q$ & $0,845 \pm 0,003 \ \text{rad}$ & [-] \\
+\hline
+$\chi^2_{\text{red}}$ & $1,9$ & \\
+\hline
+$p$ & $6,2 \times 10^{-2}$ & \\
+\hline
+\end{tabular}
+\caption{Parametri del fit lineare di $B$ in funzione di $c_z$ per il laser rosso ($\text{ndf} = 8$).}
+\end{table}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.50\textwidth]{Immagini/rosso/rosso_hist.png}
+\caption{Istogramma dei residui normalizzati.}
+\label{fig:rosso_hist}
+\end{figure}
+
+% 2. Tabella istogramma residui normalizzati (Laser rosso)
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$\text{const}$ & $5 \pm 2$ & [-] \\
+\hline
+$\mu$ (fit) & $-0,5 \pm 0,3$ & [si] \\
+\hline
+$\sigma$ (fit) & $0,8 \pm 0,3$ & [si] \\
+\hline
+$\chi^2_{\text{red}}$ & $2,0$ & \\
+\hline
+$p$ & $1,6 \times 10^{-1}$ & \\
+\hline
+Media dei residui & $0,0 \pm 0,4$ & [si] \\
+\hline
+Scarto quadratico medio & $1,2 \pm 0,3$ & [si] \\
+\hline
+\end{tabular}
+\caption{Parametri del fit gaussiano, media e scarto quadratico medio dei residui normalizzati per il laser rosso ($N = 10$, $\text{ndf} = 1$).}
+\end{table}
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.50\textwidth]{Immagini/rosso/rosso_residui.png}
+\caption{Residui in funzione di $c_z$.}
+\label{fig:rosso_res}
+\caption{residui del fit lineare per il laser rosso.}
+\end{figure}
+
+% 3. Tabella fit lineare dei residui in funzione di c_z (Laser rosso)
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$m$ & $(0,0 \pm 3,0) \times 10^{-2} \ \text{rad}$ & [si] \\
+\hline
+$q$ & $(0,0 \pm 2,9) \times 10^{-3} \ \text{rad}$ & [si] \\
+\hline
+$\chi^2_{\text{red}}$ & $1,9$ & \\
+\hline
+$p$ & $6,2 \times 10^{-2}$ & \\
+\hline
+\end{tabular}
+\caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser rosso ($\text{ndf} = 8$).}
+\end{table}
+
+
+
+\subsection{laser verde}
+
+\newpage
+\twocolumn
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{Immagini/verde/verde_minimi.pdf}
+\caption{Fit parabolici per il laser verde (7 concentrazioni).}
+\label{fig:min_verde}
+\end{figure}
+
+\twocolumn
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth,height=0.82\textheight,keepaspectratio]{Immagini/verde/verde_fit_lineare.png}
+\caption{Fit lineare di $B$ in funzione di $c_z$ per il laser verde.}
+\label{fig:verde_fit}
+\end{figure}
+
+
+% 1. Tabella fit lineare B vs c_z (Laser verde)
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$m$ & $-5,00 \pm 0,06 \ \text{rad}$ & [-] \\
+\hline
+$q$ & $0,869 \pm 0,006 \ \text{rad}$ & [-] \\
+\hline
+$\chi^2_{\text{red}}$ & $3,2$ & \\
+\hline
+$p$ & $1,2 \times 10^{-2}$ & \\
+\hline
+\end{tabular}
+\caption{Parametri del fit lineare di $B$ in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
+\end{table}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.50\textwidth]{Immagini/verde/verde_hist.png}
+\caption{Istogramma dei residui normalizzati.}
+\label{fig:verde_hist}
+\end{figure}
+   
+% 2. Tabella istogramma residui normalizzati (Laser verde)
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$\text{const}$ & $2 \pm 1$ & [-] \\
+\hline
+$\mu$ (fit) & $-0,7 \pm 2,2$ & [si] \\
+\hline
+$\sigma$ (fit) & $1,8 \pm 2,3$ & [si] \\
+\hline
+Media dei residui & $-0,5 \pm 0,5$ & [si] \\
+\hline
+Scarto quadratico medio & $1,1 \pm 0,4$ & [si] \\
+\hline
+\end{tabular}
+\caption{Parametri del fit gaussiano, media e scarto quadratico medio dei residui normalizzati per il laser verde ($N = 6$, $\text{ndf} = 0$).}
+\end{table}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.50\textwidth]{Immagini/verde/verde_residui.png}
+\caption{Residui in funzione di $c_z$.}
+\label{fig:verde_res}
+\end{figure}
+
+
+% 3. Tabella fit lineare dei residui in funzione di c_z (Laser verde)
+\begin{table}[h!]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Parametro} & \textbf{Valore} & \textbf{Compatibilità} \\
+\hline
+$m$ & $(0,0 \pm 6,3) \times 10^{-2} \ \text{rad}$ & [si] \\
+\hline
+$q$ & $(0,0 \pm 6,3) \times 10^{-3} \ \text{rad}$ & [si] \\
+\hline
+$\chi^2_{\text{red}}$ & $3,2$ & \\
+\hline
+$p$ & $1,2 \times 10^{-2}$ & \\
+\hline
+\end{tabular}
+\caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
+\end{table}
+
+\section{Conclusione}
+    \end{document}
