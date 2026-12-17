@@ -249,19 +249,19 @@ Determinando il coefficiente angolare di questa retta si ricava $\delta_z$.Un'al
 si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da cui esso è stato prelevato ogni volta e, dopo ogni prelievo, si è ripesata la massa residua ($M_i$): la massa sciolta dunque è $m_{z,i} = M_0 - M_i$. Si è adottato questo metodo per evitare una correlazione di errori che si avrebbe avuto tra tutte le misure se si avesse pesato sepratamente ogni volta la quantità di zucchero da aggiungere. In questo modo le misure hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta alla misura iniziale $M_0$, che risulta trascurabile).
 \section{Analisi dati}
 
-
+\newpage
+\onecolumn
 
 \subsection{laser rosso}
 
-
- \newpage
- \onecolumn
 \begin{figure}[H]
 \centering
 \includegraphics[width=1.00\textwidth]{Immagini/rosso/rosso_minimi.pdf}
 \caption{Fit parabolici per il laser rosso (10 concentrazioni).}
 \label{fig:min_rosso}
 \end{figure}
+
+Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a aparbola come descritto in prcedenza. Dai grafici è possibile notare che i dati presi fittano bene le parabole in ciascuno dei 10 casi, ciò è evidente guardando il valore del $\chi^2$ che risulta essere sempre un valore compreso tra 0 e 1: in virtù di questa considerazione si può constatatare che gli errori associati alla lettura del voltaggio sono sovrastimati. 
 
 \twocolumn
 \begin{figure}[H]
@@ -288,7 +288,10 @@ $p$ & $6,2 \times 10^{-2}$ & \\
 \end{tabular}
 \caption{Parametri del fit lineare di $B$ in funzione di $c_z$ per il laser rosso ($\text{ndf} = 8$).}
 \end{table}
+ 
 
+\noindent L'andamento dei minimi in funzione della concentrazione $B(C_z)$ segue quello lineare che ci si aspettava. Il valore dell'intercetta rappresenta il valore $B_0$ in corrispondenza del quale si ha il voltaggio minimo quando nella soluzione non è presente zucchero
+mentre dal coefficiente angolare $m$ si ricava il potere rptatorio $\delta_z$. Un valore negativo di $m$ sta ad indicare una decrescita dei minimi e quindi la rotazione del piano di polarizzazione cdell'onda che attraversa la soluzione.  
 
 \begin{figure}[H]
 \centering
@@ -352,18 +355,24 @@ $p$ & $6,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser rosso ($\text{ndf} = 8$).}
 \end{table}
 
+\noindent Per residui in quest'ultimo grafico intendiamo la differenza ,in valore assoluto, tra tra il valore assunto dal minimo B con e il valore assunto dalla retta fittata per uno specifico valore di concnetrazione. La compatibilità entro $1\sigma$ di questa differenza è riscontrata per 7 dei 10 valori, se considerassimo invece una compatibilità entro $3s\sigma$ i residui sarebbero tutti compatibili con 0.
 
-
-\subsection{laser verde}
 
 \newpage
-\twocolumn
+\onecolumn
+\subsection{laser verde}
+
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.90\textwidth]{Immagini/verde/verde_minimi.pdf}
 \caption{Fit parabolici per il laser verde (7 concentrazioni).}
 \label{fig:min_verde}
 \end{figure}
+
+
+Per la  misura col laser verde la concnetrazione è stata fatta varaiare aggiungendo acqua alla soluzione piuttosto che zucchero, questo per evitare di saturare la soluzione e avere dei residui di zucchero che inciderebbero su una misura che risulterebbe distorta. Come in precedenza, i valori presi fittano adeguatamente le parabole per la totalità dei casi tranne che per la seconda misura dove risulta $\chi^2/ndf=13,5$. A causa di ciò Il minimo estrapolato da questo fit non è stato preso in cosiderazione per l'analisi succesiva.  
+
 
 \twocolumn
 
