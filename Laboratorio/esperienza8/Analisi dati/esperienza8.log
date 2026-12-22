@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2026.1.30)  22 DEC 2026 09:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2026.1.30)  22 DEC 2026 10:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1239,148 +1239,155 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
  [2
 
 
+] (./esperienza8.toc)
+\tf@toc=\write6
+\openout6 = `esperienza8.toc'.
+
+
+[3
+
+
 ]
-Overfull \hbox (40.36734pt too wide) in paragraph at lines 227--228
+Overfull \hbox (40.36734pt too wide) in paragraph at lines 229--230
  [][] 
  []
 
 
-Underfull \hbox (badness 1178) in paragraph at lines 239--241
+Underfull \hbox (badness 1178) in paragraph at lines 241--243
 \T1/cmr/m/n/10 dove lo sfa-sa-men-to $\OT1/cmr/m/n/10 ^^H$ \T1/cmr/m/n/10 è esp
 ri-mi-bi-le, com-bi-nan-
  []
 
 
-Underfull \hbox (badness 1270) in paragraph at lines 239--241
+Underfull \hbox (badness 1270) in paragraph at lines 241--243
 \T1/cmr/m/n/10 do l'e-spres-sio-ne del po-te-re ro-ta-to-rio to-ta-le con
  []
 
-[3
+[4
 
-
-] [4
+] [5
 
 ]
-<Immagini/rosso/rosso_minimi.pdf, id=115, 569.12625pt x 617.30624pt>
+<Immagini/rosso/rosso_minimi.pdf, id=119, 569.12625pt x 617.30624pt>
 File: Immagini/rosso/rosso_minimi.pdf Graphic file (type pdf)
 <use Immagini/rosso/rosso_minimi.pdf>
-Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 25
-9.
+Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 26
+1.
 (pdftex.def)             Requested size: 512.14963pt x 555.56107pt.
- [5
+ [6
 
  <./Immagini/rosso/rosso_minimi.pdf>]
-<Immagini/rosso/rosso_fit_lineare.png, id=165, 798.985pt x 574.145pt>
+<Immagini/rosso/rosso_fit_lineare.png, id=169, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_fit_lineare.png Graphic file (type png)
 <use Immagini/rosso/rosso_fit_lineare.png>
 Package pdftex.def Info: Immagini/rosso/rosso_fit_lineare.png  used on input li
-ne 269.
+ne 271.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 269--270
+Overfull \hbox (30.0pt too wide) in paragraph at lines 271--272
  [][] 
  []
 
 
-Overfull \hbox (0.99785pt too wide) in paragraph at lines 276--289
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 278--291
  [][] 
  []
 
-<Immagini/rosso/rosso_hist.png, id=166, 798.985pt x 574.145pt>
+<Immagini/rosso/rosso_hist.png, id=170, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_hist.png Graphic file (type png)
 <use Immagini/rosso/rosso_hist.png>
-Package pdftex.def Info: Immagini/rosso/rosso_hist.png  used on input line 298.
+Package pdftex.def Info: Immagini/rosso/rosso_hist.png  used on input line 300.
 
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 298--299
+Overfull \hbox (30.0pt too wide) in paragraph at lines 300--301
  [][] 
  []
 
 
-Overfull \hbox (24.69043pt too wide) in paragraph at lines 306--325
+Overfull \hbox (24.69043pt too wide) in paragraph at lines 308--327
  [][] 
  []
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-<Immagini/rosso/rosso_residui.png, id=167, 798.985pt x 574.145pt>
+<Immagini/rosso/rosso_residui.png, id=171, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_residui.png Graphic file (type png)
 <use Immagini/rosso/rosso_residui.png>
 Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 3
-33.
+35.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 333--334
+Overfull \hbox (30.0pt too wide) in paragraph at lines 335--336
  [][] 
  []
 
 
-Overfull \hbox (21.7339pt too wide) in paragraph at lines 342--355
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 344--357
  [][] 
  []
 
-[6
+[7
 
  <./Immagini/rosso/rosso_fit_lineare.png> <./Immagini/rosso/rosso_hist.png> <./
 Immagini/rosso/rosso_residui.png>]
-<Immagini/verde/verde_minimi.pdf, id=179, 569.12625pt x 617.30624pt>
+<Immagini/verde/verde_minimi.pdf, id=184, 569.12625pt x 617.30624pt>
 File: Immagini/verde/verde_minimi.pdf Graphic file (type pdf)
 <use Immagini/verde/verde_minimi.pdf>
-Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 36
-8.
+Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 37
+0.
 (pdftex.def)             Requested size: 460.93153pt x 499.97765pt.
- [7
+ [8
 
  <./Immagini/verde/verde_minimi.pdf>]
-<Immagini/verde/verde_fit_lineare.png, id=230, 798.985pt x 574.145pt>
+<Immagini/verde/verde_fit_lineare.png, id=234, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_fit_lineare.png Graphic file (type png)
 <use Immagini/verde/verde_fit_lineare.png>
 Package pdftex.def Info: Immagini/verde/verde_fit_lineare.png  used on input li
-ne 381.
+ne 383.
 (pdftex.def)             Requested size: 226.06723pt x 162.45032pt.
 
-Overfull \hbox (0.99785pt too wide) in paragraph at lines 390--403
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 392--405
  [][] 
  []
 
-<Immagini/verde/verde_hist.png, id=231, 798.985pt x 574.145pt>
+<Immagini/verde/verde_hist.png, id=235, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_hist.png Graphic file (type png)
 <use Immagini/verde/verde_hist.png>
-Package pdftex.def Info: Immagini/verde/verde_hist.png  used on input line 409.
+Package pdftex.def Info: Immagini/verde/verde_hist.png  used on input line 411.
 
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 409--410
+Overfull \hbox (30.0pt too wide) in paragraph at lines 411--412
  [][] 
  []
 
 
-Overfull \hbox (24.69043pt too wide) in paragraph at lines 417--432
+Overfull \hbox (24.69043pt too wide) in paragraph at lines 419--434
  [][] 
  []
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-<Immagini/verde/verde_residui.png, id=232, 798.985pt x 574.145pt>
+<Immagini/verde/verde_residui.png, id=236, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_residui.png Graphic file (type png)
 <use Immagini/verde/verde_residui.png>
 Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 4
-38.
+40.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 438--439
+Overfull \hbox (30.0pt too wide) in paragraph at lines 440--441
  [][] 
  []
 
 
-Overfull \hbox (21.7339pt too wide) in paragraph at lines 447--460
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 449--462
  [][] 
  []
 
-[8
+[9
 
  <./Immagini/verde/verde_fit_lineare.png> <./Immagini/verde/verde_hist.png> <./
 Immagini/verde/verde_residui.png>] (./esperienza8.aux)
@@ -1388,8 +1395,8 @@ Package rerunfilecheck Info: File `esperienza8.out' has not changed.
 (rerunfilecheck)             Checksum: E8F8D62AA88E658721803771C01D7F6B;842.
  ) 
 Here is how much of TeX's memory you used:
- 51054 strings out of 478287
- 1197182 string characters out of 5849289
+ 51057 strings out of 478287
+ 1197220 string characters out of 5849289
  1749635 words of memory out of 5000000
  68520 multiletter control sequences out of 15000+600000
  493172 words of font info for 94 fonts, out of 8000000 for 9000
@@ -1411,10 +1418,10 @@ super/sfbx1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb><
 ts/type1/public/cm-super/sfbx1728.pfb></usr/share/texmf/fonts/type1/public/cm-s
 uper/sfrm0700.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></
 usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on esperienza8.pdf (8 pages, 491294 bytes).
+Output written on esperienza8.pdf (9 pages, 488276 bytes).
 PDF statistics:
- 327 PDF objects out of 1000 (max. 8388607)
- 198 compressed objects within 2 object streams
- 34 named destinations out of 1000 (max. 500000)
+ 332 PDF objects out of 1000 (max. 8388607)
+ 201 compressed objects within 3 object streams
+ 35 named destinations out of 1000 (max. 500000)
  253 words of extra memory for PDF output out of 10000 (max. 10000000)
 
