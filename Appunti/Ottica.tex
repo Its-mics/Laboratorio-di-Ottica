@@ -777,7 +777,7 @@ Definendo il \textbf{Vettore di Poynting} come $\vec{S} = \frac{1}{\mu_0} (\vec{
 \end{equation}
 Definiamo infine l'\textbf{Irradianza} di un'onda come la media temporale del modulo del vettore di Poynting:
 \begin{equation}
-    I = \langle |\vec{S}| \rangle = \frac{1}{\mu_0} \langle |\vec{E} \times \vec{B}| \rangle = \frac{1}{\mu_0 c} \langle |E_0|^2 \rangle
+    I = \langle |\vec{S}| \rangle = \frac{1}{\mu_0} \langle |\vec{E} \times \vec{B}| \rangle = \frac{1}{\mu_0 c} \langle |E|^2 \rangle
 \end{equation}
 Se considero un'onda piana monocromatica:
 \begin{equation}
@@ -867,7 +867,7 @@ La funzione di \textbf{Fit 1} dovrà avere una forma del tipo:
     f(x) = \frac{A}{(x-B)^2} + C
 \end{equation}
 con $A, B, C$ parametri da stimare.
-In particolare: $A \ne 0$. Il parametro $B$ stima lo shift spaziale residuo: a fit concluso, per verificare che sia compatibile con 0, dovremo confrontarlo \textbf{considerando finalmente gli errori comuni} $\sigma_{x_0}$ e $\sigma_{D/2}$. Anche l'offset di tensione $C$ deve risultare compatibile con 0 ($C \pm \sigma_C \simeq 0$).
+In particolare: $A \ne 0$. Il parametro $B$ stima lo shift spaziale residuo: a fit concluso, per verificare che sia compatibile con 0, dovremo confrontarlo \textbf{considerando finalmente gli errori comuni} $\sigma_{x_0}$ e $\sigma_{D/2}$. Anche l'offset di tensione $C$ deve risultare compatibile con 0 ($C \pm 2\sigma_C \simeq 0$).
 
 Se le misure saranno state prese abbastanza bene, l'errore su C dovrebbe essere confrontabile con gli errori della tensione ($\sigma_V = \sqrt{\sigma_{lett}^2 + \sigma_{fondo}^2}$, anche se in realtà dovrebbe essere un po' più piccolo) e il valore $C \pm 2\sigma_C$ dovrebbe risultare compatibile con $0$.
 Anche il parametro B dovrebbe essere compatibile con $0$, ma in questo caso la compatibilità andrà verificata tenendo conto della stima $B \pm \sigma_{B} \pm \sigma_{x_0} \pm \sigma_{D/2} \pm \sigma_{1\text{mm}}$.
@@ -894,7 +894,7 @@ Per un'analisi completa e corretta, la relazione di laboratorio dovrà presentar
         ]
         \addplot[domain=1.2:5.5, samples=100, thick, PoliBlue] {3/(x-1)^2 + 1};
         \draw[dashed, red, thick] (0, 1) -- (5.5, 1) node[right, black] {$C$};
-        \draw[dashed, red, thick] (1, 0) -- (1, 5.5) node[above, black] {$B$};
+        \draw[dashed, red, thick] (1, 0) -- (1, 5) node[above, black] {$B$};
         \end{axis}
     \end{tikzpicture}
     \caption{Curva di tensione e Asintoti.}
@@ -2206,7 +2206,7 @@ Nel caso in cui il campo elettrico non sia statico ma oscillante, l'elettrone si
 \end{equation}
 dove:
 \begin{itemize}
-    \item $\gamma$ è la costante di smorzamento (dispersiva);
+    \item $\gamma$ è la costante di smorzamento (dissipativa);
     \item $m \gamma \frac{d\mathbf{r}}{dt}$ è la forza viscosa proporzionale alla velocità dell'elettrone;
     \item $\omega_0 = \sqrt{\frac{k}{m}}$ è la frequenza di risonanza naturale dell'oscillatore.
 \end{itemize}
@@ -3140,7 +3140,7 @@ Ricordando che $\cos^2 i = 1 - \sin^2 i$, otteniamo:
 \end{equation}
 Utilizzando l'indice di rifrazione dell'acqua ($n_{\text{acqua}} \simeq 1.33$), calcoliamo i valori numerici:
 \[
-    sin(i) \simeq 0.86xw \implies i \simeq 59.6^\circ \quad \text{ed} \quad r \simeq 40^\circ
+    sin(i) \simeq 0.86 \implies i \simeq 59.6^\circ \quad \text{ed} \quad r \simeq 40^\circ
 \]
 Inserendo questi valori, la deviazione minima è:
 \begin{equation}
@@ -3799,7 +3799,7 @@ I dati acquisiti in laboratorio descriveranno una curva che interpoleremo (in ra
 \end{equation}
 Analizziamo il significato fisico dei tre parametri di fit:
 \begin{itemize}
-    \item $\mathbf{A}$: Rappresenta l'intensità massima trasmessa ($I_{\text{max}}$).
+    \item $\mathbf{A}$: Rappresenta $I_{\text{max}} - I_{\text{min}}$.
     \item $\mathbf{C}$: È un angolo di fase (correzione dello zero). L'angolo "zero" letto sulla scala graduata potrebbe non coincidere con il perfetto allineamento degli assi dei due polarizzatori. Il parametro $C$ trasla la funzione per compensare questo disallineamento e dipenderà fortemente da come viene inizializzato il fit.
     \item $\mathbf{B}$: Rappresenta il termine di fondo, ovvero la luce residua misurata nei punti di minimo della curva.
 \end{itemize}
@@ -4466,9 +4466,9 @@ Se facciamo incidere un raggio di luce polarizzato linearmente a $45^\circ$ su u
         % Rombo di Fresnel
         \filldraw[fill=PoliBlue!8, draw=PoliBlue, thick] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
 
-        % Angoli di 54° (vertice in alto a sx e vertice in basso a dx)
-        \pic[draw, angle radius=0.46cm, angle eccentricity=1.48, "$54^\circ$" {font=\scriptsize}] {angle = BL--TL--TR};
-        \pic[draw, angle radius=0.46cm, angle eccentricity=1.48, "$54^\circ$" {font=\scriptsize}] {angle = TR--BR--BL};
+        % Angoli di 52° (vertice in alto a sx e vertice in basso a dx)
+        \pic[draw, angle radius=0.46cm, angle eccentricity=1.48, "$52^\circ$" {font=\scriptsize}] {angle = BL--TL--TR};
+        \pic[draw, angle radius=0.46cm, angle eccentricity=1.48, "$52^\circ$" {font=\scriptsize}] {angle = TR--BR--BL};
 
         % Raggio luminoso (ingresso, 2 riflessioni totali interne, uscita)
         \draw[OpticRed, thick, ->] (-0.7, 1.8) -- (Pin);
@@ -5321,7 +5321,7 @@ Facciamo poi incidere questo fascio allargato su una fenditura regolabile median
 
 L'apparato è montato su un banco ottico (binario) a un lato della stanza; sul lato opposto è disposto un binario ortogonale dotato di scala graduata e di un fotodiodo. Poiché l'allargamento del fascio produce una distribuzione spaziale di intensità sullo schermo, la finestra del fotodiodo viene coperta parzialmente con del nastro adesivo lasciando una sottile fessura verticale: in questo modo si campiona puntualmente l'intensità su minimi e massimi (mentre una fessura ampia orizzontalmente medierebbe l'intensità su un intervallo esteso, appiattendo le oscillazioni). Poiché i due laser hanno intensità diverse, può essere necessario aggiungere o togliere nastro (o regolare l'attenuazione) quando si cambia sorgente.
 
-La fenditura viene regolata in modo che la parte significativa della figura di diffrazione copra un intervallo di circa $2\text{--}\SI{3}{\centi\meter}$.
+La fenditura viene regolata in modo che la parte significativa della figura di diffrazione copra un intervallo che vada da circa $\SI{-3}{\centi\meter}$ a $\SI{3}{\centi\meter}$.
 
 \begin{figure}[H]
     \centering
@@ -5364,7 +5364,7 @@ La fenditura viene regolata in modo che la parte significativa della figura di d
                 node[pos=0.76, above=2pt, font=\scriptsize] {intervallo di misura ($\sim \SI{3}{\centi\meter}$)};
         \end{axis}
     \end{tikzpicture}
-    \caption{Andamento della figura di diffrazione sull'intervallo di scansione di circa $2\text{--}\SI{3}{\centi\meter}$ lungo la scala graduata del fotodiodo.}
+    \caption{Andamento della figura di diffrazione sull'intervallo di scansione lungo la scala graduata del fotodiodo.}
 \end{figure}
 
 Il binario di raccolta è dotato di una manovella laterale che sposta il supporto del fotodiodo lungo una scala graduata millimetrica. Su un'escursione che va da $\SI{-3}{\centi\meter}$ a $\SI{3}{\centi\meter}$ si acquisiscono complessivamente $120$ misure ($60$ misure del segnale e $60$ misure del fondo in corrispondenza di ciascuna posizione).
@@ -5928,7 +5928,7 @@ Nella figura di intensità distinguiamo il massimo centrale in $y_0 = 0$, i mass
 
 
 In questa esperienza sarà necessario acquisire un numero maggiore di misure rispetto all'esperienza precedente: all'interno del picco centrale di diffrazione compaiono infatti più picchi di interferenza (ad esempio 3 picchi nel lobo principale), che altrimenti verrebbero campionati in modo troppo grossolano.
-Per allargare adeguatamente la figura si utilizza nuovamente il sistema a due lenti (espansore di fascio), che però riduce l'intensità incidente sul fotodiodo; inoltre, scegliendo una separazione $2d$ piccola la figura di interferenza si allarga (ad esempio da $-40$ a $+\SI{40}{\milli\meter}$), ma lo svantaggio è che l'energia viene distribuita su più picchi rendendo ciascun massimo meno intenso. Nella relazione confronteremo i valori ricavati sia per la larghezza $2a$ della singola fenditura sia per la separazione $2d$ tra le due fenditure.
+Per allargare adeguatamente la figura si utilizza nuovamente il sistema a due lenti (espansore di fascio), che però riduce l'intensità incidente sul fotodiodo; inoltre, scegliendo una separazione $2d$ piccola la figura di interferenza si allarga (ad esempio da $-40$ a $+\SI{40}{\milli\meter}$), ma lo svantaggio è che l'energia viene distribuita su un'area più estesa,rendendo ciascun massimo meno intenso. Nella relazione confronteremo i valori ricavati sia per la larghezza $2a$ della singola fenditura sia per la separazione $2d$ tra le due fenditure.
 
 La funzione di fit per i dati di questa esperienza è:
 \begin{equation*}
@@ -6404,7 +6404,7 @@ La condizione di interferenza costruttiva $\frac{y H}{x} = \frac{y \cdot 2h}{D +
 
 Questo dispositivo produce quindi una figura di interferenza analoga a quella di Young; operativamente, quando si fa incidere sul biprisma un intero fascio di luce, le due metà deviano il fascio verso l'asse sovrapponendolo e restringendolo, creando le frange di interferenza nella regione centrale del fascio rifratto.
 
-\section{Rivestimento antiriflesso}
+\section{Specchio antiriflesso}
 
 Consideriamo una lente (o lamina) di spessore $h$ e indice di rifrazione $n$, e supponiamo di far incidere su di essa un'onda elettromagnetica a un piccolo angolo $\theta$. Una parte dell'onda incidente $E_0$ viene riflessa dalla prima superficie ($E_1$, onda riflessa primaria), mentre la parte trasmessa $E_2$ attraversa lo spessore $h$, si riflette sulla seconda superficie ($E_3$, onda riflessa secondaria) ed emerge interferendo con l'onda riflessa iniziale $E_1$.
 
@@ -6546,7 +6546,7 @@ che rappresenta la grandezza fisica che andremo a misurare.
 
 \section{Esperienza 8: Potere rotatorio dello zucchero}
 
-In questa esperienza utilizzeremo due laser: uno verde ($\lambda = \SI{532}{\nano\meter}$) e uno rosso ($\lambda = \SI{670}{\nano\meter}$). Dalla relazione $\delta = \phi/l = \frac{\pi}{\lambda}(n_R - n_S)$, poiché le due lunghezze d'onda sono relativamente vicine, ci aspettiamo in prima analisi che il potere rotatorio non cambi di molto tra i due laser (tuttavia essendo 2 $\lambda$ diverse ci si aspetta comunque una piccola variazione).
+In questa esperienza utilizzeremo due laser: uno verde ($\lambda = \SI{532}{\nano\meter}$) e uno rosso ($\lambda = \SI{670}{\nano\meter}$). Dalla relazione $\delta = \phi/l = \frac{\pi}{\lambda}(n_R - n_S)$, poiché le due lunghezze d'onda sono relativamente vicine, ci aspettiamo in prima analisi che il potere rotatorio non cambi di molto tra i due laser (tuttavia essendo le due $\lambda$ diverse ci si aspetta comunque una piccola variazione).
 
 \subsection*{Apparato sperimentale}
 
