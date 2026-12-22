@@ -229,7 +229,7 @@ dove:
 \end{figure}
 
 \section{Procedimento di misura}
-Per eseguire la misura per prima cosa  è stata riempita la vaschetta dell'acqua, dopodichè è statat fatta una prima aggiunta di zucchero: aggiungendo zucchero alla soluzione il voltaggio misurato dal fotodiodo subisce una traslazione orrizzontale dei propri valori. Per quantificare tale traslazione ci si concentra sui valori minimi del voltaggio poichè nonostante il fascio ingrandito il fotodiodo va comunque in saturazione per un certo valore di voltaggio e i massimi non sono dunque misurabili. Per individuare correttamnte il valore minimo del voltaggio si è utilizzato il polarizzatore posto davanti al fotodiodo ruotandolo fino a individuare il minimo voltaggio, succesivamente sono stati miurati altri 4 valori (tutti reciprocamente distanziati di 5 gradi) per poter eseguire un fit a parabola ed estrapolare in modo più preciso il minimo.La funzione di fit utilizzata su ciascuna parabola è data da:
+Per eseguire la misura per prima cosa  è stata riempita la vaschetta con dell'acqua, dopodichè è stata fatta una prima aggiunta di zucchero: aggiungendo zucchero alla soluzione il voltaggio misurato dal fotodiodo subisce una traslazione orrizzontale dei propri valori. Per quantificare tale traslazione ci si concentra sui valori minimi del voltaggio, poichè,  nonostante il fascio ingrandito, il fotodiodo va comunque in saturazione al di sopra di un certo valore, e i massimi non sono dunque misurabili. Per individuare correttamnte il valore minimo del voltaggio si è utilizzato il polarizzatore posto davanti al fotodiodo ruotandolo fino a individuare il minimo , succesivamente sono stati miurati altri 4 valori (tutti reciprocamente distanziati di 5 gradi) per poter eseguire un fit a parabola ed estrapolare in modo più preciso il minimo.La funzione di fit utilizzata su ciascuna parabola è data da:
 \[
 y=A(x-B)^2C
 \] 
@@ -237,7 +237,7 @@ Il parametro di questo fit a cui siamo interessati è B che rappresenta il punto
 \[
 B(C_z)=B_0-\Phi(C_z)
 \]
-dove lo sfasamento $\Phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni con la sua definzione, nel modo seguente:
+dove lo sfasamento $\Phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni e la sua definzione, nel modo seguente:
 \[
 \Phi=lC_z\delta_z
 \]
@@ -261,7 +261,7 @@ si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da c
 \label{fig:min_rosso}
 \end{figure}
 
-Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a aparbola come descritto in prcedenza. Dai grafici è possibile notare che i dati presi fittano bene le parabole in ciascuno dei 10 casi, ciò è evidente guardando il valore del $\chi^2$ che risulta essere sempre un valore compreso tra 0 e 1: in virtù di questa considerazione si può constatatare che gli errori associati alla lettura del voltaggio sono sovrastimati. 
+Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a parbola come descritto in prcedenza. Dai grafici è possibile notare che i dati presi fittano bene le parabole in ciascuno dei 10 casi, ma questa considerazione rimane solo qualitativa: in prima battuta si potrebbe andare a guardare il valore del $\chi^2$ in sostegno a quanto appena detto ma , siccome i gradi di libertà con cui è stato realizzato il fit risultano essere 2, non è possibile affidarsi al valore del $\chi^2/ndf$ ($\chi^2 ridotto$). Ciò comunque non è rilevante ai fini dell'analisi poichè lo scopo di questi fit è solo  quello di estrapolare il valore $B \pm \sigma_B$ per un noto valore di concentrazione. 
 
 \twocolumn
 \begin{figure}[H]
@@ -291,7 +291,7 @@ $p$ & $6,2 \times 10^{-2}$ & \\
  
 
 \noindent L'andamento dei minimi in funzione della concentrazione $B(C_z)$ segue quello lineare che ci si aspettava. Il valore dell'intercetta rappresenta il valore $B_0$ in corrispondenza del quale si ha il voltaggio minimo quando nella soluzione non è presente zucchero
-mentre dal coefficiente angolare $m$ si ricava il potere rptatorio $\delta_z$. Un valore negativo di $m$ sta ad indicare una decrescita dei minimi e quindi la rotazione del piano di polarizzazione cdell'onda che attraversa la soluzione.  
+mentre dal coefficiente angolare $m$ si ricava il potere rotatorio $\delta_z$. Un valore negativo di $m$ sta ad indicare una decrescita dei minimi e quindi la rotazione del piano di polarizzazione dell'onda che attraversa la soluzione.  
 
 \begin{figure}[H]
 \centering
@@ -371,7 +371,7 @@ $p$ & $6,2 \times 10^{-2}$ & \\
 \end{figure}
 
 
-Per la  misura col laser verde la concnetrazione è stata fatta varaiare aggiungendo acqua alla soluzione piuttosto che zucchero, questo per evitare di saturare la soluzione e avere dei residui di zucchero che inciderebbero su una misura che risulterebbe distorta. Come in precedenza, i valori presi fittano adeguatamente le parabole per la totalità dei casi tranne che per la seconda misura dove risulta $\chi^2/ndf=13,5$. A causa di ciò Il minimo estrapolato da questo fit non è stato preso in cosiderazione per l'analisi succesiva.  
+Per la  misura col laser verde la concentrazione è stata fatta variare aggiungendo acqua alla soluzione piuttosto che zucchero, questo per evitare di saturare la soluzione e avere dei residui di quest'ultimo che inciderebbero su una misura che risulterebbe distorta. Come in precedenza, i valori presi fittano adeguatamente le parabole per quasi la totsalità dei casi tranne che per la seconda misura, dove si può osservare che due dei tre punti precedenti al minimo si trovano in una posizione anomala rispetto all'andamento parabolico. Una possibile causa potrebbe essere un'errata interpolazione per il valore di voltaggio misurato, ciò è plausibile visto che a determinate misure si registravano delle oscilazzioni dei valori. A causa di ciò Il minimo estrapolato da questo fit non è stato preso in cosiderazione per l'analisi succesiva.  
 
 
 \twocolumn
@@ -403,7 +403,7 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare di $B$ in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
 \end{table}
 
-
+\noindent L'andamento dei valori minimi anche per il laser verde, in linea di massima segue quello lineare. Guardando invece i valori del $\chi^2/ndf (=3,2)$ e del $p-value  (=1,2\times10^2)$ restituiti dal fit osserviamo che si discostano dai loro valori di soglia, rispettivamente 1 e $5,0\times10^2$, ma risultano solo moderatamente sfalsati e non invalidano il modello supposto. 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.50\textwidth]{Immagini/verde/verde_hist.png}
@@ -460,5 +460,9 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
 \end{table}
 
+
+
+\noindent Come per il laser rosso si osserva che per il grafico dei residui normalizzati i valori dell'intercetta  e del coefficiente angolare rislutano compatibili con quelli teorici, nonostante ci sia una compatibilità diretta con 0 di tre punti su sei. In particolare i punti non compatibili sono il primo residuo il quarto e il quinto, rispettivamente in corrispondenza di $c_z=0,064$ e $c_z=0,115$
+Considerando invece la compatibilità entro $3\sigma$ tutte le misure risultano compatibili con 0 evidenziando la correttezza dell'andamento lineare come modello da prndere in cosiderazione.
 \section{Conclusione}
     \end{document}
