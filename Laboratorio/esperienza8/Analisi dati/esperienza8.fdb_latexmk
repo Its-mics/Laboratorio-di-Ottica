@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798018124.39728 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza8/Analisi dati/esperienza8.tex" "esperienza8.pdf" "esperienza8" 1798018128.95867 0
+["pdflatex"] 1798018218.08909 "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza8/Analisi dati/esperienza8.tex" "esperienza8.pdf" "esperienza8" 1798018222.88842 0
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1792494984 81015 8f522890e5525b3cb752cee1c80a3b68 ""
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx0900.pk" 1748538834 22504 42a3f95f43de46a13cbf653330dc2dd8 ""
   "C:/Users/manue/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1000.pk" 1745730635 25420 85c9bd0d2c0285994386342aaede91c1 ""
@@ -296,11 +296,11 @@
   "Immagini/verde/verde_hist.png" 1798011614 18637 78e7db8ba3441ed69bc9c000405466aa ""
   "Immagini/verde/verde_minimi.pdf" 1798011614 70842 59713738aebef3652bac0f6f4f0b599c ""
   "Immagini/verde/verde_residui.png" 1798011614 18689 62a9c72df45c915b9d1b5e077b57de8a ""
-  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza8/Analisi dati/esperienza8.tex" 1798018123 21003 8dc2e535b287e0814640e1b62bf920ed ""
-  "esperienza8.aux" 1798018128 4996 8422e18ca91f78f8cd2e0cf1b3301111 "pdflatex"
-  "esperienza8.out" 1798018128 842 51cc5cf7e66e9cc494901f7e02448791 "pdflatex"
-  "esperienza8.tex" 1798018123 21003 8dc2e535b287e0814640e1b62bf920ed ""
-  "esperienza8.toc" 1798018128 571 cf53f4f5769c5eccdd20bce39d95e749 "pdflatex"
+  "c:/Users/manue/Documents/UNIVERSITA'/III ANNO/Laboratorio-di-Ottica/Laboratorio/esperienza8/Analisi dati/esperienza8.tex" 1798018217 21004 e65247370bb8b74fa4f5d49c1258b179 ""
+  "esperienza8.aux" 1798018222 4996 8422e18ca91f78f8cd2e0cf1b3301111 "pdflatex"
+  "esperienza8.out" 1798018222 842 51cc5cf7e66e9cc494901f7e02448791 "pdflatex"
+  "esperienza8.tex" 1798018217 21004 e65247370bb8b74fa4f5d49c1258b179 ""
+  "esperienza8.toc" 1798018222 571 cf53f4f5769c5eccdd20bce39d95e749 "pdflatex"
   (generated)
   "esperienza8.aux"
   "esperienza8.log"
