@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  23 DEC 2026 11:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  23 DEC 2026 11:59
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1018,16 +1018,6 @@ Overfull \hbox (25.18387pt too wide) in paragraph at lines 224--225
 
 
 
-Underfull \hbox (badness 1377) in paragraph at lines 239--241
-\T1/cmr/m/n/10 dove lo sfa-sa-men-to $\OML/cmm/m/it/10 ^^^$ \T1/cmr/m/n/10 è espri-mi-bi-le, com-bi-nan-
- []
-
-
-Underfull \hbox (badness 1270) in paragraph at lines 239--241
-\T1/cmr/m/n/10 do l'e-spres-sio-ne del po-te-re ro-ta-to-rio to-ta-le con
- []
-
-
 
 [3
 
@@ -1036,15 +1026,15 @@ Underfull \hbox (badness 1270) in paragraph at lines 239--241
 <Immagini/rosso/rosso_fit_lineare.png, id=110, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_fit_lineare.png Graphic file (type png)
 <use Immagini/rosso/rosso_fit_lineare.png>
-Package pdftex.def Info: Immagini/rosso/rosso_fit_lineare.png  used on input line 273.
+Package pdftex.def Info: Immagini/rosso/rosso_fit_lineare.png  used on input line 274.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 273--274
+Overfull \hbox (30.0pt too wide) in paragraph at lines 274--275
  [][] 
  []
 
 
-Overfull \hbox (0.99785pt too wide) in paragraph at lines 280--293
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 281--294
  [][] 
  []
 
@@ -1053,15 +1043,15 @@ Overfull \hbox (0.99785pt too wide) in paragraph at lines 280--293
 <Immagini/rosso/rosso_residui.png, id=111, 798.985pt x 574.145pt>
 File: Immagini/rosso/rosso_residui.png Graphic file (type png)
 <use Immagini/rosso/rosso_residui.png>
-Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 302.
+Package pdftex.def Info: Immagini/rosso/rosso_residui.png  used on input line 303.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 302--303
+Overfull \hbox (30.0pt too wide) in paragraph at lines 303--304
  [][] 
  []
 
 
-Overfull \hbox (21.7339pt too wide) in paragraph at lines 311--324
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 312--325
  [][] 
  []
 
@@ -1071,37 +1061,37 @@ Overfull \hbox (21.7339pt too wide) in paragraph at lines 311--324
 <Immagini/verde/verde_fit_lineare.png, id=122, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_fit_lineare.png Graphic file (type png)
 <use Immagini/verde/verde_fit_lineare.png>
-Package pdftex.def Info: Immagini/verde/verde_fit_lineare.png  used on input line 346.
+Package pdftex.def Info: Immagini/verde/verde_fit_lineare.png  used on input line 347.
 (pdftex.def)             Requested size: 226.06723pt x 162.45032pt.
 
-Overfull \hbox (0.99785pt too wide) in paragraph at lines 354--367
+Overfull \hbox (0.99785pt too wide) in paragraph at lines 355--368
  [][] 
  []
 
 <Immagini/verde/verde_residui.png, id=123, 798.985pt x 574.145pt>
 File: Immagini/verde/verde_residui.png Graphic file (type png)
 <use Immagini/verde/verde_residui.png>
-Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 382.
+Package pdftex.def Info: Immagini/verde/verde_residui.png  used on input line 383.
 (pdftex.def)             Requested size: 256.07481pt x 184.0105pt.
 
-Overfull \hbox (30.0pt too wide) in paragraph at lines 382--383
+Overfull \hbox (30.0pt too wide) in paragraph at lines 383--384
  [][] 
  []
 
 
 
 
-Overfull \hbox (21.7339pt too wide) in paragraph at lines 391--404
+Overfull \hbox (21.7339pt too wide) in paragraph at lines 392--405
  [][] 
  []
 
 
-Underfull \hbox (badness 1540) in paragraph at lines 420--422
+Underfull \hbox (badness 1540) in paragraph at lines 421--423
 \T1/cmr/m/n/10 da cui si può ri-ca-va-re la dif-fe-ren-za del-l'in-di-ce
  []
 
 
-Underfull \hbox (badness 1253) in paragraph at lines 420--422
+Underfull \hbox (badness 1253) in paragraph at lines 421--423
 \T1/cmr/m/n/10 di ri-fra-zio-ne tra le due com-po-nen-ti po-la-riz-za-te
  []
 
@@ -1114,23 +1104,28 @@ Underfull \hbox (badness 1253) in paragraph at lines 420--422
 [6
 
 ]
-<Immagini/rosso/rosso_minimi.pdf, id=136, 569.12625pt x 554.07pt>
+<Immagini/rosso/rosso_minimi.pdf, id=137, 569.12625pt x 554.07pt>
 File: Immagini/rosso/rosso_minimi.pdf Graphic file (type pdf)
 <use Immagini/rosso/rosso_minimi.pdf>
-Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 439.
+Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 525.
 (pdftex.def)             Requested size: 512.14963pt x 498.64995pt.
-<Immagini/verde/verde_minimi.pdf, id=137, 569.12625pt x 617.30624pt>
-File: Immagini/verde/verde_minimi.pdf Graphic file (type pdf)
-<use Immagini/verde/verde_minimi.pdf>
-Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 450.
-(pdftex.def)             Requested size: 460.93153pt x 499.97765pt.
 
 
 [7
 
- <./Immagini/rosso/rosso_minimi.pdf, page is rotated 90 degrees>]
+]
 
-[8 <./Immagini/verde/verde_minimi.pdf>] (esperienza8.aux)
+[8 <./Immagini/rosso/rosso_minimi.pdf, page is rotated 90 degrees>]
+<Immagini/verde/verde_minimi.pdf, id=192, 569.12625pt x 617.30624pt>
+File: Immagini/verde/verde_minimi.pdf Graphic file (type pdf)
+<use Immagini/verde/verde_minimi.pdf>
+Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 586.
+(pdftex.def)             Requested size: 460.93153pt x 499.97765pt.
+
+
+[9]
+
+[10 <./Immagini/verde/verde_minimi.pdf>] (esperienza8.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-03-26>
@@ -1139,17 +1134,17 @@ Package rerunfilecheck Info: File `esperienza8.out' has not changed.
 (rerunfilecheck)             Checksum: 51CC5CF7E66E9CC494901F7E02448791;842.
  ) 
 Here is how much of TeX's memory you used:
- 55810 strings out of 469959
- 1345043 string characters out of 5469834
- 2004637 words of memory out of 5000000
- 81895 multiletter control sequences out of 15000+600000
+ 55816 strings out of 469959
+ 1345110 string characters out of 5469834
+ 2023746 words of memory out of 5000000
+ 81897 multiletter control sequences out of 15000+600000
  650738 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,13n,96p,655b,1037s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
-Output written on esperienza8.pdf (8 pages, 414753 bytes).
+ 88i,13n,96p,655b,1051s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
+Output written on esperienza8.pdf (10 pages, 430758 bytes).
 PDF statistics:
- 506 PDF objects out of 1000 (max. 8388607)
- 30 named destinations out of 1000 (max. 500000)
+ 519 PDF objects out of 1000 (max. 8388607)
+ 34 named destinations out of 1000 (max. 500000)
  243 words of extra memory for PDF output out of 10000 (max. 10000000)
 

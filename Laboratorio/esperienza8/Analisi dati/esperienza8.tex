@@ -233,20 +233,9 @@ La funzione di fit utilizzata su ciascuna parabola è data da:
 \[
 y=A(x-B)^2+C
 \] 
-Il parametro d'interesse principale è B, che rappresenta il punto di minimo in corrispondenza del quale si ha il valore minimo del voltaggio. A ogni aggiunta dello zucchero il valore del parametro B cambia. Posto $B_0$ il valore di B quando nella soluzione non è presente zucchero allora si ha che:
-\[
-B(C_z) - B_0 = \phi(C_z)
-\]
-dove lo sfasamento $\phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni e la sua definzione, nel modo seguente:
-\[
-\phi=l (C_z \delta_z + \delta_0)
-\]
-dove $\delta_0$ è il potere rotatorio della soluzione senza zucchero e $\delta_z$ è il potere rotatorio specifico dello zucchero.
-Da cui è possibile ricavare il potere rotatorio specfico dello zucchero $\delta_z$ dal grafico che si ottiene mettendo a confronto B con le diverse concentrazioni.
-\[
-B(C_z)=B_0-C_z\delta-zl
-\]
-Determinando il coefficiente angolare di questa retta si ricava $\delta_z$. Un'altra accortezza apportata durante il procedimento di misura consiste nella misurazione delle quantità di zucchero immesse in soluzione: innanzitutto ad ogni aggiunta ci si è accertati che lo zucchero immesso fosse completamente sciolto, dopodichè
+Il parametro d'interesse principale è B, che rappresenta il punto di minimo in corrispondenza del quale si ha il valore minimo del voltaggio. 
+
+\noindent Un'altra accortezza apportata durante il procedimento di misura consiste nella misurazione delle quantità di zucchero immesse in soluzione: innanzitutto ad ogni aggiunta ci si è accertati che lo zucchero immesso fosse completamente sciolto, dopodichè
 si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da cui esso è 
 stato prelevato ogni volta e, dopo ogni prelievo, si è ripesata la massa residua ($M_i$): 
 la massa sciolta dunque è $m_{z,i} = M_0 - M_i$. Si è adottato questo metodo per evitare 
@@ -256,7 +245,19 @@ hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta al
  iniziale $M_0$, che risulta trascurabile).
 
 \section{Analisi dati}
-I grafici corrispondenti ai fit parabolici per ciascuna concentrazione sono riportati alla fine del documento. 
+\noindent Per ricavare il potere rotatorio specifico del zucchero dovremmo graficare e fittare una funzione del tipo $\delta = \delta_z C_z + \delta_0$,
+con $\delta_0$ il potere rotatorio della soluzione senza zucchero.
+
+\noindent Per non introdurre l'incertezza su $l$, comune a tutte le misure, nei singoli 
+punti, si grafica $B = m C_z + B_0$ sugli angoli di minimo $B$ ($B_0$ angolo di minimo in assenza di zucchero). 
+Poiché $\phi = B - B_i$, con $B_i$ angolo di minimo in assenza di campione, 
+si ha \\ 
+$\phi = m C_z + \phi_0$, con $\phi_0 = B_0 - B_i$, da cui
+\[
+\delta_z = \frac{m}{l}, \qquad \delta_0 = \frac{\phi_0}{l}
+\]
+
+\noindent I grafici corrispondenti ai fit parabolici per ciascuna concentrazione sono riportati alla fine del documento. 
 
 \subsection{Laser rosso}
 Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a 
@@ -428,14 +429,96 @@ essendo $\lambda_{R} = 670 \ \text{nm}$ e $\lambda_{V} = 532 \ \text{nm}$ i pote
 di un valore significativo, come ci si attendeva.
 
 In letteratura il potere rotatorio specifico viene generalmente riportato in $\frac{rad \cdot mL}{dm \cdot g}$. 
-Per un confronto diretto con il valore 
+Per un confronto diretto con il valore del saccarosio ($\delta_{\text{sacc}} = 1,16 \ \text{rad}\cdot\text{mL}^{-1}\cdot\text{g}^{-1}$, 
+per $\lambda = 589 \ \text{nm}$), 
+convertiamo i valori ottenuti in questa unità di misura, trascurando l'aumento di volume dovuto all'aggiunta dello zucchero e dunque valutando la concentrazione
+come $c_z = \frac{m_z}{V_{H_2O}}$:
+\begin{align*}
+    \delta_{R} = 1,01 \pm 0,01 \ \text{rad}\cdot\text{mL}^{-1}\cdot\text{g}^{-1} \\
+    \delta_{V} = 1,68 \pm 0,02 \ \text{rad}\cdot\text{mL}^{-1}\cdot\text{g}^{-1}
+\end{align*}
+
+\noindent Il confronto qualitativo con questo valore di riferimento mostra che il valore ottenuto per il laser rosso è
+ragionevole, mentre mette in evidenza una discrepanza significativa per quello ottenuto col il laser verde.
+L'esiguo numero di dati raccolti per il laser verde e la probabile sottostima dell'errore possono contribuire a questo fatto.
+Nonostante questo bisogna ricordare che il confronto fra questi valori di potere rotatorio non può essere diretto, sia per la diversa lunghezza d'onda, 
+sia perchè lo zucchero da cucina utilizzato non è saccarosio puro.
+
+
 
 \newpage 
 \onecolumn
 
-\vspace{5 mm}
-\noindent{\large\bfseries Grafici del laser rosso}\par\nopagebreak\vspace{0.2em}
-\vspace{2 mm}
+\newpage
+\begin{table}[H]
+\centering
+\caption{Dati per il laser rosso.}\label{tab:rosso}
+\begin{tabular}{ccccccc}
+\toprule
+misura & $\theta$ & $V [V]$ & $\sigma_{\theta}$ & $\sigma_V$ & $c_z$ & $\sigma_{c_z}$ \\
+\midrule
+1 & 0.855 & 0.118 & 0.0101 & \num{2.89e-3} & 0 & \num{5.39e-5} \\
+1 & 0.681 & 0.420 & 0.0101 & \num{2.89e-3} & 0 & \num{5.39e-5} \\
+1 & 0.768 & 0.180 & 0.0101 & \num{2.89e-3} & 0 & \num{5.39e-5} \\
+1 & 0.942 & 0.260 & 0.0101 & \num{2.89e-3} & 0 & \num{5.39e-5} \\
+1 & 1.03 & 0.610 & 0.0101 & \num{2.89e-3} & 0 & \num{5.39e-5} \\
+\addlinespace[2pt]
+2 & 0.803 & 0.0470 & 0.0101 & \num{2.89e-3} & 0.0158 & \num{5.39e-5} \\
+2 & 0.977 & 0.434 & 0.0101 & \num{2.89e-3} & 0.0158 & \num{5.39e-5} \\
+2 & 0.890 & 0.165 & 0.0101 & \num{2.89e-3} & 0.0158 & \num{5.39e-5} \\
+2 & 0.716 & 0.108 & 0.0101 & \num{2.89e-3} & 0.0158 & \num{5.39e-5} \\
+2 & 0.628 & 0.376 & 0.0101 & \num{2.89e-3} & 0.0158 & \num{5.39e-5} \\
+\addlinespace[2pt]
+3 & 0.768 & 0.0350 & 0.0101 & \num{2.89e-3} & 0.0309 & \num{5.23e-5} \\
+3 & 0.942 & 0.385 & 0.0101 & \num{2.89e-3} & 0.0309 & \num{5.23e-5} \\
+3 & 0.855 & 0.124 & 0.0101 & \num{2.89e-3} & 0.0309 & \num{5.23e-5} \\
+3 & 0.681 & 0.0970 & 0.0101 & \num{2.89e-3} & 0.0309 & \num{5.23e-5} \\
+3 & 0.593 & 0.334 & 0.0101 & \num{2.89e-3} & 0.0309 & \num{5.23e-5} \\
+\addlinespace[2pt]
+4 & 0.698 & 0.0190 & 0.0101 & \num{2.89e-3} & 0.0488 & \num{5.04e-5} \\
+4 & 0.524 & 0.350 & 0.0101 & \num{2.89e-3} & 0.0488 & \num{5.04e-5} \\
+4 & 0.611 & 0.118 & 0.0101 & \num{2.89e-3} & 0.0488 & \num{5.04e-5} \\
+4 & 0.785 & 0.0900 & 0.0101 & \num{2.89e-3} & 0.0488 & \num{5.04e-5} \\
+4 & 0.873 & 0.343 & 0.0101 & \num{2.89e-3} & 0.0488 & \num{5.04e-5} \\
+\addlinespace[2pt]
+5 & 0.628 & 0.0210 & 0.0101 & \num{2.89e-3} & 0.0675 & \num{4.85e-5} \\
+5 & 0.803 & 0.234 & 0.0101 & \num{2.89e-3} & 0.0675 & \num{4.85e-5} \\
+5 & 0.716 & 0.0740 & 0.0101 & \num{2.89e-3} & 0.0675 & \num{4.85e-5} \\
+5 & 0.541 & 0.0950 & 0.0101 & \num{2.89e-3} & 0.0675 & \num{4.85e-5} \\
+5 & 0.454 & 0.325 & 0.0101 & \num{2.89e-3} & 0.0675 & \num{4.85e-5} \\
+\addlinespace[2pt]
+6 & 0.698 & 0.134 & 0.0101 & \num{2.89e-3} & 0.0892 & \num{4.64e-5} \\
+6 & 0.524 & 0.0470 & 0.0101 & \num{2.89e-3} & 0.0892 & \num{4.64e-5} \\
+6 & 0.436 & 0.233 & 0.0101 & \num{2.89e-3} & 0.0892 & \num{4.64e-5} \\
+6 & 0.663 & 0.0570 & 0.0101 & \num{2.89e-3} & 0.0892 & \num{4.64e-5} \\
+6 & 0.576 & 0.0160 & 0.0101 & \num{2.89e-3} & 0.0892 & \num{4.64e-5} \\
+\addlinespace[2pt]
+7 & 0.506 & 0.0200 & 0.0101 & \num{2.89e-3} & 0.108 & \num{4.46e-5} \\
+7 & 0.681 & 0.222 & 0.0101 & \num{2.89e-3} & 0.108 & \num{4.46e-5} \\
+7 & 0.593 & 0.0550 & 0.0101 & \num{2.89e-3} & 0.108 & \num{4.46e-5} \\
+7 & 0.332 & 0.268 & 0.0101 & \num{2.89e-3} & 0.108 & \num{4.46e-5} \\
+7 & 0.419 & 0.0990 & 0.0101 & \num{2.89e-3} & 0.108 & \num{4.46e-5} \\
+\addlinespace[2pt]
+8 & 0.454 & 0.0170 & 0.0101 & \num{2.89e-3} & 0.125 & \num{4.30e-5} \\
+8 & 0.628 & 0.204 & 0.0101 & \num{2.89e-3} & 0.125 & \num{4.30e-5} \\
+8 & 0.541 & 0.0610 & 0.0101 & \num{2.89e-3} & 0.125 & \num{4.30e-5} \\
+8 & 0.367 & 0.0800 & 0.0101 & \num{2.89e-3} & 0.125 & \num{4.30e-5} \\
+8 & 0.279 & 0.275 & 0.0101 & \num{2.89e-3} & 0.125 & \num{4.30e-5} \\
+\addlinespace[2pt]
+9 & 0.419 & 0.0250 & 0.0101 & \num{2.89e-3} & 0.144 & \num{4.13e-5} \\
+9 & 0.244 & 0.228 & 0.0101 & \num{2.89e-3} & 0.144 & \num{4.13e-5} \\
+9 & 0.332 & 0.0600 & 0.0101 & \num{2.89e-3} & 0.144 & \num{4.13e-5} \\
+9 & 0.506 & 0.0830 & 0.0101 & \num{2.89e-3} & 0.144 & \num{4.13e-5} \\
+9 & 0.593 & 0.239 & 0.0101 & \num{2.89e-3} & 0.144 & \num{4.13e-5} \\
+\addlinespace[2pt]
+10 & 0.349 & 0.0190 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+10 & 0.175 & 0.207 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+10 & 0.262 & 0.0660 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+10 & 0.436 & 0.0650 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+10 & 0.524 & 0.216 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{figure}[H]
 \centering
@@ -444,9 +527,59 @@ Per un confronto diretto con il valore
 \label{fig:min_rosso}
 \end{figure}
 
-\vspace{5 mm}
-\noindent{\large\bfseries Grafici del laser verde}\par\nopagebreak\vspace{0.2em}
-\vspace{2 mm}
+
+\begin{table}[H]
+\centering
+\caption{Dati per il laser verde.}\label{tab:verde}
+\begin{tabular}{ccccccc}
+\toprule
+misura & $\theta$ & $V [V]$ & $\sigma_{\theta}$ & $\sigma_V$ & $c_z$ & $\sigma_{c_z}$ \\
+\midrule
+1 & 0 & 0.0970 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+1 & 0.175 & 0.215 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+1 & 0.0873 & 0.0820 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+1 & -0.0873 & 0.251 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+1 & -0.175 & 0.518 & 0.0101 & \num{2.89e-3} & 0.163 & \num{3.97e-5} \\
+\addlinespace[2pt]
+2 & 0.0524 & 0.213 & 0.0101 & \num{2.89e-3} & 0.141 & \num{3.50e-5} \\
+2 & -0.122 & 0.750 & 0.0101 & \num{2.89e-3} & 0.141 & \num{3.50e-5} \\
+2 & -0.0349 & 0.466 & 0.0101 & \num{2.89e-3} & 0.141 & \num{3.50e-5} \\
+2 & 0.140 & 0.0960 & 0.0101 & \num{2.89e-3} & 0.141 & \num{3.50e-5} \\
+2 & 0.227 & 0.423 & 0.0101 & \num{2.89e-3} & 0.141 & \num{3.50e-5} \\
+\addlinespace[2pt]
+3 & 0.332 & 0.0750 & 0.0101 & \num{2.89e-3} & 0.109 & \num{2.80e-5} \\
+3 & 0.506 & 0.360 & 0.0101 & \num{2.89e-3} & 0.109 & \num{2.80e-5} \\
+3 & 0.419 & 0.144 & 0.0101 & \num{2.89e-3} & 0.109 & \num{2.80e-5} \\
+3 & 0.244 & 0.0940 & 0.0101 & \num{2.89e-3} & 0.109 & \num{2.80e-5} \\
+3 & 0.157 & 0.288 & 0.0101 & \num{2.89e-3} & 0.109 & \num{2.80e-5} \\
+\addlinespace[2pt]
+4 & 0.454 & 0.0950 & 0.0101 & \num{2.89e-3} & 0.0911 & \num{2.38e-5} \\
+4 & 0.628 & 0.463 & 0.0101 & \num{2.89e-3} & 0.0911 & \num{2.38e-5} \\
+4 & 0.541 & 0.211 & 0.0101 & \num{2.89e-3} & 0.0911 & \num{2.38e-5} \\
+4 & 0.367 & 0.107 & 0.0101 & \num{2.89e-3} & 0.0911 & \num{2.38e-5} \\
+4 & 0.279 & 0.302 & 0.0101 & \num{2.89e-3} & 0.0911 & \num{2.38e-5} \\
+\addlinespace[2pt]
+5 & 0.471 & 0.0800 & 0.0101 & \num{2.89e-3} & 0.0814 & \num{2.14e-5} \\
+5 & 0.646 & 0.382 & 0.0101 & \num{2.89e-3} & 0.0814 & \num{2.14e-5} \\
+5 & 0.559 & 0.148 & 0.0101 & \num{2.89e-3} & 0.0814 & \num{2.14e-5} \\
+5 & 0.384 & 0.143 & 0.0101 & \num{2.89e-3} & 0.0814 & \num{2.14e-5} \\
+5 & 0.297 & 0.338 & 0.0101 & \num{2.89e-3} & 0.0814 & \num{2.14e-5} \\
+\addlinespace[2pt]
+6 & 0.541 & 0.0830 & 0.0101 & \num{2.89e-3} & 0.0703 & \num{1.87e-5} \\
+6 & 0.716 & 0.448 & 0.0101 & \num{2.89e-3} & 0.0703 & \num{1.87e-5} \\
+6 & 0.628 & 0.183 & 0.0101 & \num{2.89e-3} & 0.0703 & \num{1.87e-5} \\
+6 & 0.454 & 0.126 & 0.0101 & \num{2.89e-3} & 0.0703 & \num{1.87e-5} \\
+6 & 0.367 & 0.262 & 0.0101 & \num{2.89e-3} & 0.0703 & \num{1.87e-5} \\
+\addlinespace[2pt]
+7 & 0.559 & 0.0990 & 0.0101 & \num{2.89e-3} & 0.0634 & \num{1.70e-5} \\
+7 & 0.733 & 0.402 & 0.0101 & \num{2.89e-3} & 0.0634 & \num{1.70e-5} \\
+7 & 0.646 & 0.170 & 0.0101 & \num{2.89e-3} & 0.0634 & \num{1.70e-5} \\
+7 & 0.471 & 0.136 & 0.0101 & \num{2.89e-3} & 0.0634 & \num{1.70e-5} \\
+7 & 0.384 & 0.282 & 0.0101 & \num{2.89e-3} & 0.0634 & \num{1.70e-5} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 
 \begin{figure}[H]
 \centering
