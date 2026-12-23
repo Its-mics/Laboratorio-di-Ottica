@@ -372,7 +372,9 @@ Anche in questo caso il numero di gradi di libertà è troppo
 basso per poter supporre $\chi^2/ndf \approx 1$, per questo è più significativo
 osservare il valore del $p-value$, atteso ad un valore $> 0,05$ per un moddello 
 che descrive adeguateamente i dati.
-Nel nostro caso, $p = 0,012$
+Nel nostro caso, $p = 0,012$, dunque si dovrebbe concludere che il modello non è adatto a descrivere i dati.
+Nonostante questo, si rigetta questa ipotesi, in quanto la discrepanza è più probabilmente imputabile all'esiguo
+numero di dati raccolti (considerando anche che uno dei punti è stato scartato) ed ad una sottostima dell'errore.
 
 
 \begin{figure}[H]
@@ -402,11 +404,31 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
 \end{table}
 
+\noindent Come per il laser rosso si osserva che per il grafico dei residui normalizzati i valori dell'intercetta e 
+del coefficiente angolare risultano compatibili con quelli teorici, nonostante ci sia una compatibilità diretta con 0 di
+tre punti su sei. In particolare i punti non compatibili sono il primo residuo il quarto e il quinto, rispettivamente in corrispondenza di 
+$c_z=0,064$ e $c_z=0,115$.
+Considerando invece la compatibilità entro $3\sigma$ tutte le misure risultano compatibili con 0 evidenziando la 
+correttezza dell'andamento lineare come modello da prndere in cosiderazione.
+Questi valori dei parametri della retta dei residui supportano l'ipotesi di una sottostima dell'errore.
 
-
-\noindent Come per il laser rosso si osserva che per il grafico dei residui normalizzati i valori dell'intercetta  e del coefficiente angolare risultano compatibili con quelli teorici, nonostante ci sia una compatibilità diretta con 0 di tre punti su sei. In particolare i punti non compatibili sono il primo residuo il quarto e il quinto, rispettivamente in corrispondenza di $c_z=0,064$ e $c_z=0,115$.
-Considerando invece la compatibilità entro $3\sigma$ tutte le misure risultano compatibili con 0 evidenziando la correttezza dell'andamento lineare come modello da prndere in cosiderazione.
 \section{Conclusione}
+Dai dati raccolti si sono estrapolati i valori del potere rotatorio specifico dello zucchero per i due laser utilizzati (in $\text{mod}_{2\pi}$):
+\begin{align*}
+    \delta_{R} = 3,84 \pm 0,04 \ \text{rad}\cdot\text{m}^{-1} \\
+    \delta_{V} = 4,29 \pm 0,05 \ \text{rad}\cdot\text{m}^{-1}
+\end{align*}
+da cui si può ricavare la differenza dell'indice di rifrazione tra le due componenti polarizzate circolarmente per ciascun laser:
+\begin{align*}
+    \text{laser rosso: } n_{R} - n_{L} = (8,00 \pm 0,08) \times 10^{-7}  \\
+    \text{laser verde: } n_{R} - n_{L} = (7,20 \pm 0,05) \times 10^{-7}
+\end{align*}
+
+essendo $\lambda_{R} = 670 \ \text{nm}$ e $\lambda_{V} = 532 \ \text{nm}$ i poteri rotatori specifici ricavati non differiscono tra loro
+di un valore significativo, come ci si attendeva.
+
+In letteratura il potere rotatorio specifico viene generalmente riportato in $\frac{rad \cdot mL}{dm \cdot g}$. 
+Per un confronto diretto con il valore 
 
 \newpage 
 \onecolumn
