@@ -103,7 +103,7 @@
 
       \title{\textbf{Misura del potere rotatorio specifico del saccarosio}}
       \author{Tedeschini Michele \hspace{0.7cm} Stroili Emanuele \hspace{0.7cm} Mirolo Manuele \hspace{0.7cm} Brusini Alessio}
-      \date{11 dicembre2026}
+      \date{11 dicembre 2026}
       \maketitle
       \newgeometry{left=3cm, right=3cm, top=4cm, bottom=4cm}
       \onecolumn
@@ -112,25 +112,23 @@
       \begin{abstract}
         \centering
         \large
-        La prova consisteva nel determinare il potere rotatorio del saccarosio (zucchero) utilizzando due laser di lunghezza d'onda diverse
+        La prova consisteva nel determinare il potere rotatorio dello zucchero da cucina utilizzando due laser di lunghezza d'onda diverse
       \end{abstract}
 
       \newpage
     \restoregeometry
-
-\tableofcontents
     \twocolumn
      
 \section{Introduzione}
-il potere rotatorio per una determinata sostanza su cui incide un'onda elettromagnetica è dato da:
+Il potere rotatorio per una determinata sostanza su cui incide un'onda elettromagnetica è dato da:
 \[
     \delta = \frac{\phi}{l} = \frac{\pi}{\lambda}\,\bigl(n_R - n_S\bigr)
 \]
 dove:
 \begin{itemize}
-\item $\lambda$ è la lunghezza d'onda dell'onda elettromagnetica inciddente
-\item l è la lunghezza del contenitore attraversato longitudinalmente dall'onda elettromagnetica all'interno del quale il saccarosio viene disciloto in acqua.
-\item \(n_{R}\) e \(n_{S}\) sono gli indici di rifrazione del mezzo per le due componenti polarizzate circolarmente (destrogira e levogira) in cui si scompone l'onda incidente; essi definiscono i rispettivi numeri d'onda \(k_{R}\) e \(k_{S}\) all'interno della sostanza, determinando lo sfasamento tra le due onde che all'uscita si ricombinano in un'onda con piano di polarizzazione ruotato.
+\item $\lambda$ è la lunghezza d'onda dell'onda elettromagnetica incidente
+\item $l$ è la lunghezza del contenitore attraversato dall'onda elettromagnetica all'interno del quale lo zucchero viene disciolto in acqua.
+\item \(n_{R}\) e \(n_{S}\) sono gli indici di rifrazione del mezzo per le due componenti polarizzate circolarmente (destrogira e levogira) in cui si scompone l'onda incidente; essi determinano lo sfasamento tra le due onde che all'uscita si ricombinano in un'onda con piano di polarizzazione ruotato.
 \item $\phi$ rappresenta la fase dell'onda uscente e quindi lo sfasamento rispetto all'onda incidente
 
 
@@ -141,9 +139,9 @@ dove:
 
 \noindent L'apparato sperimentale utilizzato è costituito da una sorgente laser il cui fascio è allargato mediante un sistema a due lenti per tre motivi principali:
 \begin{enumerate}
-    \item evitare che il fotodiodo vada in saturazione.
-    \item facilitare l'allineamento tra il fascio e la finestra del fotodiodo;
-    \item ridurre la sensibilità alle deviazioni del fascio: aggiungendo zucchero all'acqua varia l'indice di rifrazione della soluzione e, per la legge di Snell su eventuali interfacce non perfettamente ortogonali, i raggi potrebbero spostarsi in punti diversi del rivelatore; un fascio largo attenua questo problema.
+    \item evitare che il fotodiodo vada in saturazione
+    \item facilitare l'allineamento tra il fascio e la finestra del fotodiodo
+    \item ridurre la sensibilità alle deviazioni del fascio: aggiungendo zucchero all'acqua varia l'indice di rifrazione della soluzione e, per la legge di Snell su eventuali interfacce non perfettamente ortogonali, i raggi potrebbero spostarsi in punti diversi del rivelatore; un fascio largo attenua questo problema
 \end{enumerate}
 
 
@@ -151,11 +149,11 @@ dove:
 \noindent L'apparato sperimentale è composto dai seguenti elementi, disposti lungo il cammino ottico:
 
 \begin{itemize}
-  \item Fascio laser allargato (tramite 2 lenti);
-  \item Primo polarizzatore (tenuto fisso);
-  \item Vaschetta contenente acqua e zucchero;
-  \item Secondo polarizzatore (analizzatore rotante);
-  \item Fotodiodo.
+  \item fascio laser allargato (tramite 2 lenti)
+  \item primo polarizzatore (tenuto fisso)
+  \item vaschetta contenente acqua e zucchero
+  \item secondo polarizzatore (analizzatore rotante)
+  \item fotodiodo
 \end{itemize}
 
 \begin{figure}[H]
@@ -169,16 +167,14 @@ dove:
         % ---------- Laser (verde 532 nm / rosso 670 nm) ----------
         \draw[thick, fill=gray!20, rounded corners=2pt] (-6.8, -0.25) rectangle (-5.4, 0.25);
         \draw[thick] (-6.1, -0.25) -- (-6.1, -1.45);
-        \node[above, align=center, font=\scriptsize] at (-6.1, 0.35) {laser\\(\SI{532}{\nano\meter} / \SI{670}{\nano\meter})};
+        \node[above, align=center, font=\scriptsize] at (-6.1, 0.35) {laser};
 
         % ---------- Sistema di due lenti (espansore di fascio) ----------
         \draw[thick, fill=cyan!20] (-4.3, 0) ellipse (0.10 and 0.58);
         \draw[thick] (-4.3, -0.58) -- (-4.3, -1.45);
-        \node[above, font=\scriptsize] at (-4.3, 0.64) {$f_1$};
 
         \draw[thick, fill=cyan!20] (-2.7, 0) ellipse (0.12 and 0.75);
         \draw[thick] (-2.7, -0.75) -- (-2.7, -1.45);
-        \node[above, font=\scriptsize] at (-2.7, 0.80) {$f_2$};
 
         \draw[<->, thin, black!75] (-4.3, -1.15) -- (-2.7, -1.15)
             node[midway, above=1pt, font=\scriptsize] {$f_1 + f_2$};
@@ -195,7 +191,7 @@ dove:
         \draw[thick, fill=PoliBlue!12, draw=PoliBlue] (-1.4, 0) ellipse (0.15 and 0.68);
         \draw[thick] (-1.4, -0.68) -- (-1.4, -1.45);
         \draw[->, thick, black!80] (-1.4, -0.45) -- (-1.4, 0.45);
-        \node[above, align=center, font=\scriptsize] at (-1.4, 0.76) {polarizzatore\\(fisso)};
+        \node[above, align=center, font=\scriptsize] at (-1.4, 0.76) {polarizzatore};
 
         % ---------- Vaschetta con acqua e zucchero (lunghezza l) ----------
         \fill[cyan!14] (-0.1, -0.48) rectangle (2.5, 0.44);
@@ -203,7 +199,6 @@ dove:
         \draw[thick, PoliBlue] (-0.1, -0.48) rectangle (2.5, 0.65);
         \draw[thick] (0.3, -0.48) -- (0.3, -1.45);
         \draw[thick] (2.1, -0.48) -- (2.1, -1.45);
-        \node[above, align=center, font=\scriptsize] at (1.2, 0.72) {vaschetta\\(acqua + zucchero)};
 
         % Quota lunghezza l della vaschetta
         \draw[<->, thick, black!80] (-0.1, -0.82) -- (2.5, -0.82)
@@ -215,7 +210,7 @@ dove:
         \draw[->, thick, black!80] (3.44, -0.38) -- (3.76, 0.38);
         % Freccia curva indicante la rotazione dell'analizzatore
         \draw[->, thin, black!75] (3.85, 0.48) arc[start angle=30, end angle=110, radius=0.45];
-        \node[above, align=center, font=\scriptsize] at (3.6, 0.76) {analizzatore\\(rotante)};
+        \node[above, align=center, font=\scriptsize] at (3.6, 0.76) {analizzatore};
 
         % ---------- Fotodiodo e voltmetro ----------
         \draw[thick] (5.0, -0.32) -- (5.0, -1.45);
@@ -225,47 +220,54 @@ dove:
 
         \draw[thick] (5.25, 0) .. controls (5.8, 0) and (5.95, -0.25) .. (5.95, -0.55);
         \draw[thick, fill=white] (5.95, -0.85) circle (0.30) node {\small $V$};
-        \node[below, font=\scriptsize] at (6.25, -1.20) {voltmetro};
+        \node[below, font=\scriptsize] at (6.50, -1.20) {voltmetro};
     \end{tikzpicture}
     \caption{Schema dell'apparato sperimentale per la misura del potere rotatorio dello zucchero.}
 \end{figure}
 
 \section{Procedimento di misura}
-Per eseguire la misura per prima cosa  è stata riempita la vaschetta con dell'acqua, dopodichè è stata fatta una prima aggiunta di zucchero: aggiungendo zucchero alla soluzione il voltaggio misurato dal fotodiodo subisce una traslazione orrizzontale dei propri valori. Per quantificare tale traslazione ci si concentra sui valori minimi del voltaggio, poichè,  nonostante il fascio ingrandito, il fotodiodo va comunque in saturazione al di sopra di un certo valore, e i massimi non sono dunque misurabili. Per individuare correttamnte il valore minimo del voltaggio si è utilizzato il polarizzatore posto davanti al fotodiodo ruotandolo fino a individuare il minimo , succesivamente sono stati miurati altri 4 valori (tutti reciprocamente distanziati di 5 gradi) per poter eseguire un fit a parabola ed estrapolare in modo più preciso il minimo.La funzione di fit utilizzata su ciascuna parabola è data da:
+Per eseguire la misura per prima cosa è stata riempita la vaschetta con dell'acqua, dopo la misura a concentrazione nulla, 
+è stata fatta una prima aggiunta di zucchero: aggiungendo zucchero alla soluzione l'angolo alla quale vi è il minimo
+d'intensità di luce incidente trasla (si utilizza il minimo per evitare la saturazione del fotodiodo). Per individuare correttamente il valore minimo del voltaggio si è utilizzato il polarizzatore posto davanti al fotodiodo ruotandolo fino a individuare il presunto minimo di tensione, succesivamente sono stati miurati altri 4 valori (tutti reciprocamente distanziati di 5 gradi) per poter eseguire un fit a parabola ed estrapolare in modo più preciso il minimo.
+La funzione di fit utilizzata su ciascuna parabola è data da:
 \[
 y=A(x-B)^2+C
 \] 
-Il parametro di questo fit a cui siamo interessati è B che rappresenta il punto di minimo in corrispondenza del quale si ha il valore minimo del voltaggio. A ogni aggiunta dello zucchero il valore del parametro B cambia, B è dunque una grandezza che ha una determinata dipendenza dalla comcentrazione della soluzione posto $B_0$ il valore di B quando nella soluzione non è presente zucchero allora si ha che:
+Il parametro d'interesse principale è B, che rappresenta il punto di minimo in corrispondenza del quale si ha il valore minimo del voltaggio. A ogni aggiunta dello zucchero il valore del parametro B cambia. Posto $B_0$ il valore di B quando nella soluzione non è presente zucchero allora si ha che:
 \[
-B(C_z)=B_0-\Phi(C_z)
+B(C_z) - B_0 = \phi(C_z)
 \]
-dove lo sfasamento $\Phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni e la sua definzione, nel modo seguente:
+dove lo sfasamento $\phi$ è esprimibile, combinando l'espressione del potere rotatorio totale con le concentrazioni e la sua definzione, nel modo seguente:
 \[
-\Phi=lC_z\delta_z
+\phi=l (C_z \delta_z + \delta_0)
 \]
+dove $\delta_0$ è il potere rotatorio della soluzione senza zucchero e $\delta_z$ è il potere rotatorio specifico dello zucchero.
 Da cui è possibile ricavare il potere rotatorio specfico dello zucchero $\delta_z$ dal grafico che si ottiene mettendo a confronto B con le diverse concentrazioni.
 \[
 B(C_z)=B_0-C_z\delta-zl
 \]
-Determinando il coefficiente angolare di questa retta si ricava $\delta_z$.Un'altra accortezza apportata durante il procedimento di misura consiste nella misurazione delle quantità di zucchero immesse in soluzione: innanzitutto ad ogni aggiunta ci si è accertati che lo zucchero immesso fosse completamente sciolto, dopodichè
-si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da cui esso è stato prelevato ogni volta e, dopo ogni prelievo, si è ripesata la massa residua ($M_i$): la massa sciolta dunque è $m_{z,i} = M_0 - M_i$. Si è adottato questo metodo per evitare una correlazione di errori che si avrebbe avuto tra tutte le misure se si avesse pesato sepratamente ogni volta la quantità di zucchero da aggiungere. In questo modo le misure hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta alla misura iniziale $M_0$, che risulta trascurabile).
+Determinando il coefficiente angolare di questa retta si ricava $\delta_z$. Un'altra accortezza apportata durante il procedimento di misura consiste nella misurazione delle quantità di zucchero immesse in soluzione: innanzitutto ad ogni aggiunta ci si è accertati che lo zucchero immesso fosse completamente sciolto, dopodichè
+si è pesato all'inizio la massa totale di zucchero nel contenitore ($M_0$) da cui esso è 
+stato prelevato ogni volta e, dopo ogni prelievo, si è ripesata la massa residua ($M_i$): 
+la massa sciolta dunque è $m_{z,i} = M_0 - M_i$. Si è adottato questo metodo per evitare 
+una correlazione di errori che si avrebbe avuto tra tutte le misure se si avesse pesato 
+sepratamente ogni volta la quantità di zucchero da aggiungere. In questo modo le misure 
+hanno errori indipendenti tra loro (resta solo la piccola correlazione dovuta alla misura
+ iniziale $M_0$, che risulta trascurabile).
+
 \section{Analisi dati}
+I grafici corrispondenti ai fit parabolici per ciascuna concentrazione sono riportati alla fine del documento. 
 
-\newpage
-\onecolumn
+\subsection{Laser rosso}
+Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a 
+parbola come descritto in prcedenza. Dai grafici è possibile notare che i dati presi fittano bene le parabole in 
+ciascuno dei 10 casi, ma questa considerazione rimane solo qualitativa: in prima battuta si potrebbe andare a 
+guardare il valore del $\chi^2$ ma, siccome i gradi di libertà con cui 
+è stato realizzato il fit risultano essere 2, non è possibile affidarsi al valore del $\chi^2_{\text{red}}$, 
+in quanto per un numero di gradi di libertà basso non ci si attende $\chi^2_{\text{red}} \approx 1$. 
+Ciò comunque non è rilevante ai fini dell'analisi poichè lo scopo di questi fit è solo  quello di estrapolare il valore 
+$B \pm \sigma_B$ per un noto valore di concentrazione. 
 
-\subsection{laser rosso}
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=1.00\textwidth]{Immagini/rosso/rosso_minimi.pdf}
-\caption{Fit parabolici per il laser rosso (10 concentrazioni).}
-\label{fig:min_rosso}
-\end{figure}
-
-Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di esse si è realizzato un fit a parbola come descritto in prcedenza. Dai grafici è possibile notare che i dati presi fittano bene le parabole in ciascuno dei 10 casi, ma questa considerazione rimane solo qualitativa: in prima battuta si potrebbe andare a guardare il valore del $\chi^2$ in sostegno a quanto appena detto ma , siccome i gradi di libertà con cui è stato realizzato il fit risultano essere 2, non è possibile affidarsi al valore del $\chi^2/ndf$ ($\chi^2 ridotto$). Ciò comunque non è rilevante ai fini dell'analisi poichè lo scopo di questi fit è solo  quello di estrapolare il valore $B \pm \sigma_B$ per un noto valore di concentrazione. 
-
-\twocolumn
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.50\textwidth]{Immagini/rosso/rosso_fit_lineare.png}
@@ -273,7 +275,7 @@ Per il laser rosso sono state eseguite 10 aggiunte di zucchero e per ciascuna di
 \label{fig:rosso_fit}
 \end{figure}
 
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -303,7 +305,7 @@ mentre dal coefficiente angolare $m$ si ricava il potere rotatorio $\delta_z$. U
 \end{figure}
 
 % 2. Tabella istogramma residui normalizzati (Laser rosso)
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -339,7 +341,7 @@ Scarto quadratico medio & $1,2 \pm 0,3$ & [si] \\
 \end{figure}
 
 % 3. Tabella fit lineare dei residui in funzione di c_z (Laser rosso)
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -357,37 +359,32 @@ $p$ & $6,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare dei residui in funzione di $c_z$ per il laser rosso ($\text{ndf} = 8$).}
 \end{table}
 
-\noindent Per residui in quest'ultimo grafico intendiamo la differenza ,in valore assoluto, tra tra il valore assunto dal minimo B con e il valore assunto dalla retta fittata per uno specifico valore di concnetrazione. La compatibilità entro $1\sigma$ di questa differenza è riscontrata per 7 dei 10 valori, se considerassimo invece una compatibilità entro $3s\sigma$ i residui sarebbero tutti compatibili con 0.
-
-
+\noindent Il grafico dei residui in funzione di $c_z$ mostra la differenza tra il valore assunto dal minimo $B$ e il valore assunto dalla retta fittata per uno specifico valore di concentrazione. La compatibilità entro $1\sigma$ di questa differenza è riscontrata per 7 dei 10 valori, 
+se considerassimo invece una compatibilità entro $3\sigma$ i residui sarebbero tutti compatibili con 0.
 \newpage
-\onecolumn
-\subsection{laser verde}
 
+\subsection{Laser verde}
+
+Per la  misura col laser verde la concentrazione è stata fatta variare aggiungendo acqua
+ alla soluzione piuttosto che zucchero, questo per evitare di saturare la soluzione e avere 
+ dei residui di quest'ultimo che inciderebbero su una misura che risulterebbe distorta. 
+ Come in precedenza, i valori presi fittano adeguatamente le parabole per quasi 
+ la totalità dei casi tranne che per la seconda misura, dove si può osservare che due 
+ dei tre punti precedenti al minimo si trovano in una posizione anomala rispetto 
+all'andamento parabolico. Una possibile causa potrebbe essere un'errata interpolazione 
+per il valore di voltaggio misurato, ciò è plausibile visto che a determinate misure si
+registravano delle oscilazzioni dei valori. A causa di ciò il minimo estrapolato da questo
+fit non è stato preso in cosiderazione per l'analisi succesiva.  
 
 \begin{figure}[H]
-\centering
-\includegraphics[width=0.90\textwidth]{Immagini/verde/verde_minimi.pdf}
-\caption{Fit parabolici per il laser verde (7 concentrazioni).}
-\label{fig:min_verde}
-\end{figure}
-
-
-Per la  misura col laser verde la concentrazione è stata fatta variare aggiungendo acqua alla soluzione piuttosto che zucchero, questo per evitare di saturare la soluzione e avere dei residui di quest'ultimo che inciderebbero su una misura che risulterebbe distorta. Come in precedenza, i valori presi fittano adeguatamente le parabole per quasi la totsalità dei casi tranne che per la seconda misura, dove si può osservare che due dei tre punti precedenti al minimo si trovano in una posizione anomala rispetto all'andamento parabolico. Una possibile causa potrebbe essere un'errata interpolazione per il valore di voltaggio misurato, ciò è plausibile visto che a determinate misure si registravano delle oscilazzioni dei valori. A causa di ciò Il minimo estrapolato da questo fit non è stato preso in cosiderazione per l'analisi succesiva.  
-
-
-\twocolumn
-
-\begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth,height=0.82\textheight,keepaspectratio]{Immagini/verde/verde_fit_lineare.png}
 \caption{Fit lineare di $B$ in funzione di $c_z$ per il laser verde.}
 \label{fig:verde_fit}
 \end{figure}
 
-
 % 1. Tabella fit lineare B vs c_z (Laser verde)
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -405,7 +402,13 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \caption{Parametri del fit lineare di $B$ in funzione di $c_z$ per il laser verde ($\text{ndf} = 4$).}
 \end{table}
 
-\noindent L'andamento dei valori minimi anche per il laser verde, in linea di massima segue quello lineare. Guardando invece i valori del $\chi^2/ndf (=3,2)$ e del $p-value  (=1,2\times10^2)$ restituiti dal fit osserviamo che si discostano dai loro valori di soglia, rispettivamente 1 e $5,0\times10^2$, ma risultano solo moderatamente sfalsati e non invalidano il modello supposto. 
+\noindent L'andamento dei valori minimi anche per il laser verde segue quello lineare.
+Anche in questo caso il numero di gradi di libertà è troppo
+basso per poter supporre $\chi^2/ndf \approx 1$, per questo è più significativo
+osservare il valore del $p-value$, atteso ad un valore $> 0,05$ per un moddello 
+che descrive adeguateamente i dati.
+Nel nostro caso, $p = 0,012$
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.50\textwidth]{Immagini/verde/verde_hist.png}
@@ -414,7 +417,7 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \end{figure}
    
 % 2. Tabella istogramma residui normalizzati (Laser verde)
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -444,7 +447,7 @@ Scarto quadratico medio & $1,1 \pm 0,4$ & [si] \\
 
 
 % 3. Tabella fit lineare dei residui in funzione di c_z (Laser verde)
-\begin{table}[h!]
+\begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
 \hline
@@ -467,4 +470,31 @@ $p$ & $1,2 \times 10^{-2}$ & \\
 \noindent Come per il laser rosso si osserva che per il grafico dei residui normalizzati i valori dell'intercetta  e del coefficiente angolare rislutano compatibili con quelli teorici, nonostante ci sia una compatibilità diretta con 0 di tre punti su sei. In particolare i punti non compatibili sono il primo residuo il quarto e il quinto, rispettivamente in corrispondenza di $c_z=0,064$ e $c_z=0,115$
 Considerando invece la compatibilità entro $3\sigma$ tutte le misure risultano compatibili con 0 evidenziando la correttezza dell'andamento lineare come modello da prndere in cosiderazione.
 \section{Conclusione}
-    \end{document}
+
+\newpage 
+\onecolumn
+
+\vspace{5 mm}
+\noindent{\large\bfseries Grafici del laser rosso}\par\nopagebreak\vspace{0.2em}
+\vspace{2 mm}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\textwidth]{Immagini/rosso/rosso_minimi.pdf}
+\caption{Fit parabolici per il laser rosso (10 concentrazioni).}
+\label{fig:min_rosso}
+\end{figure}
+
+\vspace{5 mm}
+\noindent{\large\bfseries Grafici del laser verde}\par\nopagebreak\vspace{0.2em}
+\vspace{2 mm}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{Immagini/verde/verde_minimi.pdf}
+\vspace{-58mm}
+\caption{Fit parabolici per il laser verde (7 concentrazioni).}
+\label{fig:min_verde}
+\end{figure}
+
+\end{document}
