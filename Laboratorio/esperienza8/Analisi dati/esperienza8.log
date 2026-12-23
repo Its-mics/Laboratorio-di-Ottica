@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  23 DEC 2026 10:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.3) (preloaded format=pdflatex 2025.4.24)  23 DEC 2026 10:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1131,23 +1131,23 @@ Overfull \hbox (21.7339pt too wide) in paragraph at lines 452--465
 
 
 [6 <./Immagini/verde/verde_hist.png> <./Immagini/verde/verde_residui.png>]
-<Immagini/rosso/rosso_minimi.pdf, id=142, 569.12625pt x 617.30624pt>
+<Immagini/rosso/rosso_minimi.pdf, id=142, 569.12625pt x 554.07pt>
 File: Immagini/rosso/rosso_minimi.pdf Graphic file (type pdf)
 <use Immagini/rosso/rosso_minimi.pdf>
 Package pdftex.def Info: Immagini/rosso/rosso_minimi.pdf  used on input line 483.
-(pdftex.def)             Requested size: 512.14963pt x 555.56107pt.
-<Immagini/verde/verde_minimi.pdf, id=143, 569.12625pt x 617.30624pt>
-File: Immagini/verde/verde_minimi.pdf Graphic file (type pdf)
-<use Immagini/verde/verde_minimi.pdf>
-Package pdftex.def Info: Immagini/verde/verde_minimi.pdf  used on input line 494.
-(pdftex.def)             Requested size: 460.93153pt x 499.97765pt.
+(pdftex.def)             Requested size: 512.14963pt x 498.64995pt.
+<Immagini/verde/verde_minimi.png, id=143, 899.36pt x 975.645pt>
+File: Immagini/verde/verde_minimi.png Graphic file (type png)
+<use Immagini/verde/verde_minimi.png>
+Package pdftex.def Info: Immagini/verde/verde_minimi.png  used on input line 494.
+(pdftex.def)             Requested size: 460.93153pt x 500.02875pt.
 
 
 [7
 
- <./Immagini/rosso/rosso_minimi.pdf>]
+ <./Immagini/rosso/rosso_minimi.pdf, page is rotated 90 degrees>]
 
-[8 <./Immagini/verde/verde_minimi.pdf>] (esperienza8.aux)
+[8 <./Immagini/verde/verde_minimi.png>] (esperienza8.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-03-26>
@@ -1157,16 +1157,16 @@ Package rerunfilecheck Info: File `esperienza8.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  55828 strings out of 469959
- 1345587 string characters out of 5469834
+ 1345563 string characters out of 5469834
  2004770 words of memory out of 5000000
  81909 multiletter control sequences out of 15000+600000
  650738 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  88i,13n,96p,655b,1037s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\manue\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/manue/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
-Output written on esperienza8.pdf (8 pages, 447556 bytes).
+Output written on esperienza8.pdf (8 pages, 408193 bytes).
 PDF statistics:
- 515 PDF objects out of 1000 (max. 8388607)
+ 472 PDF objects out of 1000 (max. 8388607)
  34 named destinations out of 1000 (max. 500000)
  253 words of extra memory for PDF output out of 10000 (max. 10000000)
 
